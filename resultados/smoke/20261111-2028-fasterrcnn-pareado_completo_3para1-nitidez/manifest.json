@@ -1,0 +1,60 @@
+{
+  "run_id": "20261111-2028-fasterrcnn-pareado_completo_3para1-nitidez",
+  "data": "2026-11-11T20:28:56",
+  "status": "concluida",
+  "smoke_test": true,
+  "detector": "fasterrcnn",
+  "checkpoint": "fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+  "checkpoint_sha256": "258fb6c638b15964ddcdd1ae0748c5eef1be9e732750120cc857feed3faac384",
+  "checkpoint_treino": "COCO",
+  "treino": null,
+  "mapeamento_classes": "nenhum: predicoes nos ids do COCO (1 a 90); o mapeamento para a base, se houver, e' aplicado na avaliacao",
+  "preprocessamento": "nitidez",
+  "nitidez": {
+    "metodo": "mascara de nitidez (unsharp mask) na luminancia, canal Y do YCrCb",
+    "sigma_px": 2.0,
+    "forca": 1.0,
+    "limiar_niveis": 3,
+    "aplicado_ao_grupo": "todos"
+  },
+  "deraining": null,
+  "dataset": "BDD100K",
+  "split": "val",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "subconjunto_sha256": "10769e07e0daafda3ee0d9a1944b384c8b744185b3ff7044aa678783903d9c3e",
+  "n_imagens": 20,
+  "estrato": "nenhum: a inferencia cobre o conjunto inteiro, os estratos saem na avaliacao",
+  "seed": 42,
+  "configuracao": {
+    "modelo": "fasterrcnn_resnet50_fpn (torchvision), COCO_V1",
+    "checkpoint_origem": "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+    "entrada": "lado menor 800, lado maior ate 1333",
+    "limiar_score": 0.05,
+    "nms_iou": 0.5,
+    "dispositivo": "cpu",
+    "max_det_por_imagem": 100
+  },
+  "commit_codigo": "4299ed07c610e54b5c0bd489899b1f2b8debc0e1",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "commit_vendor": {},
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "effdet": "0.4.1",
+    "timm": "1.0.30",
+    "ultralytics": "8.4.177",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0"
+  },
+  "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD, 16 threads, 6 usadas pelo torch, dispositivo cpu",
+  "carga_modelo_s": 1.2,
+  "duracao_s": 36.0,
+  "tempo_por_imagem_s": {
+    "mediana": 1.763,
+    "media": 1.783,
+    "primeira": 1.945
+  },
+  "n_predicoes": 1334
+}

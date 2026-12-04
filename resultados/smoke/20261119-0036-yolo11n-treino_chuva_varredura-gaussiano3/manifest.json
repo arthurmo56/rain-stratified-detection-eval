@@ -1,0 +1,60 @@
+{
+  "run_id": "20261119-0036-yolo11n-treino_chuva_varredura-gaussiano3",
+  "data": "2026-11-19T00:36:33",
+  "status": "concluida",
+  "smoke_test": true,
+  "detector": "yolo11n",
+  "checkpoint": "yolo11n.pt",
+  "checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "checkpoint_treino": "COCO",
+  "treino": null,
+  "mapeamento_classes": "nenhum: predicoes nos ids do COCO (1 a 90); o mapeamento para a base, se houver, e' aplicado na avaliacao",
+  "preprocessamento": "gaussiano",
+  "filtro": {
+    "metodo": "desfoque gaussiano na luminancia, canal Y do YCrCb",
+    "filtro": "gaussiano",
+    "desvio_px": 3.0,
+    "aplicado_ao_grupo": "todos"
+  },
+  "deraining": null,
+  "dataset": "BDD100K",
+  "split": "train",
+  "subconjunto": "treino_chuva_varredura.csv",
+  "subconjunto_sha256": "c17ada7631c9b6c505d262a644effbe9b16856a9806d5244bf3a0aac6a242e77",
+  "n_imagens": 4,
+  "estrato": "nenhum: a inferencia cobre o conjunto inteiro, os estratos saem na avaliacao",
+  "seed": 42,
+  "configuracao": {
+    "modelo": "YOLO11n (ultralytics 8.4.177)",
+    "checkpoint_origem": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt",
+    "entrada": "lado maior 640, letterbox retangular com folga de meio passo (384x672 em 1280x720), preenchimento 114, como o validador da Ultralytics",
+    "limiar_score": 0.001,
+    "nms_iou": 0.7,
+    "nms_multi_rotulo": true,
+    "dispositivo": "cpu",
+    "max_det_por_imagem": 100
+  },
+  "commit_codigo": "1fde477539bda999ff064c5a8783d453bad01826",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "commit_vendor": {},
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "effdet": "0.4.1",
+    "timm": "1.0.30",
+    "ultralytics": "8.4.177",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0"
+  },
+  "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD, 16 threads, 6 usadas pelo torch, dispositivo cpu",
+  "carga_modelo_s": 0.1,
+  "duracao_s": 0.6,
+  "tempo_por_imagem_s": {
+    "mediana": 0.128,
+    "media": 0.13,
+    "primeira": 0.119
+  },
+  "n_predicoes": 400
+}

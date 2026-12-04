@@ -1,0 +1,600 @@
+{
+  "run_id": "20261101-1148-fasterrcnn-coco_val2017-baseline",
+  "avaliado_em": "2026-11-01T11:49:20",
+  "smoke_test": true,
+  "avaliacao": {
+    "script": "experimentos/deteccao/avaliar.py",
+    "commit_codigo": "8522a971d8c4292b01dc19886fff76589281cf78",
+    "codigo_com_alteracoes_nao_comitadas": true,
+    "verdade": "instances_val2017.json",
+    "verdade_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+    "mapeamento_classes": "nenhum: as 80 classes do COCO, como no mAP publicado",
+    "classes_avaliadas": [
+      "airplane",
+      "apple",
+      "backpack",
+      "banana",
+      "baseball bat",
+      "baseball glove",
+      "bear",
+      "bed",
+      "bench",
+      "bicycle",
+      "bird",
+      "boat",
+      "book",
+      "bottle",
+      "bowl",
+      "broccoli",
+      "bus",
+      "cake",
+      "car",
+      "carrot",
+      "cat",
+      "cell phone",
+      "chair",
+      "clock",
+      "couch",
+      "cow",
+      "cup",
+      "dining table",
+      "dog",
+      "donut",
+      "elephant",
+      "fire hydrant",
+      "fork",
+      "frisbee",
+      "giraffe",
+      "hair drier",
+      "handbag",
+      "horse",
+      "hot dog",
+      "keyboard",
+      "kite",
+      "knife",
+      "laptop",
+      "microwave",
+      "motorcycle",
+      "mouse",
+      "orange",
+      "oven",
+      "parking meter",
+      "person",
+      "pizza",
+      "potted plant",
+      "refrigerator",
+      "remote",
+      "sandwich",
+      "scissors",
+      "sheep",
+      "sink",
+      "skateboard",
+      "skis",
+      "snowboard",
+      "spoon",
+      "sports ball",
+      "stop sign",
+      "suitcase",
+      "surfboard",
+      "teddy bear",
+      "tennis racket",
+      "tie",
+      "toaster",
+      "toilet",
+      "toothbrush",
+      "traffic light",
+      "train",
+      "truck",
+      "tv",
+      "umbrella",
+      "vase",
+      "wine glass",
+      "zebra"
+    ],
+    "pycocotools": "2.0.11",
+    "max_det": 100
+  },
+  "descartes": {},
+  "recortes": {
+    "todas": {
+      "n_imagens": 20,
+      "n_verdade": 142,
+      "n_regioes_ignoradas": 1,
+      "n_predicoes": 578,
+      "mAP": 0.5338,
+      "mAP_50": 0.7493,
+      "mAP_75": 0.626,
+      "AP_pequeno": 0.3392,
+      "AP_medio": 0.624,
+      "AP_grande": 0.7199,
+      "AR_1": 0.4151,
+      "AR_10": 0.5758,
+      "AR_100": 0.5865,
+      "AR_pequeno": 0.3818,
+      "AR_medio": 0.6656,
+      "AR_grande": 0.7316,
+      "por_classe": {
+        "person": {
+          "n_verdade": 54,
+          "AP": 0.4621,
+          "AP_50": 0.7169,
+          "AR_100": 0.5444
+        },
+        "bicycle": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "car": {
+          "n_verdade": 8,
+          "AP": 0.4893,
+          "AP_50": 0.6855,
+          "AR_100": 0.6625
+        },
+        "motorcycle": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "airplane": {
+          "n_verdade": 2,
+          "AP": 0.8252,
+          "AP_50": 1.0,
+          "AR_100": 0.85
+        },
+        "bus": {
+          "n_verdade": 3,
+          "AP": 0.8663,
+          "AP_50": 1.0,
+          "AR_100": 0.8667
+        },
+        "train": {
+          "n_verdade": 1,
+          "AP": 0.0,
+          "AP_50": 0.0,
+          "AR_100": 0.0
+        },
+        "truck": {
+          "n_verdade": 2,
+          "AP": 0.1714,
+          "AP_50": 0.2857,
+          "AR_100": 0.6
+        },
+        "boat": {
+          "n_verdade": 3,
+          "AP": 0.1766,
+          "AP_50": 0.6634,
+          "AR_100": 0.3
+        },
+        "traffic light": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "fire hydrant": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "stop sign": {
+          "n_verdade": 2,
+          "AP": 0.901,
+          "AP_50": 1.0,
+          "AR_100": 0.9
+        },
+        "parking meter": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bench": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bird": {
+          "n_verdade": 1,
+          "AP": 0.8,
+          "AP_50": 1.0,
+          "AR_100": 0.8
+        },
+        "cat": {
+          "n_verdade": 1,
+          "AP": 0.6,
+          "AP_50": 1.0,
+          "AR_100": 0.6
+        },
+        "dog": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "horse": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "sheep": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "cow": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "elephant": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bear": {
+          "n_verdade": 1,
+          "AP": 1.0,
+          "AP_50": 1.0,
+          "AR_100": 1.0
+        },
+        "zebra": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "giraffe": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "backpack": {
+          "n_verdade": 3,
+          "AP": 0.1295,
+          "AP_50": 0.4439,
+          "AR_100": 0.3667
+        },
+        "umbrella": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "handbag": {
+          "n_verdade": 3,
+          "AP": 0.4485,
+          "AP_50": 0.8317,
+          "AR_100": 0.5
+        },
+        "tie": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "suitcase": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "frisbee": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "skis": {
+          "n_verdade": 1,
+          "AP": 0.7,
+          "AP_50": 1.0,
+          "AR_100": 0.7
+        },
+        "snowboard": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "sports ball": {
+          "n_verdade": 1,
+          "AP": 0.3,
+          "AP_50": 1.0,
+          "AR_100": 0.3
+        },
+        "kite": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "baseball bat": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "baseball glove": {
+          "n_verdade": 1,
+          "AP": 0.0,
+          "AP_50": 0.0,
+          "AR_100": 0.0
+        },
+        "skateboard": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "surfboard": {
+          "n_verdade": 1,
+          "AP": 0.7,
+          "AP_50": 1.0,
+          "AR_100": 0.7
+        },
+        "tennis racket": {
+          "n_verdade": 2,
+          "AP": 0.8505,
+          "AP_50": 1.0,
+          "AR_100": 0.85
+        },
+        "bottle": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "wine glass": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "cup": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "fork": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "knife": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "spoon": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bowl": {
+          "n_verdade": 1,
+          "AP": 0.7,
+          "AP_50": 1.0,
+          "AR_100": 0.7
+        },
+        "banana": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "apple": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "sandwich": {
+          "n_verdade": 1,
+          "AP": 0.8,
+          "AP_50": 1.0,
+          "AR_100": 0.8
+        },
+        "orange": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "broccoli": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "carrot": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "hot dog": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "pizza": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "donut": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "cake": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "chair": {
+          "n_verdade": 6,
+          "AP": 0.4178,
+          "AP_50": 0.6634,
+          "AR_100": 0.45
+        },
+        "couch": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "potted plant": {
+          "n_verdade": 3,
+          "AP": 0.5307,
+          "AP_50": 0.6634,
+          "AR_100": 0.5333
+        },
+        "bed": {
+          "n_verdade": 2,
+          "AP": 0.4545,
+          "AP_50": 0.505,
+          "AR_100": 0.45
+        },
+        "dining table": {
+          "n_verdade": 1,
+          "AP": 0.1,
+          "AP_50": 0.25,
+          "AR_100": 0.4
+        },
+        "toilet": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "tv": {
+          "n_verdade": 3,
+          "AP": 0.9168,
+          "AP_50": 1.0,
+          "AR_100": 0.9333
+        },
+        "laptop": {
+          "n_verdade": 1,
+          "AP": 0.9,
+          "AP_50": 1.0,
+          "AR_100": 0.9
+        },
+        "mouse": {
+          "n_verdade": 2,
+          "AP": 0.3535,
+          "AP_50": 0.505,
+          "AR_100": 0.35
+        },
+        "remote": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "keyboard": {
+          "n_verdade": 2,
+          "AP": 0.6515,
+          "AP_50": 1.0,
+          "AR_100": 0.65
+        },
+        "cell phone": {
+          "n_verdade": 2,
+          "AP": 0.1767,
+          "AP_50": 0.2525,
+          "AR_100": 0.35
+        },
+        "microwave": {
+          "n_verdade": 1,
+          "AP": 0.7,
+          "AP_50": 1.0,
+          "AR_100": 0.7
+        },
+        "oven": {
+          "n_verdade": 1,
+          "AP": 0.8,
+          "AP_50": 1.0,
+          "AR_100": 0.8
+        },
+        "toaster": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "sink": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "refrigerator": {
+          "n_verdade": 2,
+          "AP": 0.801,
+          "AP_50": 1.0,
+          "AR_100": 0.8
+        },
+        "book": {
+          "n_verdade": 15,
+          "AP": 0.1703,
+          "AP_50": 0.4059,
+          "AR_100": 0.1667
+        },
+        "clock": {
+          "n_verdade": 2,
+          "AP": 0.3535,
+          "AP_50": 0.505,
+          "AR_100": 0.35
+        },
+        "vase": {
+          "n_verdade": 4,
+          "AP": 0.329,
+          "AP_50": 0.681,
+          "AR_100": 0.575
+        },
+        "scissors": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "teddy bear": {
+          "n_verdade": 3,
+          "AP": 0.6401,
+          "AP_50": 0.9158,
+          "AR_100": 0.6667
+        },
+        "hair drier": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "toothbrush": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        }
+      }
+    }
+  }
+}

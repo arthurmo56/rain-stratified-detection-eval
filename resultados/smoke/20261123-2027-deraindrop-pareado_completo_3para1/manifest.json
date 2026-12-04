@@ -1,0 +1,50 @@
+{
+  "run_id": "20261123-2027-deraindrop-pareado_completo_3para1",
+  "data": "2026-11-23T20:27:51",
+  "status": "concluida",
+  "smoke_test": true,
+  "metodo": "deraindrop",
+  "peso": "weights/gen.pkl",
+  "peso_sha256": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+  "peso_treino": "861 pares de treino do Raindrop de Qian et al. (2018): gota em vidro, fotografada de dia, com o par limpo. O README nao descreve como o gen.pkl foi gerado; a origem e' o commit f4abb1f do repositorio dos autores",
+  "aplicado_ao_grupo": "chuva",
+  "dataset": "BDD100K",
+  "split": "val",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "subconjunto_sha256": "10769e07e0daafda3ee0d9a1944b384c8b744185b3ff7044aa678783903d9c3e",
+  "n_imagens": 3,
+  "saida": "100k_deraining/20261123-2027-deraindrop-pareado_completo_3para1, PNG com o nome da imagem original, mesmo tamanho da entrada",
+  "porte": "experimentos/deraining/deraindrop_nucleo.py: gerador dos autores com 3 remendos de texto (.cuda() e F.tanh), entrada em BGR como no predict.py, preenchimento por reflexao ate o multiplo de 4 e recorte (1280x720 ja e' multiplo de 4)",
+  "seed": 42,
+  "commit_codigo": "16b5141d4044f2afc65ebd564c57af95c1859cd6",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "commit_vendor": {
+    "deraindrop": "a52440ded1c30c7755a338ffeb6945bdac2297e4"
+  },
+  "vendor_no_commit_fixado": true,
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0+cpu",
+    "opencv-python": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "origem": "local",
+  "carga_modelo_s": 1.8,
+  "duracao_s": 30.3,
+  "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD, 16 threads, 4 usadas pelo torch, dispositivo cpu",
+  "tempo_por_imagem_s": {
+    "mediana": 10.187,
+    "media": 10.06,
+    "primeira": 10.187,
+    "todas": [
+      10.187,
+      10.275,
+      9.718
+    ]
+  },
+  "imagens": [
+    "b1cac6a7-04e33135.jpg",
+    "b1e1a7b8-b397c445.jpg",
+    "b20eae11-149766ce.jpg"
+  ]
+}

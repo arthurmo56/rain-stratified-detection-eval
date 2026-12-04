@@ -1,0 +1,133 @@
+{
+  "run_id": "20261123-2026-deraindrop-conferencia_demo",
+  "data": "2026-11-23T20:27:00",
+  "o_que_e": "conferencia do porte do DeRaindrop contra demo/output do repositorio dos autores",
+  "commit_vendor": {
+    "deraindrop": "a52440ded1c30c7755a338ffeb6945bdac2297e4"
+  },
+  "peso_sha256": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+  "saida_dos_autores": "demo/output/*.jpg, gerada em 2018 (PyTorch 0.3.1, CUDA 8); commit 1f5c9a2 e seguintes",
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0+cpu",
+    "opencv-python": "4.12.0"
+  },
+  "imagens": [
+    {
+      "imagem": "case1.jpg",
+      "tamanho": [
+        480,
+        720
+      ],
+      "segundos_cpu": 4.05,
+      "porte_jpg_vs_original": {
+        "psnr_db": 76.69,
+        "dif_media": 0.001,
+        "dif_max": 3,
+        "pixels_dif_maior_que_4_pct": 0.0
+      },
+      "porte_png_vs_original": {
+        "psnr_db": 41.54,
+        "dif_media": 1.489,
+        "dif_max": 27
+      },
+      "referencia_entrada_vs_original": {
+        "psnr_db": 20.33,
+        "dif_media": 15.999
+      }
+    },
+    {
+      "imagem": "case2.jpg",
+      "tamanho": [
+        480,
+        720
+      ],
+      "segundos_cpu": 3.55,
+      "porte_jpg_vs_original": {
+        "psnr_db": 75.68,
+        "dif_media": 0.001,
+        "dif_max": 3,
+        "pixels_dif_maior_que_4_pct": 0.0
+      },
+      "porte_png_vs_original": {
+        "psnr_db": 39.87,
+        "dif_media": 1.872,
+        "dif_max": 26
+      },
+      "referencia_entrada_vs_original": {
+        "psnr_db": 19.28,
+        "dif_media": 14.896
+      }
+    },
+    {
+      "imagem": "case3.jpg",
+      "tamanho": [
+        480,
+        720
+      ],
+      "segundos_cpu": 3.71,
+      "porte_jpg_vs_original": {
+        "psnr_db": 74.99,
+        "dif_media": 0.002,
+        "dif_max": 3,
+        "pixels_dif_maior_que_4_pct": 0.0
+      },
+      "porte_png_vs_original": {
+        "psnr_db": 40.44,
+        "dif_media": 1.714,
+        "dif_max": 26
+      },
+      "referencia_entrada_vs_original": {
+        "psnr_db": 20.35,
+        "dif_media": 12.765
+      }
+    },
+    {
+      "imagem": "case4.jpg",
+      "tamanho": [
+        480,
+        720
+      ],
+      "segundos_cpu": 3.53,
+      "porte_jpg_vs_original": {
+        "psnr_db": 77.31,
+        "dif_media": 0.001,
+        "dif_max": 3,
+        "pixels_dif_maior_que_4_pct": 0.0
+      },
+      "porte_png_vs_original": {
+        "psnr_db": 41.37,
+        "dif_media": 1.535,
+        "dif_max": 28
+      },
+      "referencia_entrada_vs_original": {
+        "psnr_db": 22.42,
+        "dif_media": 9.784
+      }
+    },
+    {
+      "imagem": "case5.jpg",
+      "tamanho": [
+        480,
+        720
+      ],
+      "segundos_cpu": 3.53,
+      "porte_jpg_vs_original": {
+        "psnr_db": 80.57,
+        "dif_media": 0.0,
+        "dif_max": 2,
+        "pixels_dif_maior_que_4_pct": 0.0
+      },
+      "porte_png_vs_original": {
+        "psnr_db": 41.96,
+        "dif_media": 1.466,
+        "dif_max": 21
+      },
+      "referencia_entrada_vs_original": {
+        "psnr_db": 20.84,
+        "dif_media": 10.971
+      }
+    }
+  ],
+  "media_psnr_porte_jpg_vs_original": 77.05
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "20261028-2317-prenet-pareado_completo_3para1",
+  "data": "2026-10-28T23:17:59",
+  "status": "concluida",
+  "smoke_test": true,
+  "metodo": "prenet",
+  "peso": "logs/Rain1400/PReNet6/net_latest.pth",
+  "peso_sha256": "d5744dc2e35d73187a3f34936b3413884d293277073ffb78b961a78e65337879",
+  "peso_treino": "Rain12600 (Fu et al., 2017): rastro sintetico em 14 direcoes e tamanhos",
+  "estagios": 6,
+  "aplicado_ao_grupo": "chuva",
+  "dataset": "BDD100K",
+  "split": "val",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "subconjunto_sha256": "10769e07e0daafda3ee0d9a1944b384c8b744185b3ff7044aa678783903d9c3e",
+  "n_imagens": 20,
+  "saida": "100k_deraining/20261028-2317-prenet-pareado_completo_3para1, PNG com o nome da imagem original",
+  "seed": 42,
+  "commit_codigo": "0546e920c24acd9c85f104a22c9423497c326130",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "commit_vendor": {
+    "prenet": "6d908d1e3c7ff5c26fee624112297ad1c8603ca7"
+  },
+  "vendor_no_commit_fixado": true,
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0+cpu",
+    "opencv-python": "4.12.0",
+    "numpy": "2.2.6"
+  },
+  "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD, 16 threads, 6 usadas pelo torch, dispositivo cpu",
+  "carga_modelo_s": 3.8,
+  "duracao_s": 238.5,
+  "tempo_por_imagem_s": {
+    "mediana": 11.806,
+    "media": 11.879,
+    "primeira": 12.787
+  }
+}

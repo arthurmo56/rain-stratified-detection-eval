@@ -1,0 +1,278 @@
+{
+  "run_id": "20261119-0037-fasterrcnn-treino_chuva_varredura-gaussiano1",
+  "avaliado_em": "2026-11-19T00:37:18",
+  "smoke_test": true,
+  "avaliacao": {
+    "script": "experimentos/deteccao/avaliar.py",
+    "commit_codigo": "1fde477539bda999ff064c5a8783d453bad01826",
+    "codigo_com_alteracoes_nao_comitadas": true,
+    "verdade": "bdd100k_train_treino_chuva_varredura_coco.json",
+    "verdade_sha256": "9f5ec0ca0b89f9bf87bd95c512c7048d48a63879e71fb078b9f18650f26f6e10",
+    "mapeamento_classes": "COCO para 8 classes do BDD100K, rider como regiao ignorada de person, traffic sign fora",
+    "classes_avaliadas": [
+      "bike",
+      "bus",
+      "car",
+      "motor",
+      "person",
+      "traffic light",
+      "train",
+      "truck"
+    ],
+    "pycocotools": "2.0.11",
+    "max_det": 100
+  },
+  "descartes": {
+    "chuva": {
+      "total": 20,
+      "por_classe_coco": {
+        "stop sign": {
+          "total": 5,
+          "score_ge_0.3": 1
+        },
+        "boat": {
+          "total": 4,
+          "score_ge_0.3": 0
+        },
+        "umbrella": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "surfboard": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "clock": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "snowboard": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "bench": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "keyboard": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "bird": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "book": {
+          "total": 1,
+          "score_ge_0.3": 0
+        }
+      }
+    }
+  },
+  "recortes": {
+    "todas": {
+      "n_imagens": 4,
+      "n_verdade": 63,
+      "n_regioes_ignoradas": 0,
+      "n_predicoes": 259,
+      "mAP": 0.3382,
+      "mAP_50": 0.6221,
+      "mAP_75": 0.3206,
+      "AP_pequeno": 0.1801,
+      "AP_medio": 0.301,
+      "AP_grande": 0.5566,
+      "AR_1": 0.1953,
+      "AR_10": 0.3839,
+      "AR_100": 0.4469,
+      "AR_pequeno": 0.2961,
+      "AR_medio": 0.4327,
+      "AR_grande": 0.603,
+      "por_classe": {
+        "person": {
+          "n_verdade": 6,
+          "AP": 0.2895,
+          "AP_50": 0.4861,
+          "AR_100": 0.4667
+        },
+        "car": {
+          "n_verdade": 34,
+          "AP": 0.4287,
+          "AP_50": 0.7709,
+          "AR_100": 0.5118
+        },
+        "truck": {
+          "n_verdade": 4,
+          "AP": 0.4833,
+          "AP_50": 0.835,
+          "AR_100": 0.525
+        },
+        "bus": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bike": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "traffic light": {
+          "n_verdade": 19,
+          "AP": 0.1513,
+          "AP_50": 0.3963,
+          "AR_100": 0.2842
+        }
+      }
+    },
+    "grupo=chuva|timeofday=dawn/dusk": {
+      "n_imagens": 1,
+      "n_verdade": 10,
+      "n_regioes_ignoradas": 0,
+      "n_predicoes": 80,
+      "mAP": 0.2818,
+      "mAP_50": 0.5196,
+      "mAP_75": 0.2534,
+      "AP_pequeno": 0.0854,
+      "AP_medio": 0.3708,
+      "AP_grande": 0.4338,
+      "AR_1": 0.07,
+      "AR_10": 0.35,
+      "AR_100": 0.47,
+      "AR_pequeno": 0.3,
+      "AR_medio": 0.6667,
+      "AR_grande": 0.475,
+      "por_classe": {
+        "person": {
+          "n_verdade": 5,
+          "AP": 0.2071,
+          "AP_50": 0.4559,
+          "AR_100": 0.38
+        },
+        "car": {
+          "n_verdade": 5,
+          "AP": 0.3565,
+          "AP_50": 0.5832,
+          "AR_100": 0.56
+        },
+        "truck": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bus": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bike": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "traffic light": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        }
+      }
+    },
+    "grupo=chuva|timeofday=daytime": {
+      "n_imagens": 3,
+      "n_verdade": 53,
+      "n_regioes_ignoradas": 0,
+      "n_predicoes": 179,
+      "mAP": 0.5024,
+      "mAP_50": 0.7836,
+      "mAP_75": 0.4919,
+      "AP_pequeno": 0.3653,
+      "AP_medio": 0.318,
+      "AP_grande": 0.5971,
+      "AR_1": 0.3563,
+      "AR_10": 0.5151,
+      "AR_100": 0.5532,
+      "AR_pequeno": 0.4294,
+      "AR_medio": 0.4259,
+      "AR_grande": 0.631,
+      "por_classe": {
+        "person": {
+          "n_verdade": 1,
+          "AP": 0.9,
+          "AP_50": 1.0,
+          "AR_100": 0.9
+        },
+        "car": {
+          "n_verdade": 29,
+          "AP": 0.4497,
+          "AP_50": 0.8068,
+          "AR_100": 0.5034
+        },
+        "truck": {
+          "n_verdade": 4,
+          "AP": 0.499,
+          "AP_50": 0.901,
+          "AR_100": 0.525
+        },
+        "bus": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bike": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "traffic light": {
+          "n_verdade": 19,
+          "AP": 0.161,
+          "AP_50": 0.4267,
+          "AR_100": 0.2842
+        }
+      }
+    }
+  }
+}

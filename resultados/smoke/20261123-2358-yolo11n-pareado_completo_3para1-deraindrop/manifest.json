@@ -1,0 +1,64 @@
+{
+  "run_id": "20261123-2358-yolo11n-pareado_completo_3para1-deraindrop",
+  "data": "2026-11-23T23:58:58",
+  "status": "concluida",
+  "smoke_test": true,
+  "detector": "yolo11n",
+  "checkpoint": "yolo11n.pt",
+  "checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "checkpoint_treino": "COCO",
+  "treino": null,
+  "mapeamento_classes": "nenhum: predicoes nos ids do COCO (1 a 90); o mapeamento para a base, se houver, e' aplicado na avaliacao",
+  "preprocessamento": "deraindrop",
+  "filtro": null,
+  "deraining": {
+    "run_id": "20261123-2146-deraindrop-pareado_completo_3para1",
+    "metodo": "deraindrop",
+    "peso": "weights/gen.pkl",
+    "peso_sha256": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+    "peso_treino": "861 pares de treino do Raindrop de Qian et al. (2018): gota em vidro, fotografada de dia, com o par limpo. O README nao descreve como o gen.pkl foi gerado; a origem e' o commit f4abb1f do repositorio dos autores",
+    "aplicado_ao_grupo": "chuva"
+  },
+  "dataset": "BDD100K",
+  "split": "val",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "subconjunto_sha256": "10769e07e0daafda3ee0d9a1944b384c8b744185b3ff7044aa678783903d9c3e",
+  "n_imagens": 20,
+  "estrato": "nenhum: a inferencia cobre o conjunto inteiro, os estratos saem na avaliacao",
+  "seed": 42,
+  "configuracao": {
+    "modelo": "YOLO11n (ultralytics 8.4.177)",
+    "checkpoint_origem": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt",
+    "entrada": "lado maior 640, letterbox retangular com folga de meio passo (384x672 em 1280x720), preenchimento 114, como o validador da Ultralytics",
+    "limiar_score": 0.001,
+    "nms_iou": 0.7,
+    "nms_multi_rotulo": true,
+    "dispositivo": "cpu",
+    "max_det_por_imagem": 100
+  },
+  "commit_codigo": "81e0873e7ffe5f9c046be16b51764309a6c038c8",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "commit_vendor": {
+    "deraindrop": "a52440ded1c30c7755a338ffeb6945bdac2297e4"
+  },
+  "bibliotecas": {
+    "python": "3.13.7",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "effdet": "0.4.1",
+    "timm": "1.0.30",
+    "ultralytics": "8.4.177",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0"
+  },
+  "hardware": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD, 16 threads, 6 usadas pelo torch, dispositivo cpu",
+  "carga_modelo_s": 0.7,
+  "duracao_s": 2.8,
+  "tempo_por_imagem_s": {
+    "mediana": 0.1,
+    "media": 0.112,
+    "primeira": 0.324
+  },
+  "n_predicoes": 2000
+}
