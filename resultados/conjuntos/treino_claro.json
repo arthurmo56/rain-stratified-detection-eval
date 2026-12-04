@@ -1,0 +1,90 @@
+{
+  "conjunto": "treino_claro",
+  "data": "2026-11-07T15:55:03",
+  "dataset": "BDD100K",
+  "split": "train",
+  "filtro": {
+    "weather": "clear"
+  },
+  "classes": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motor",
+    "bike",
+    "traffic light",
+    "traffic sign"
+  ],
+  "seed": 42,
+  "n_imagens": {
+    "treino": 35412,
+    "validacao": 2000
+  },
+  "imagens_sem_caixa": {
+    "treino": 0,
+    "validacao": 0
+  },
+  "timeofday": {
+    "treino": {
+      "daytime": 11786,
+      "dawn/dusk": 1913,
+      "night": 21712,
+      "undefined": 1
+    },
+    "validacao": {
+      "night": 1217,
+      "daytime": 691,
+      "dawn/dusk": 91,
+      "undefined": 1
+    }
+  },
+  "caixas_por_classe": {
+    "treino": {
+      "person": 32044,
+      "rider": 1901,
+      "car": 352860,
+      "truck": 11955,
+      "bus": 4551,
+      "train": 65,
+      "motor": 1490,
+      "bike": 2852,
+      "traffic light": 92768,
+      "traffic sign": 118058
+    },
+    "validacao": {
+      "person": 1763,
+      "rider": 150,
+      "car": 20195,
+      "truck": 592,
+      "bus": 295,
+      "train": 0,
+      "motor": 79,
+      "bike": 185,
+      "traffic light": 5252,
+      "traffic sign": 6788
+    }
+  },
+  "avisos": {
+    "caixa_sem_area": 208
+  },
+  "lista": "resultados/conjuntos/treino_claro.csv",
+  "lista_sha256": "7fb8fae04f1d13c382fc1e9cc427de58becf2f0e8f77beb0cb2f7cf328de34a4",
+  "pacote": {
+    "arquivo": "bdd_claro_yolo.zip",
+    "bytes": 1954894393,
+    "sha256": "0517d15237f00476fd21215ac32d0fbbf9fec9afb0fbd2d292a8d79d22c149a7",
+    "raiz": "bdd_claro",
+    "destino_colab": "/content/bdd_claro"
+  },
+  "pesos_iniciais": {
+    "arquivo": "yolo11n.pt",
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "origem": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.pt"
+  },
+  "ultralytics": "8.4.177",
+  "commit_codigo": "24d2ac8",
+  "codigo_com_alteracoes_nao_comitadas": false
+}

@@ -1,0 +1,501 @@
+grupo,image_id,file_name,weather,scene,timeofday
+chuva,119,0051e391-d32a618e.jpg,rainy,city street,daytime
+chuva,139,0062e803-38c0a33a.jpg,rainy,city street,daytime
+chuva,202,0081da60-27997c07.jpg,rainy,city street,daytime
+chuva,277,00b1dfed-a89dbe2b.jpg,rainy,city street,dawn/dusk
+chuva,519,015f02db-80d95c9f.jpg,rainy,highway,night
+chuva,570,018d962a-fd869a57.jpg,rainy,city street,night
+chuva,878,02621ea2-399eaeb2.jpg,rainy,city street,night
+chuva,936,028f6a10-087ef8f4.jpg,rainy,residential,night
+chuva,1019,02c2c31c-d030d8b6.jpg,rainy,residential,daytime
+chuva,1042,02d478d1-94733b99.jpg,rainy,city street,night
+chuva,1148,03112119-f95037cc.jpg,rainy,city street,daytime
+chuva,1184,0328e9e5-03177fd8.jpg,rainy,city street,night
+chuva,1388,03af3912-36636dd5.jpg,rainy,city street,night
+chuva,1681,047a7ecb-68221e4a.jpg,rainy,highway,daytime
+chuva,2241,06086d96-9282b1aa.jpg,rainy,city street,daytime
+chuva,2418,06791257-8a14ba41.jpg,rainy,city street,dawn/dusk
+chuva,2630,06ff7d61-e2930879.jpg,rainy,city street,night
+chuva,2764,073b77c8-d1906f40.jpg,rainy,city street,daytime
+chuva,2781,074496ba-63007218.jpg,rainy,city street,night
+chuva,2788,07454314-6c00ff73.jpg,rainy,city street,daytime
+chuva,2880,077ca90c-b52f4ef1.jpg,rainy,city street,night
+chuva,3081,080ab9ec-8b8c4867.jpg,rainy,city street,dawn/dusk
+chuva,3244,08688b9f-2889013f.jpg,rainy,city street,daytime
+chuva,3367,08aba9b5-9f0927ea.jpg,rainy,highway,night
+chuva,3374,08ad7534-57392f9d.jpg,rainy,highway,dawn/dusk
+chuva,3411,08bc375d-20a94856.jpg,rainy,city street,daytime
+chuva,3849,09db86ee-c9f4875b.jpg,rainy,city street,daytime
+chuva,4475,0b95721d-fb1789c4.jpg,rainy,city street,dawn/dusk
+chuva,4528,0bc866ed-65b95343.jpg,rainy,highway,daytime
+chuva,4676,0c2f0e6d-c9334af1.jpg,rainy,residential,dawn/dusk
+chuva,4677,0c2f230d-b520ff53.jpg,rainy,parking lot,daytime
+chuva,4937,0cc71303-887ac35f.jpg,rainy,city street,night
+chuva,5144,0d323cbd-f40bedbd.jpg,rainy,city street,daytime
+chuva,5221,0d5cc7fb-f05472a7.jpg,rainy,city street,daytime
+chuva,5279,0d82a02d-60a4654b.jpg,rainy,city street,night
+chuva,5423,0de9ebfa-d81de296.jpg,rainy,city street,daytime
+chuva,5468,0e14e3cd-978c579e.jpg,rainy,highway,daytime
+chuva,5618,0e7c79f9-049ebb6b.jpg,rainy,city street,night
+chuva,5827,0f062b89-8bad9b16.jpg,rainy,city street,daytime
+chuva,5851,0f1892c7-6da5a6cb.jpg,rainy,highway,night
+chuva,5864,0f21e7e2-b9153f33.jpg,rainy,city street,night
+chuva,6357,10af5310-38cadf93.jpg,rainy,city street,night
+chuva,6564,1126532f-58dc103e.jpg,rainy,highway,daytime
+chuva,6740,118a4edb-023d3e7f.jpg,rainy,highway,daytime
+chuva,6775,11a2b1bb-68ae30bb.jpg,rainy,highway,night
+chuva,6825,11c5dbd4-809028f4.jpg,rainy,city street,night
+chuva,6859,11dc1774-9647e9b0.jpg,rainy,residential,daytime
+chuva,6861,11dc1774-ace7a509.jpg,rainy,highway,daytime
+chuva,6866,11dc1774-fe9ed6d3.jpg,rainy,residential,daytime
+chuva,7146,128ed7c7-dcd2bc78.jpg,rainy,city street,night
+chuva,7164,129b62fc-44b12a9c.jpg,rainy,city street,night
+chuva,7477,13796ade-e12adb3b.jpg,rainy,city street,night
+chuva,7512,1393894e-548f06a8.jpg,rainy,residential,night
+chuva,7731,14306a74-50cdd915.jpg,rainy,city street,daytime
+chuva,7845,1478be55-f22296ef.jpg,rainy,city street,night
+chuva,7880,1494619f-87888b77.jpg,rainy,city street,daytime
+chuva,8015,14e5a47a-c076025f.jpg,rainy,city street,daytime
+chuva,8028,14eb5976-9df5234d.jpg,rainy,city street,daytime
+chuva,8067,15071028-af6060c8.jpg,rainy,undefined,night
+chuva,8082,150d9bb9-97941256.jpg,rainy,highway,daytime
+chuva,8117,1525a8d1-0851396f.jpg,rainy,city street,night
+chuva,8256,15760819-7372f08c.jpg,rainy,residential,night
+chuva,8390,15ce6834-a4362e42.jpg,rainy,city street,daytime
+chuva,8400,15d9b016-95ed0511.jpg,rainy,city street,night
+chuva,8459,15f89ba0-d8a70cb4.jpg,rainy,residential,dawn/dusk
+chuva,8676,1677894a-6d169bf8.jpg,rainy,residential,daytime
+chuva,8679,167a78e3-f955e2b6.jpg,rainy,highway,daytime
+chuva,8724,168a2c99-c74274d0.jpg,rainy,highway,daytime
+chuva,8846,16cb1401-cb86663d.jpg,rainy,city street,daytime
+chuva,8863,16d54ee3-9dbd900c.jpg,rainy,city street,dawn/dusk
+chuva,9323,17ffc2bb-7f08d1a5.jpg,rainy,city street,dawn/dusk
+chuva,9385,182b2e66-88b5998f.jpg,rainy,city street,night
+chuva,9400,18352ddd-25229b60.jpg,rainy,highway,night
+chuva,9572,18a439d8-12d30fcc.jpg,rainy,city street,daytime
+chuva,9786,1934af51-bb8cf269.jpg,rainy,highway,daytime
+chuva,9837,195808ff-01b2aa8d.jpg,rainy,city street,night
+chuva,9932,1997db96-a0a843a6.jpg,rainy,city street,daytime
+chuva,10184,1a3dc8be-62d054ea.jpg,rainy,city street,daytime
+chuva,10403,1abd6590-820d7f31.jpg,rainy,highway,dawn/dusk
+chuva,10458,1ace8368-4b3a6409.jpg,rainy,city street,night
+chuva,10499,1afb659b-548b37b5.jpg,rainy,city street,night
+chuva,10506,1b00a8b9-1a37016d.jpg,rainy,highway,night
+chuva,10509,1b0131b0-95aefd09.jpg,rainy,city street,night
+chuva,10578,1b3d412f-5ff082aa.jpg,rainy,city street,daytime
+chuva,10881,1c1c7174-037b9063.jpg,rainy,residential,night
+chuva,10921,1c230e2b-2a6b9fc6.jpg,rainy,city street,night
+chuva,11026,1c73e4c3-014ac969.jpg,rainy,city street,night
+chuva,11051,1c859ee5-9ba40a79.jpg,rainy,city street,night
+chuva,11305,1d288c57-918d5ae6.jpg,rainy,highway,night
+chuva,11411,1d7136ac-f97c032d.jpg,rainy,highway,daytime
+chuva,11543,1dbe57cf-8f8b15b1.jpg,rainy,highway,night
+chuva,11568,1dce2f42-ba6926fd.jpg,rainy,residential,daytime
+chuva,11652,1e0d57ee-54122b51.jpg,rainy,city street,daytime
+chuva,11715,1e3c65ba-f847b4df.jpg,rainy,city street,night
+chuva,12252,1f864b3f-40dfcddf.jpg,rainy,city street,dawn/dusk
+chuva,12260,1f864b3f-a736fa8b.jpg,rainy,city street,daytime
+chuva,12390,1fcc3df0-81be0ca4.jpg,rainy,city street,night
+chuva,12432,1fdc9865-15352017.jpg,rainy,city street,night
+chuva,12503,201f1ec0-038ff16d.jpg,rainy,highway,night
+chuva,12527,203689aa-90d26c96.jpg,rainy,city street,daytime
+chuva,12804,20c07e25-6d2d1448.jpg,rainy,city street,night
+chuva,12821,20cfbf5c-828cc143.jpg,rainy,city street,night
+chuva,12910,2109b015-411cd4d1.jpg,rainy,highway,night
+chuva,13318,21fcdca7-5fc35054.jpg,rainy,city street,night
+chuva,13424,222d61fa-4a59b227.jpg,rainy,highway,daytime
+chuva,13425,222d61fa-bdb60cac.jpg,rainy,city street,daytime
+chuva,13472,22442774-cbd1c4e9.jpg,rainy,city street,daytime
+chuva,13979,238f270f-fcd1f4b8.jpg,rainy,city street,daytime
+chuva,14200,24176f41-f90427e4.jpg,rainy,highway,daytime
+chuva,14669,2552b605-e1ad66fc.jpg,rainy,highway,night
+chuva,14740,2590d38d-98599615.jpg,rainy,residential,daytime
+chuva,14864,25d94f1b-4e317625.jpg,rainy,highway,daytime
+chuva,15130,26750c68-88700906.jpg,rainy,highway,daytime
+chuva,15176,2699a122-1926bdb5.jpg,rainy,residential,night
+chuva,15240,26c3e03a-5b658e3e.jpg,rainy,city street,daytime
+chuva,15574,279acb2b-eccd70a4.jpg,rainy,city street,night
+chuva,15646,27c8f34f-31dd1ae2.jpg,rainy,city street,daytime
+chuva,15748,281636dd-f68d72f2.jpg,rainy,city street,night
+chuva,15777,282d3253-67733ea7.jpg,rainy,city street,dawn/dusk
+chuva,16103,29050f73-bcbc478c.jpg,rainy,highway,night
+chuva,16529,2a174e91-c0cac39f.jpg,rainy,city street,daytime
+chuva,16592,2a43825d-c2d5b3f9.jpg,rainy,city street,night
+chuva,16655,2a664d12-de1b1006.jpg,rainy,city street,dawn/dusk
+chuva,16907,2b03d428-8abaa40f.jpg,rainy,city street,night
+chuva,17528,2c876279-b6638dc7.jpg,rainy,undefined,night
+chuva,17599,2cbcb585-0a29b53b.jpg,rainy,city street,daytime
+chuva,17630,2cd1cd35-1345c7b4.jpg,rainy,city street,dawn/dusk
+chuva,17687,2cfaa294-516e54bd.jpg,rainy,city street,night
+chuva,18173,2e54b87c-9e02b648.jpg,rainy,highway,daytime
+chuva,18341,2ebec16a-d08ed454.jpg,rainy,city street,night
+chuva,18377,2edc0511-41a0d547.jpg,rainy,city street,night
+chuva,18415,2eed41ba-bcd39d83.jpg,rainy,city street,night
+chuva,18777,2fc7852e-e73e230a.jpg,rainy,city street,night
+chuva,18857,2fea2c95-68a52407.jpg,rainy,city street,daytime
+chuva,18870,2ff3443a-e46a5f18.jpg,rainy,city street,daytime
+chuva,18982,3043475a-b26865cd.jpg,rainy,city street,night
+chuva,19050,307fe422-671d1b49.jpg,rainy,parking lot,daytime
+chuva,19100,30b13f7f-90cea216.jpg,rainy,city street,daytime
+chuva,19328,311ea96d-814f8ea1.jpg,rainy,highway,night
+chuva,19392,31496af3-c883df41.jpg,rainy,city street,daytime
+chuva,19411,3151e495-ab005543.jpg,rainy,city street,night
+chuva,19440,31686ca2-c70e8b39.jpg,rainy,highway,night
+chuva,19598,31d47207-25dcd777.jpg,rainy,city street,daytime
+chuva,19660,31fe3c4f-99ce7a78.jpg,rainy,city street,daytime
+chuva,19732,3224bf75-a8386d68.jpg,rainy,highway,night
+chuva,20191,3352a467-77b67ca7.jpg,rainy,city street,daytime
+chuva,20303,33ba8395-14f674b4.jpg,rainy,city street,night
+chuva,20500,34388031-9ad8408e.jpg,rainy,city street,night
+chuva,20722,34f0c10c-dbfd545a.jpg,rainy,city street,night
+chuva,20987,359097f0-3cbad2c0.jpg,rainy,residential,daytime
+chuva,21044,35b5dbfa-170fa042.jpg,rainy,city street,night
+chuva,21204,36065493-f52c6fe4.jpg,rainy,highway,daytime
+chuva,21688,3747c3d5-001bb264.jpg,rainy,highway,daytime
+chuva,22021,38053c0d-7488f75f.jpg,rainy,highway,daytime
+chuva,22493,394b4715-2eab087e.jpg,rainy,city street,daytime
+chuva,22504,395197a7-5072787a.jpg,rainy,city street,daytime
+chuva,22505,395197a7-ab28e593.jpg,rainy,city street,daytime
+chuva,22506,3952a585-a97738f9.jpg,rainy,city street,night
+chuva,22679,39b9d097-0bea7eed.jpg,rainy,city street,daytime
+chuva,22705,39ccdf51-c9c7bd64.jpg,rainy,highway,night
+chuva,22908,3a686dcb-58eaf72b.jpg,rainy,highway,night
+chuva,23013,3aa58326-e20699d5.jpg,rainy,city street,daytime
+chuva,23115,3ae0fc54-274d26ab.jpg,rainy,city street,daytime
+chuva,23387,3b7e8f34-4e1e7ecc.jpg,rainy,undefined,night
+chuva,23569,3be591f4-0a738953.jpg,rainy,city street,daytime
+chuva,23575,3be85fbd-719aba49.jpg,rainy,city street,daytime
+chuva,23595,3bfe7892-1d89aa18.jpg,rainy,highway,night
+chuva,23643,3c217df3-b9f0b428.jpg,rainy,city street,night
+chuva,23928,3cc67739-0a87a12b.jpg,rainy,city street,dawn/dusk
+chuva,24195,3d8eb262-33e140d9.jpg,rainy,city street,night
+chuva,24232,3da75143-61d3a98e.jpg,rainy,city street,daytime
+chuva,24889,3f512927-79646b71.jpg,rainy,city street,night
+chuva,24914,3f638f48-f6841adb.jpg,rainy,highway,daytime
+chuva,24915,3f65ff81-a4383d59.jpg,rainy,residential,daytime
+chuva,24978,3f952219-150adcf2.jpg,rainy,highway,night
+chuva,25030,3fb8a905-63c59dd9.jpg,rainy,city street,dawn/dusk
+chuva,25116,3fecff67-ce89f879.jpg,rainy,highway,night
+chuva,25171,40109b4d-0af9f59c.jpg,rainy,city street,daytime
+chuva,25194,401ca2ec-cdd714ac.jpg,rainy,highway,daytime
+chuva,25250,404749fa-b6c8e092.jpg,rainy,city street,night
+chuva,25251,4047c5fc-172e57b9.jpg,rainy,city street,night
+chuva,25264,40506824-78232711.jpg,rainy,city street,daytime
+chuva,25428,40d3f1dd-7f36367a.jpg,rainy,highway,night
+chuva,25707,418c491a-e85a3e81.jpg,rainy,city street,night
+chuva,25957,42364ef2-d26c75ee.jpg,rainy,city street,daytime
+chuva,26020,426b8692-16fb2da1.jpg,rainy,city street,daytime
+chuva,26156,42c1b94a-abe54b02.jpg,rainy,city street,night
+chuva,26274,43031162-b91c39b0.jpg,rainy,city street,night
+chuva,26305,431baec3-474c4118.jpg,rainy,highway,daytime
+chuva,26521,43ba3af9-61cb89dc.jpg,rainy,highway,night
+chuva,26611,43f354aa-68df3812.jpg,rainy,city street,daytime
+chuva,26617,43f3a733-29886da9.jpg,rainy,highway,dawn/dusk
+chuva,26774,445b6501-731e6fa8.jpg,rainy,city street,night
+chuva,27370,45e9ed46-a049ebea.jpg,rainy,city street,dawn/dusk
+chuva,27407,45fe4d4a-6e494c34.jpg,rainy,city street,night
+chuva,27573,467008a0-68ead0a2.jpg,rainy,city street,daytime
+chuva,27574,467008a0-a754c564.jpg,rainy,highway,daytime
+chuva,27669,46a7d013-036fdf2c.jpg,rainy,city street,night
+chuva,27811,4707a83b-2615be3b.jpg,rainy,residential,night
+chuva,27862,47276d25-20f24be1.jpg,rainy,city street,night
+chuva,28054,479604e3-3df7d9bd.jpg,rainy,highway,night
+chuva,28072,47a3a9c8-d62405d8.jpg,rainy,city street,daytime
+chuva,28197,4810d209-1b358a2a.jpg,rainy,city street,daytime
+chuva,28279,4840bbf9-131d3aec.jpg,rainy,city street,daytime
+chuva,28398,48a6356a-b57fbc32.jpg,rainy,highway,night
+chuva,28460,48c7ca96-4d0ce239.jpg,rainy,residential,daytime
+chuva,28560,49087130-0038de39.jpg,rainy,city street,daytime
+chuva,28685,496b279f-29bb61e3.jpg,rainy,city street,night
+chuva,28814,49bd2d34-e3175f26.jpg,rainy,residential,dawn/dusk
+chuva,28917,49e4aa79-e90c3aa4.jpg,rainy,highway,night
+chuva,28955,4a021d46-313bbb11.jpg,rainy,city street,daytime
+chuva,28983,4a1ae22d-fc71883d.jpg,rainy,highway,night
+chuva,28994,4a222c06-dae3a2c9.jpg,rainy,city street,daytime
+chuva,29111,4a833a8e-4976ddcd.jpg,rainy,city street,night
+chuva,29146,4a93cba4-d00f522f.jpg,rainy,city street,night
+chuva,29195,4aa3ce1a-aa546662.jpg,rainy,city street,daytime
+chuva,29208,4aa90768-42b32bad.jpg,rainy,city street,night
+chuva,29245,4ac4e453-7a8a9974.jpg,rainy,city street,daytime
+chuva,29410,4b43b43a-cae1dbdf.jpg,rainy,city street,daytime
+chuva,29448,4b661cd0-cd6452f7.jpg,rainy,city street,night
+chuva,29651,4bd4b103-6d73ead0.jpg,rainy,city street,night
+chuva,29671,4be632bb-11d29812.jpg,rainy,city street,daytime
+chuva,29930,4c7cda43-9ddf7a4c.jpg,rainy,city street,night
+chuva,30706,4e86ce85-0e1b36f2.jpg,rainy,highway,night
+chuva,30714,4e8a3499-d24d2746.jpg,rainy,city street,night
+chuva,30755,4ead46a0-b790ebb4.jpg,rainy,city street,daytime
+chuva,30844,4eed4d9c-793d0c5e.jpg,rainy,city street,daytime
+chuva,30926,4f2d0970-a819b80d.jpg,rainy,undefined,night
+chuva,30963,4f50efe7-96971f6b.jpg,rainy,city street,daytime
+chuva,30993,4f5d6825-8a7bec8d.jpg,rainy,city street,daytime
+chuva,31049,4f83b144-7cfe7cba.jpg,rainy,city street,night
+chuva,31056,4f86a97b-623e293a.jpg,rainy,city street,night
+chuva,31063,4f8eb25d-55c043d2.jpg,rainy,city street,daytime
+chuva,31110,4fac42d1-f01cb54a.jpg,rainy,city street,daytime
+chuva,31111,4fac42d1-f5548374.jpg,rainy,highway,daytime
+chuva,31208,4ff09065-664c141f.jpg,rainy,city street,daytime
+chuva,31218,4ff13f5f-065ad271.jpg,rainy,city street,night
+chuva,31280,501d031d-6b490cf5.jpg,rainy,city street,night
+chuva,31488,50a73a8f-df5bd0f6.jpg,rainy,city street,daytime
+chuva,31781,513d68a2-e776d323.jpg,rainy,city street,daytime
+chuva,32099,5205c74c-cba68560.jpg,rainy,highway,night
+chuva,32353,52a3c936-00832e7f.jpg,rainy,city street,daytime
+chuva,32578,532fe939-dce6f96a.jpg,rainy,city street,night
+chuva,32582,5332c607-13569c94.jpg,rainy,city street,night
+chuva,32630,5348544c-e6450002.jpg,rainy,highway,daytime
+chuva,32656,535e2984-c11846c2.jpg,rainy,city street,dawn/dusk
+chuva,32661,53618f75-9d54f21d.jpg,rainy,city street,daytime
+chuva,32677,536e0568-076db2b3.jpg,rainy,city street,night
+chuva,32933,5412d551-7a3433c1.jpg,rainy,city street,daytime
+chuva,33032,54404947-1fe902a7.jpg,rainy,city street,night
+chuva,33144,5484660d-fc634f7a.jpg,rainy,city street,night
+chuva,33159,548b737e-ae0bb3e5.jpg,rainy,city street,daytime
+chuva,33296,54ea83be-ce461fd7.jpg,rainy,city street,daytime
+chuva,33620,55adc0cf-358e683e.jpg,rainy,city street,night
+chuva,34075,56cdaff3-2edc7f4a.jpg,rainy,city street,night
+chuva,34099,56d5f31b-f7da8700.jpg,rainy,residential,daytime
+chuva,34305,5749b012-0d355e38.jpg,rainy,highway,daytime
+chuva,34467,57baa689-37205adc.jpg,rainy,highway,night
+chuva,34666,58174c0b-2c69ceba.jpg,rainy,city street,daytime
+chuva,34771,58621914-1dc436d6.jpg,rainy,city street,night
+chuva,34796,587ad91a-1576a8ba.jpg,rainy,highway,night
+chuva,34843,589d2fd1-58b0ad98.jpg,rainy,city street,daytime
+chuva,34909,58c2aaf0-262b2e4b.jpg,rainy,city street,dawn/dusk
+chuva,35106,592ce331-391c0b1c.jpg,rainy,highway,daytime
+chuva,35182,595d900c-22928404.jpg,rainy,highway,night
+chuva,35248,598b9219-a4a73e4c.jpg,rainy,highway,daytime
+chuva,35411,59eaccd9-1829fbeb.jpg,rainy,city street,daytime
+chuva,35500,5a2349c6-3a2d575d.jpg,rainy,city street,daytime
+chuva,35537,5a32723a-0757a638.jpg,rainy,city street,daytime
+chuva,35668,5aa04547-27efc4ff.jpg,rainy,city street,night
+chuva,35899,5b492010-3f8c00bf.jpg,rainy,city street,daytime
+chuva,36101,5bc2aaeb-d194aa7f.jpg,rainy,city street,daytime
+chuva,36143,5beb9d03-b25212f6.jpg,rainy,city street,daytime
+chuva,36181,5c02bbca-d07101da.jpg,rainy,parking lot,daytime
+chuva,36236,5c2c1ae8-6f9e0124.jpg,rainy,residential,daytime
+chuva,36367,5c6d92b6-04060619.jpg,rainy,highway,daytime
+chuva,36430,5ca3b52b-d18fa969.jpg,rainy,city street,night
+chuva,36431,5ca3fb25-63975ab2.jpg,rainy,city street,night
+chuva,37045,5e31d650-86fff763.jpg,rainy,highway,daytime
+chuva,37223,5ea18007-263f28d1.jpg,rainy,highway,daytime
+chuva,37224,5ea18007-9e0d65b6.jpg,rainy,city street,dawn/dusk
+chuva,37383,5f0b5c6f-23aeb9df.jpg,rainy,city street,daytime
+chuva,37588,5f9e9266-78dac9cc.jpg,rainy,highway,dawn/dusk
+chuva,37928,6079fb0d-4f7ab9cf.jpg,rainy,city street,night
+chuva,37931,607d5765-23a56cbc.jpg,rainy,residential,daytime
+chuva,38000,60a578a9-e424caf3.jpg,rainy,highway,daytime
+chuva,38156,610adb36-b95ab29a.jpg,rainy,highway,night
+chuva,38286,616c7e91-bb12163e.jpg,rainy,city street,daytime
+chuva,38582,622f5d22-6adf8586.jpg,rainy,city street,daytime
+chuva,38792,62c4bc87-d906c84d.jpg,rainy,city street,daytime
+chuva,39012,636cbc0a-45761107.jpg,rainy,city street,night
+chuva,39197,63f67f66-afdfbca1.jpg,rainy,city street,daytime
+chuva,39298,64451ee1-a59697e1.jpg,rainy,city street,daytime
+chuva,39299,64451ee1-aace66a3.jpg,rainy,city street,daytime
+chuva,39596,651a4942-11cf7402.jpg,rainy,city street,daytime
+chuva,39790,65a6cdc6-51c579de.jpg,rainy,city street,night
+chuva,40042,6647baa5-5776970b.jpg,rainy,city street,dawn/dusk
+chuva,40252,66b204ce-4da22e3b.jpg,rainy,city street,night
+chuva,40286,66c6f328-0fe19325.jpg,rainy,city street,daytime
+chuva,40344,66ed5ea1-d87de781.jpg,rainy,city street,daytime
+chuva,40708,67d809f9-f6489b86.jpg,rainy,city street,night
+chuva,40810,681988a8-8feb9cb5.jpg,rainy,city street,daytime
+chuva,40876,684d6b4f-3a25c970.jpg,rainy,city street,night
+chuva,41154,690cf7e5-59344941.jpg,rainy,city street,night
+chuva,41276,6956be29-73a21276.jpg,rainy,city street,night
+chuva,41561,6a16466b-2fa01090.jpg,rainy,highway,daytime
+chuva,41575,6a20a7a8-253a44bb.jpg,rainy,city street,daytime
+chuva,41630,6a42c0ab-b293579a.jpg,rainy,city street,night
+chuva,41777,6aa35f83-8e648c8d.jpg,rainy,city street,night
+chuva,41824,6ac4e75c-bf67ad9a.jpg,rainy,city street,night
+chuva,41837,6ad31769-07d6dcf3.jpg,rainy,city street,night
+chuva,42285,6bfc3680-87c89cd7.jpg,rainy,city street,daytime
+chuva,42297,6c03a466-c7ce551f.jpg,rainy,city street,daytime
+chuva,42315,6c0c1e58-e80e1f5a.jpg,rainy,city street,daytime
+chuva,42624,6cddacfb-aebd5738.jpg,rainy,city street,night
+chuva,42720,6d0c0f2d-84932b7d.jpg,rainy,city street,night
+chuva,43125,6e25e011-f640d6c5.jpg,rainy,city street,night
+chuva,43223,6e63641f-1d263509.jpg,rainy,city street,night
+chuva,43251,6e7ab19e-5b2202dc.jpg,rainy,highway,daytime
+chuva,43297,6e9cf7a9-bba853ef.jpg,rainy,city street,night
+chuva,43364,6eca5538-30820e8c.jpg,rainy,city street,night
+chuva,43365,6eca5538-f8b8833d.jpg,rainy,city street,night
+chuva,43577,6f48bbd6-27f80c5f.jpg,rainy,city street,daytime
+chuva,43630,6f6f96df-d4c88c42.jpg,rainy,city street,daytime
+chuva,43754,6fc343cc-1a64c5cd.jpg,rainy,residential,daytime
+chuva,43903,700d41af-cc9b02c3.jpg,rainy,city street,daytime
+chuva,44004,70554bc6-1b7377e8.jpg,rainy,city street,daytime
+chuva,44610,71d77930-91ffded1.jpg,rainy,residential,night
+chuva,45258,73760969-608ce42b.jpg,rainy,highway,daytime
+chuva,45259,73760969-6fbc0868.jpg,rainy,highway,daytime
+chuva,45613,7443f60f-6a5a5d05.jpg,rainy,city street,night
+chuva,45624,744b2bc1-9c1e63ad.jpg,rainy,residential,night
+chuva,45649,745f1588-826f152a.jpg,rainy,city street,daytime
+chuva,45660,746aa3ba-267ff847.jpg,rainy,city street,night
+chuva,45668,746ed20b-7febafcd.jpg,rainy,city street,night
+chuva,45793,74b36c56-0e608b73.jpg,rainy,highway,night
+chuva,45794,74b36c56-27c5e141.jpg,rainy,city street,night
+chuva,45851,74e2b670-6c978b79.jpg,rainy,city street,daytime
+chuva,45853,74e2b670-a6ac5c90.jpg,rainy,city street,daytime
+chuva,45950,75243c2a-1b4a9b38.jpg,rainy,highway,night
+chuva,46085,7562841b-bad407c3.jpg,rainy,undefined,night
+chuva,46100,756ca984-648fed7a.jpg,rainy,city street,daytime
+chuva,46132,7583a285-fcb0e61f.jpg,rainy,city street,night
+chuva,46297,760dbea1-5898cd26.jpg,rainy,residential,daytime
+chuva,46544,76a91d30-4e55bf45.jpg,rainy,city street,night
+chuva,46594,76cc663a-de787a89.jpg,rainy,highway,dawn/dusk
+chuva,46637,76e83a1d-6b9de708.jpg,rainy,residential,daytime
+chuva,46939,779e699a-36928a3a.jpg,rainy,city street,night
+chuva,47451,78f159be-bcd1c4c8.jpg,rainy,city street,night
+chuva,47473,79062d5b-4935cc23.jpg,rainy,city street,daytime
+chuva,47519,791d7e66-3edaaa8e.jpg,rainy,city street,night
+chuva,47648,79710f9a-2cd1b646.jpg,rainy,city street,daytime
+chuva,47651,79742f3a-f6759640.jpg,rainy,city street,daytime
+chuva,47729,79a13797-a1f38a63.jpg,rainy,highway,night
+chuva,47740,79aebb19-29d2cd99.jpg,rainy,highway,daytime
+chuva,47754,79b213df-34db0859.jpg,rainy,residential,dawn/dusk
+chuva,47813,79d05942-4dfb5df4.jpg,rainy,city street,dawn/dusk
+chuva,48505,7b908547-5cfd0f25.jpg,rainy,city street,night
+chuva,48562,7bbb1765-c9ed9266.jpg,rainy,highway,night
+chuva,48719,7c2747e6-92ad263f.jpg,rainy,city street,daytime
+chuva,48720,7c2747e6-bb49d3b2.jpg,rainy,city street,daytime
+chuva,48960,7cbe159b-8beb3e1b.jpg,rainy,highway,daytime
+chuva,48982,7cca8a7d-79ed7c38.jpg,rainy,city street,daytime
+chuva,49246,7d7b9225-6d8df789.jpg,rainy,city street,daytime
+chuva,49278,7d93ed52-deffbce6.jpg,rainy,highway,daytime
+chuva,49468,7e22f4fa-49bbd2ec.jpg,rainy,city street,night
+chuva,49516,7e45be30-dcfc1077.jpg,rainy,highway,night
+chuva,49733,7ecb7e79-9f219f75.jpg,rainy,city street,daytime
+chuva,49734,7ecb7e79-b092fd0d.jpg,rainy,residential,daytime
+chuva,50135,7fc9d1e0-e10288ca.jpg,rainy,city street,daytime
+chuva,50162,7fdba566-2b9b7b5c.jpg,rainy,highway,daytime
+chuva,50237,801cf82a-f5d5d170.jpg,rainy,highway,daytime
+chuva,50804,81954ed3-647aea42.jpg,rainy,highway,night
+chuva,50899,81e88ad2-a640f074.jpg,rainy,city street,daytime
+chuva,51157,82ab1b21-cb1f8c63.jpg,rainy,city street,daytime
+chuva,51426,8359526c-c9f5cc97.jpg,rainy,highway,daytime
+chuva,51462,837720d7-f532009e.jpg,rainy,city street,dawn/dusk
+chuva,51697,84082729-ef76f9ca.jpg,rainy,city street,dawn/dusk
+chuva,51718,8413f861-73fc961e.jpg,rainy,city street,daytime
+chuva,51999,84b8ba30-f46a611c.jpg,rainy,parking lot,daytime
+chuva,52113,84f6901e-347142be.jpg,rainy,highway,night
+chuva,52181,851adb72-a2710ccb.jpg,rainy,city street,daytime
+chuva,52281,855fe735-b22a069e.jpg,rainy,highway,daytime
+chuva,52345,858ef9dd-52a0eeac.jpg,rainy,city street,daytime
+chuva,52480,85edaa8d-d4a9c771.jpg,rainy,city street,night
+chuva,52501,85f3f250-eeb5d328.jpg,rainy,highway,night
+chuva,52766,869e22da-100d25f4.jpg,rainy,city street,daytime
+chuva,53027,8759dd07-4da00cb1.jpg,rainy,city street,daytime
+chuva,53181,87c8af72-2890021b.jpg,rainy,highway,daytime
+chuva,53448,88901fd7-a785b883.jpg,rainy,city street,night
+chuva,53705,89222ff1-25c9c415.jpg,rainy,highway,night
+chuva,53817,8967d144-042a5b0f.jpg,rainy,city street,daytime
+chuva,53819,8967d144-e3e258b1.jpg,rainy,city street,daytime
+chuva,53925,89a9f80f-7db7e69a.jpg,rainy,city street,night
+chuva,53944,89b2fe92-30dc8dc4.jpg,rainy,city street,night
+chuva,54025,89e3b51f-a0b2e110.jpg,rainy,city street,night
+chuva,54357,8ab12dec-3b170891.jpg,rainy,city street,daytime
+chuva,54869,8bea1796-885a4ce8.jpg,rainy,city street,night
+chuva,54891,8bf799f2-336c3199.jpg,rainy,city street,night
+chuva,54939,8c13ec8a-397bf90b.jpg,rainy,city street,daytime
+chuva,55013,8c4aa33b-72eea9e0.jpg,rainy,city street,daytime
+chuva,55207,8cc99f48-ca215966.jpg,rainy,city street,dawn/dusk
+chuva,55656,8df8ff40-1d09c97a.jpg,rainy,city street,night
+chuva,55830,8e68d8db-f8728971.jpg,rainy,city street,night
+chuva,56775,90c4d040-61fa79ee.jpg,rainy,city street,daytime
+chuva,56861,90fb3e17-e8a501da.jpg,rainy,city street,daytime
+chuva,57049,917ced6f-ef20502d.jpg,rainy,city street,night
+chuva,57314,925129f1-8588dec4.jpg,rainy,highway,daytime
+chuva,57315,925129f1-cfe45ded.jpg,rainy,city street,daytime
+chuva,57359,9277081e-1e6e9d19.jpg,rainy,city street,night
+chuva,57575,932c1c93-91f79869.jpg,rainy,city street,dawn/dusk
+chuva,57599,933a5cbf-0bd596ad.jpg,rainy,city street,daytime
+chuva,57602,933a5cbf-d985041e.jpg,rainy,city street,daytime
+chuva,57787,93a17dad-f2d37d49.jpg,rainy,city street,night
+chuva,57790,93a242ad-6862b165.jpg,rainy,city street,daytime
+chuva,57902,93f36599-414ca836.jpg,rainy,highway,night
+chuva,57910,93f738a7-773b3761.jpg,rainy,highway,night
+chuva,58149,94b67524-b24569c8.jpg,rainy,highway,daytime
+chuva,58335,952e01e3-d12addd6.jpg,rainy,city street,daytime
+chuva,58578,95c23d07-40a1aa5a.jpg,rainy,highway,dawn/dusk
+chuva,58776,96422c61-13d324c1.jpg,rainy,city street,daytime
+chuva,58962,96be86fa-46c828c3.jpg,rainy,highway,daytime
+chuva,59298,97a17767-15ee9cf5.jpg,rainy,city street,daytime
+chuva,59461,97f5b4ae-0c165de0.jpg,rainy,city street,night
+chuva,59476,9800795a-95315cdf.jpg,rainy,city street,daytime
+chuva,59529,98216e09-8a394583.jpg,rainy,city street,night
+chuva,59544,982c3f4c-409a33ba.jpg,rainy,highway,night
+chuva,59688,987b8aba-bcb622f9.jpg,rainy,residential,daytime
+chuva,59769,98a681c8-e0871c2f.jpg,rainy,residential,daytime
+chuva,59864,98e34ad2-caba2ee1.jpg,rainy,city street,dawn/dusk
+chuva,59892,98f94b41-c60beae7.jpg,rainy,city street,daytime
+chuva,59970,9928dcae-a86964d4.jpg,rainy,highway,daytime
+chuva,60030,994e914e-03bb61e3.jpg,rainy,city street,daytime
+chuva,60089,99869f9a-4493b829.jpg,rainy,residential,night
+chuva,60137,99ac8fa4-b5baed25.jpg,rainy,city street,night
+chuva,60173,99bfb995-2c362a1d.jpg,rainy,city street,night
+chuva,60174,99bfb995-3c119721.jpg,rainy,residential,night
+chuva,60313,9a0dd6b2-3ad004b1.jpg,rainy,city street,daytime
+chuva,60460,9a714c2d-cd711a81.jpg,rainy,city street,daytime
+chuva,60724,9b1d552b-dc67c3f7.jpg,rainy,city street,night
+chuva,60890,9b8de371-808df127.jpg,rainy,city street,night
+chuva,60931,9baca89a-fe357749.jpg,rainy,city street,night
+chuva,60947,9bb14814-4dde6ed3.jpg,rainy,city street,daytime
+chuva,61259,9c72f50d-8c22cce0.jpg,rainy,city street,night
+chuva,61548,9d5c34b1-a81c0f9c.jpg,rainy,city street,daytime
+chuva,61583,9d68faf5-179d775f.jpg,rainy,city street,night
+chuva,61672,9db46eb8-2cf168c4.jpg,rainy,city street,night
+chuva,61705,9dc6e7d0-8fb686ca.jpg,rainy,highway,night
+chuva,61759,9dfcaca7-702da539.jpg,rainy,residential,daytime
+chuva,61854,9e4a1e38-59775ffb.jpg,rainy,city street,dawn/dusk
+chuva,61882,9e5c9c86-7992c1ec.jpg,rainy,city street,night
+chuva,61927,9e75b2a9-98437b5b.jpg,rainy,city street,daytime
+chuva,61966,9e87dbe5-51d4e49a.jpg,rainy,city street,night
+chuva,62133,9eedb397-ce722988.jpg,rainy,city street,daytime
+chuva,62263,9f288a64-8291d247.jpg,rainy,residential,daytime
+chuva,62617,9fea41ff-333a880f.jpg,rainy,city street,night
+chuva,62739,a02e533a-13d366ad.jpg,rainy,city street,daytime
+chuva,62747,a0371904-04f24e93.jpg,rainy,city street,night
+chuva,62748,a0371904-18bb84c0.jpg,rainy,highway,night
+chuva,62943,a0b16d64-2847ae07.jpg,rainy,city street,night
+chuva,63249,a17241f2-2f58aff9.jpg,rainy,residential,daytime
+chuva,63428,a1f981a6-a89bbd22.jpg,rainy,city street,night
+chuva,63431,a1ff6d8a-e7ff2c23.jpg,rainy,city street,daytime
+chuva,63783,a2ecbfb2-e6af4aac.jpg,rainy,highway,night
+chuva,63931,a32dd37b-40813ee5.jpg,rainy,city street,night
+chuva,64053,a381a874-6515cbf6.jpg,rainy,city street,daytime
+chuva,64762,a5266b69-1c634f21.jpg,rainy,city street,daytime
+chuva,64822,a55bf6a5-45499cd2.jpg,rainy,highway,night
+chuva,64859,a5753e44-35c532d6.jpg,rainy,city street,dawn/dusk
+chuva,64878,a57caf7c-96fffbd9.jpg,rainy,city street,night
+chuva,65061,a5dd241e-e61c0e76.jpg,rainy,city street,daytime
+chuva,65081,a5e87b5a-cfef725d.jpg,rainy,highway,dawn/dusk
+chuva,65213,a626f901-73f6e562.jpg,rainy,city street,daytime
+chuva,65260,a6369e08-3744b1ce.jpg,rainy,city street,night
+chuva,65503,a6fc78bc-3e074587.jpg,rainy,residential,daytime
+chuva,65715,a7825612-4eb00b8d.jpg,rainy,city street,daytime
+chuva,65716,a7825612-cceb24d2.jpg,rainy,city street,dawn/dusk
+chuva,65799,a7b8e8a9-9bb3d68f.jpg,rainy,residential,night
+chuva,65906,a7faa3f6-23dd131d.jpg,rainy,highway,night
+chuva,66387,a91a5821-201922d4.jpg,rainy,city street,daytime
+chuva,66388,a91cf797-b4202d56.jpg,rainy,highway,night
+chuva,66520,a96ac60a-f5ac5098.jpg,rainy,city street,night
+chuva,66656,a9b7b0ad-22cef56a.jpg,rainy,city street,night
+chuva,67157,ab25f06f-27247e1e.jpg,rainy,city street,daytime
+chuva,67223,ab54acf3-d6373789.jpg,rainy,city street,daytime
+chuva,67299,ab87b266-70484eee.jpg,rainy,city street,night
+chuva,67336,aba4d491-551d314b.jpg,rainy,highway,night
+chuva,67338,aba4d491-d33d9046.jpg,rainy,highway,night
+chuva,67576,ac330462-aa81b57c.jpg,rainy,highway,night
+chuva,67789,acb4836e-bfd6f46f.jpg,rainy,city street,night
+chuva,68050,ad4f840e-446f6ff8.jpg,rainy,city street,daytime
+chuva,68143,ad930b5f-36f46e0f.jpg,rainy,city street,night
+chuva,68334,ae0497e3-089eb03a.jpg,rainy,highway,night
+chuva,68347,ae0a5c3d-b53834ff.jpg,rainy,city street,daytime
+chuva,68848,af2fe9d3-7fbd0263.jpg,rainy,highway,daytime
+chuva,68910,af584be8-3b287ab0.jpg,rainy,city street,daytime
+chuva,69154,aff19944-a9a68151.jpg,rainy,city street,daytime
+chuva,69167,aff996cb-0cff5251.jpg,rainy,city street,night
+chuva,69643,b11c4e86-32cb6229.jpg,rainy,city street,daytime
+chuva,69955,fdf1e7d5-b422225c.jpg,rainy,city street,daytime
