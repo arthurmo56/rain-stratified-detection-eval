@@ -1,0 +1,12 @@
+{
+  "gerado_em": "2026-11-15T20:15:40",
+  "script": "experimentos/deteccao/sondagem_locateanything.py",
+  "commit_codigo": "a3071d01ccda0aa454a9ebbfdafdf8eee700d0d4",
+  "runs_das_folhas": [
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline"
+  ],
+  "n_caixas_locateanything": 509,
+  "caixas_sem_area_descartadas": 140
+}

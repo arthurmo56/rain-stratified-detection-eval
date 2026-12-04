@@ -1,0 +1,50 @@
+{
+  "sondagem_id": "20261115-1941-locateanything-casos_extremos",
+  "data": "2026-11-15T19:41:10-03:00",
+  "status": "concluida",
+  "modelo": "nvidia/LocateAnything-3B",
+  "revisao": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+  "dtype": "bfloat16",
+  "atencao": "sdpa",
+  "prompt": "Locate all the instances that matches the following description: person</c>car</c>truck</c>bus</c>train</c>motorcycle</c>bicycle</c>traffic light.",
+  "classes": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light"
+  ],
+  "geracao": {
+    "generation_mode": "hybrid",
+    "max_new_tokens": 8192,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "repetition_penalty": 1.1,
+    "use_cache": true
+  },
+  "repeticoes": 2,
+  "pacote_sha256": "ee951fe898935b37aafe90af283755f5ff48b1fa48ffbe80361811054a9462a3",
+  "zip_sha256": "f91352c9b33831b7514226f7ce38d7f65ab9ff9478c005a4659d3f0fb18ae5cc",
+  "n_imagens": 24,
+  "limite_teste": null,
+  "script_sha256": "245d34a723d58774fc3a4469aeb35e9131fea9910fc5f35f76a197597dc04cb7",
+  "python": "3.13.16",
+  "bibliotecas": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "torchvision": "0.29.1+cu130",
+    "pillow": "11.3.0",
+    "numpy": "2.4.6",
+    "peft": "0.21.2"
+  },
+  "gpu": "NVIDIA L4",
+  "cpus": 12,
+  "carga_modelo_s": 53.6,
+  "nota": "Texto cru do modelo, sem interpretar. Sem score por caixa: nao ha mAP.",
+  "duracao_s": 236.6,
+  "repeticoes_todas_iguais": true,
+  "memoria_gpu_pico_gb": 8.45
+}

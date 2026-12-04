@@ -1,0 +1,434 @@
+[
+ {
+  "folha": 1,
+  "file_name": "c595de6c-1fe5d3df.jpg",
+  "image_id": 7985,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><565><130><683></box><box><202><560><268><628></box><box><255><551><288><614></box><box><277><547><309><607></box><box><302><558><320><600></box><box><312><550><380><631></box><box><316><553><330><579></box><box><373><557><391><576></box><box><388><561><402><575></box><box><400><562><423><574></box><box><424><556><438><572></box><box><442><554><455><571></box><box><470><556><473><569></box><box><472><556><480><572></box><box><477><549><488><572></box><box><484><544><495><578></box><box><489><538><538><608></box><box><536><546><545><593></box><box><541><550><566><601></box><box><552><549><584><611></box><box><573><546><623><624></box><box><609><524><684><642></box><box><645><522><777><671></box><box><727><539><970><732></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><427><533><434><543></box><box><456><531><462><542></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><565><130><683></box><box><202><560><268><628></box><box><255><551><288><614></box><box><277><547><309><607></box><box><302><558><320><600></box><box><312><550><380><631></box><box><316><553><330><579></box><box><373><557><391><576></box><box><388><561><402><575></box><box><400><562><423><574></box><box><424><556><438><572></box><box><442><554><455><571></box><box><470><556><473><569></box><box><472><556><480><572></box><box><477><549><488><572></box><box><484><544><495><578></box><box><489><538><538><608></box><box><536><546><545><593></box><box><541><550><566><601></box><box><552><549><584><611></box><box><573><546><623><624></box><box><609><524><684><642></box><box><645><522><777><671></box><box><727><539><970><732></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><427><533><434><543></box><box><456><531><462><542></box><|im_end|>"
+  ],
+  "segundos": [
+   5.6,
+   2.95
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 2,
+  "file_name": "b9d34460-eb5b8d34.jpg",
+  "image_id": 3172,
+  "grupo": "chuva",
+  "estrato": "combinacao",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><542><23><635></box><box><20><529><120><621></box><box><112><517><186><593></box><box><173><499><245><581></box><box><320><503><355><531></box><box><341><379><577><767></box><box><541><433><634><606></box><box><670><414><791><589></box><box><723><432><999><712></box><box><941><435><980><457></box><ref>truck</ref><box><261><500><322><539></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><291><351><298><392></box><box><293><446><302><465></box><box><402><331><409><367></box><box><412><333><420><365></box><box><657><335><665><364></box><box><666><336><673><362></box><box><744><343><752><375></box><box><761><388><766><401></box><box><888><378><895><394></box><box><905><304><916><340></box><box><920><396><927><417></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><542><23><635></box><box><20><529><120><621></box><box><112><517><186><593></box><box><173><499><245><581></box><box><320><503><355><531></box><box><341><379><577><767></box><box><541><433><634><606></box><box><670><414><791><589></box><box><723><432><999><712></box><box><941><435><980><457></box><ref>truck</ref><box><261><500><322><539></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><291><351><298><392></box><box><293><446><302><465></box><box><402><331><409><367></box><box><412><333><420><365></box><box><657><335><665><364></box><box><666><336><673><362></box><box><744><343><752><375></box><box><761><388><766><401></box><box><888><378><895><394></box><box><905><304><916><340></box><box><920><396><927><417></box><|im_end|>"
+  ],
+  "segundos": [
+   3.24,
+   3.25
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 3,
+  "file_name": "c5d864fa-20290c25.jpg",
+  "image_id": 8101,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><508><177><661></box><box><162><531><209><583></box><box><359><510><405><554></box><box><395><504><420><542></box><box><416><506><441><538></box><box><434><507><452><535></box><box><448><503><462><529></box><box><455><408><999><835></box><box><459><501><473><525></box><box><477><490><516><511></box><box><520><482><530><551></box><box><527><464><634><549></box><box><534><483><584><547></box><box><559><461><698><544></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><508><177><661></box><box><162><531><209><583></box><box><359><510><405><554></box><box><395><504><420><542></box><box><416><506><441><538></box><box><434><507><452><535></box><box><448><503><462><529></box><box><455><408><999><835></box><box><459><501><473><525></box><box><477><490><516><511></box><box><520><482><530><551></box><box><527><464><634><549></box><box><534><483><584><547></box><box><559><461><698><544></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>"
+  ],
+  "segundos": [
+   2.44,
+   2.43
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 4,
+  "file_name": "c038cdca-4df5e979.jpg",
+  "image_id": 5711,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><342><27><521></box><box><23><351><112><531></box><box><109><350><195><525></box><box><288><354><355><474></box><box><366><356><434><482></box><box><423><353><530><558></box><box><441><372><509><412></box><box><652><368><745><475></box><box><738><371><827><478></box><box><823><369><962><481></box><box><952><367><999><483></box><ref>truck</ref><box><20><231><223><494></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><342><27><521></box><box><23><351><112><531></box><box><109><350><195><525></box><box><288><354><355><474></box><box><366><356><434><482></box><box><423><353><530><558></box><box><441><372><509><412></box><box><652><368><745><475></box><box><738><371><827><478></box><box><823><369><962><481></box><box><952><367><999><483></box><ref>truck</ref><box><20><231><223><494></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>"
+  ],
+  "segundos": [
+   3.1,
+   3.14
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 5,
+  "file_name": "bca10f4f-2deaf782.jpg",
+  "image_id": 4230,
+  "grupo": "chuva",
+  "estrato": "sem_tipo",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><441><464><455><531></box><box><452><467><470><544></box><box><473><469><491><551></box><box><605><474><638><581></box><box><641><476><662><582></box><box><659><475><677><583></box><box><770><468><805><635></box><box><920><465><962><753></box><box><948><462><998><776></box><ref>car</ref><box><166><433><312><636></box><box><384><461><409><517></box><box><405><471><427><529></box><box><416><483><445><538></box><box><670><485><834><600></box><box><830><521><855><593></box><box><866><511><934><607></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><45><361><55><389></box><box><56><364><66><390></box><box><241><193><255><253></box><box><259><194><275><251></box><box><498><254><512><303></box><box><629><436><639><458></box><box><648><439><661><460></box><box><655><399><668><421></box><|im_end|>",
+   "<ref>person</ref><box><441><464><455><531></box><box><452><467><470><544></box><box><473><469><491><551></box><box><605><474><638><581></box><box><641><476><662><582></box><box><659><475><677><583></box><box><770><468><805><635></box><box><920><465><962><753></box><box><948><462><998><776></box><ref>car</ref><box><166><433><312><636></box><box><384><461><409><517></box><box><405><471><427><529></box><box><416><483><445><538></box><box><670><485><834><600></box><box><830><521><855><593></box><box><866><511><934><607></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><45><361><55><389></box><box><56><364><66><390></box><box><241><193><255><253></box><box><259><194><275><251></box><box><498><254><512><303></box><box><629><436><639><458></box><box><648><439><661><460></box><box><655><399><668><421></box><|im_end|>"
+  ],
+  "segundos": [
+   3.98,
+   3.95
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 6,
+  "file_name": "bcc5eb03-0660b926.jpg",
+  "image_id": 4320,
+  "grupo": "chuva",
+  "estrato": "sem_tipo",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><155><518><180><614></box><box><745><544><770><640></box><box><852><546><873><651></box><ref>car</ref><box><316><543><370><615></box><box><362><547><384><596></box><box><380><549><405><586></box><box><402><542><412><579></box><box><409><551><427><576></box><box><459><550><477><567></box><box><484><553><502><568></box><box><552><554><520><569></box><box><555><556><575><581></box><box><591><557><605><585></box><box><602><558><627><589></box><box><638><561><659><600></box><box><655><565><684><603></box><box><680><564><712><607></box><box><702><562><741><618></box><box><734><572><805><624></box><box><791><574><877><643></box><box><884><582><999><786></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><0><14><9><50></box><box><238><460><252><488></box><box><357><279><369><333></box><box><373><281><388><331></box><box><538><501><545><521></box><box><744><356><755><399></box><box><918><510><927><531></box><box><926><479><938><511></box><|im_end|>",
+   "<ref>person</ref><box><155><518><180><614></box><box><745><544><770><640></box><box><852><546><873><651></box><ref>car</ref><box><316><543><370><615></box><box><362><547><384><596></box><box><380><549><405><586></box><box><402><542><412><579></box><box><409><551><427><576></box><box><459><550><477><567></box><box><484><553><502><568></box><box><552><554><520><569></box><box><555><556><575><581></box><box><591><557><605><585></box><box><602><558><627><589></box><box><638><561><659><600></box><box><655><565><684><603></box><box><680><564><712><607></box><box><702><562><741><618></box><box><734><572><805><624></box><box><791><574><877><643></box><box><884><582><999><786></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><0><14><9><50></box><box><238><460><252><488></box><box><357><279><369><333></box><box><373><281><388><331></box><box><538><501><545><521></box><box><744><356><755><399></box><box><918><510><927><531></box><box><926><479><938><511></box><|im_end|>"
+  ],
+  "segundos": [
+   4.0,
+   3.98
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 7,
+  "file_name": "c1b93aa0-3f3c05a3.jpg",
+  "image_id": 6407,
+  "grupo": "chuva",
+  "estrato": "sem_tipo",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><581><59><697></box><box><38><579><216><726></box><box><502><538><570><664></box><box><591><565><620><615></box><box><641><558><666><606></box><box><645><510><834><746></box><box><830><551><941><661></box><box><934><576><999><689></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><618><514><627><536></box><box><640><531><648><564></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><581><59><697></box><box><38><579><216><726></box><box><502><538><570><664></box><box><591><565><620><615></box><box><641><558><666><606></box><box><645><510><834><746></box><box><830><551><941><661></box><box><934><576><999><689></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><618><514><627><536></box><box><640><531><648><564></box><|im_end|>"
+  ],
+  "segundos": [
+   2.58,
+   2.66
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 8,
+  "file_name": "bf1af4ce-dcf62242.jpg",
+  "image_id": 5282,
+  "grupo": "chuva",
+  "estrato": "sem_tipo",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><52><333><105><426></box><box><605><268><623><343></box><box><621><254><643><347></box><box><716><232><752><375></box><ref>car</ref><box><0><357><102><606></box><box><95><279><366><679></box><box><327><285><420><440></box><box><409><314><441><389></box><box><438><312><466><371></box><box><462><300><480><358></box><box><477><304><509><406></box><box><498><265><625><443></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><313><204><323><238></box><box><405><281><412><303></box><box><430><282><434><301></box><box><455><168><464><225></box><|im_end|>",
+   "<ref>person</ref><box><52><333><105><426></box><box><605><268><623><343></box><box><621><254><643><347></box><box><716><232><752><375></box><ref>car</ref><box><0><357><102><606></box><box><95><279><366><679></box><box><327><285><420><440></box><box><409><314><441><389></box><box><438><312><466><371></box><box><462><300><480><358></box><box><477><304><509><406></box><box><498><265><625><443></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><313><204><323><238></box><box><405><281><412><303></box><box><430><282><434><301></box><box><455><168><464><225></box><|im_end|>"
+  ],
+  "segundos": [
+   2.61,
+   2.71
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 9,
+  "file_name": "b447a3cf-10656b18.jpg",
+  "image_id": 980,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><361><77><426></box><box><434><371><488><464></box><box><480><381><498><408></box><box><502><383><538><425></box><box><534><385><584><440></box><box><580><382><627><450></box><box><848><397><895><433></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><223><60><241><106></box><box><245><244><262><279></box><box><409><324><416><343></box><box><494><326><501><342></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><361><77><426></box><box><434><371><488><464></box><box><480><381><498><408></box><box><502><383><538><425></box><box><534><385><584><440></box><box><580><382><627><450></box><box><848><397><895><433></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><223><60><241><106></box><box><245><244><262><279></box><box><409><324><416><343></box><box><494><326><501><342></box><|im_end|>"
+  ],
+  "segundos": [
+   2.57,
+   2.51
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 10,
+  "file_name": "c11a0015-fc7c0b35.jpg",
+  "image_id": 6078,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><310><273><674></box><box><345><392><409><453></box><box><438><388><473><429></box><box><488><385><541><468></box><box><720><364><795><433></box><box><791><361><834><446></box><box><830><358><920><450></box><box><912><342><999><467></box><ref>truck</ref><box><241><261><362><504></box><box><573><258><655><426></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><310><273><674></box><box><345><392><409><453></box><box><438><388><473><429></box><box><488><385><541><468></box><box><720><364><795><433></box><box><791><361><834><446></box><box><830><358><920><450></box><box><912><342><999><467></box><ref>truck</ref><box><241><261><362><504></box><box><573><258><655><426></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>"
+  ],
+  "segundos": [
+   2.02,
+   2.02
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 11,
+  "file_name": "b2156f8e-72e1547c.jpg",
+  "image_id": 147,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><466><469><485><492></box><box><520><471><532><488></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><473><440><477><454></box><box><484><438><491><453></box><box><496><439><502><456></box><box><512><442><518><457></box><box><525><443><531><458></box><box><540><444><547><460></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><466><469><485><492></box><box><520><471><532><488></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><473><440><477><454></box><box><484><438><491><453></box><box><496><439><502><456></box><box><512><442><518><457></box><box><525><443><531><458></box><box><540><444><547><460></box><|im_end|>"
+  ],
+  "segundos": [
+   2.22,
+   2.22
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 12,
+  "file_name": "beaa8787-b07dfe8e.jpg",
+  "image_id": 5090,
+  "grupo": "chuva",
+  "estrato": "so_gota",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><48><456><73><567></box><box><766><457><777><501></box><box><784><443><795><506></box><ref>car</ref><box><141><461><188><508></box><box><187><454><223><500></box><box><404><460><416><474></box><box><423><458><434><475></box><box><495><462><514><485></box><box><859><426><938><528></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><9><310><27><382></box><box><10><408><30><439></box><box><227><174><248><251></box><box><316><179><334><253></box><box><320><333><332><351></box><box><384><414><388><431></box><box><397><417><402><432></box><box><425><421><430><436></box><box><467><418><473><433></box><box><480><419><484><435></box><box><620><378><638><401></box><box><759><193><775><265></box><box><955><326><973><386></box><|im_end|>",
+   "<ref>person</ref><box><48><456><73><567></box><box><766><457><777><501></box><box><784><443><795><506></box><ref>car</ref><box><141><461><188><508></box><box><187><454><223><500></box><box><404><460><416><474></box><box><423><458><434><475></box><box><495><462><514><485></box><box><859><426><938><528></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><9><310><27><382></box><box><10><408><30><439></box><box><227><174><248><251></box><box><316><179><334><253></box><box><320><333><332><351></box><box><384><414><388><431></box><box><397><417><402><432></box><box><425><421><430><436></box><box><467><418><473><433></box><box><480><419><484><435></box><box><620><378><638><401></box><box><759><193><775><265></box><box><955><326><973><386></box><|im_end|>"
+  ],
+  "segundos": [
+   4.64,
+   4.62
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 13,
+  "file_name": "c9bdd74a-9dc0ad2e.jpg",
+  "image_id": 9718,
+  "grupo": "chuva",
+  "estrato": "so_nevoa",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><88><490><130><642></box><box><148><494><180><607></box><box><195><492><230><600></box><box><266><517><291><593></box><box><305><518><327><606></box><box><480><531><495><586></box><box><491><533><498><558></box><box><497><538><509><579></box><box><609><536><616><565></box><box><620><539><623><567></box><box><627><540><630><569></box><box><634><542><638><568></box><box><645><543><645><571></box><box><648><544><652><572></box><box><655><546><659><574></box><box><662><547><666><576></box><box><668><549><673><578></box><box><688><550><680><561></box><box><695><551><695><560></box><box><698><553><699><562></box><box><702><554><702><564></box><box><705><556><709><565></box><box><712><557><712><565></box><box><716><557><716><565></box><box><720><557><720><565></box><box><723><557><723><565></box><box><725><557><727><565></box><box><728><557><730><565></box><box><731><557><734><565></box><box><735><557><737><565></box><box><738><557><740><565></box><box><741><557><743><565></box><box><744><557><746><565></box><box><748><557><748><565></box><box><752><557><752><565></box><box><755><557><755><565></box><box><759><557><759><565></box><box><762><557><762><565></box><box><766><557><766><565></box><box><770><557><770><565></box><box><773><557><773><565></box><box><777><557><777><565></box><box><780><557><780><565></box><box><784><557><784><565></box><box><788><557><788><565></box><box><791><557><791><565></box><box><795><557><795><565></box><box><798><557><798><565></box><box><802><557><802><565></box><box><805><557><805><565></box><box><809><557><809><565></box><box><812><557><812><565></box><box><816><557><815><565></box><box><820><557><820><565></box><box><823><557><823><565></box><box><826><557><827><565></box><box><830><557><830><565></box><box><834><557><834><565></box><box><838><557><838><565></box><box><841><557><841><565></box><box><845><557><845><565></box><box><848><557><848><565></box><box><852><557><850><565></box><box><855><557><853><565></box><box><859><557><856><565></box><box><862><557><860><565></box><box><866><557><864><565></box><box><870><557><868><565></box><box><873><557><873><565></box><box><877><557><877><565></box><box><880><557><880><565></box><box><884><557><884><565></box><box><888><557><888><565></box><box><891><557><891><565></box><box><895><557><894><565></box><box><898><557><898><565></box><box><901><557><902><565></box><box><905><557><905><565></box><box><909><557><909><565></box><box><912><557><912><565></box><box><916><557><916><565></box><box><920><557><920><565></box><box><924><557><924><565></box><box><927><557><927><565></box><box><930><557><930><565></box><box><934><557><934><565></box><box><938><557><938><565></box><box><941><557><941><565></box><box><945><557><945><565></box><box><948><557><948><565></box><box><952><557><952><565></box><box><955><557><955><565></box><box><959><557><959><565></box><box><962><557><962><565></box><box><966><557><966><565></box><box><970><557><969><565></box><box><973><557><973><565></box><box><977><557><977><565></box><box><980><557><980><565></box><box><984><557><984><565></box><box><988><557><988><565></box><box><991><557><991><565></box><box><995><557><995><565></box><ref>car</ref><box><312><460><459><704></box><box><438><535><464><631></box><box><500><519><594><671></box><box><580><532><615><628></box><box><627><560><670><611></box><box><661><558><719><639></box><box><681><458><968><821></box><box><958><597><999><761></box><ref>truck</ref><box><420><457><488><601></box><ref>bus</ref><box><851><461><999><635></box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><267><476><273><493></box><box><402><483><408><501></box><box><516><511><508><489></box><box><581><510><588><529></box><box><612><471><618><496></box><box><700><469><703><492></box><|im_end|>",
+   "<ref>person</ref><box><88><490><130><642></box><box><148><494><180><607></box><box><195><492><230><600></box><box><266><517><291><593></box><box><305><518><327><606></box><box><480><531><495><586></box><box><491><533><498><558></box><box><497><538><509><579></box><box><609><536><616><565></box><box><620><539><623><567></box><box><627><540><630><569></box><box><634><542><638><568></box><box><645><543><645><571></box><box><648><544><652><572></box><box><655><546><659><574></box><box><662><547><666><576></box><box><668><549><673><578></box><box><688><550><680><561></box><box><695><551><695><560></box><box><698><553><699><562></box><box><702><554><702><564></box><box><705><556><709><565></box><box><712><557><712><565></box><box><716><557><716><565></box><box><720><557><720><565></box><box><723><557><723><565></box><box><725><557><727><565></box><box><728><557><730><565></box><box><731><557><734><565></box><box><735><557><737><565></box><box><738><557><740><565></box><box><741><557><743><565></box><box><744><557><746><565></box><box><748><557><748><565></box><box><752><557><752><565></box><box><755><557><755><565></box><box><759><557><759><565></box><box><762><557><762><565></box><box><766><557><766><565></box><box><770><557><770><565></box><box><773><557><773><565></box><box><777><557><777><565></box><box><780><557><780><565></box><box><784><557><784><565></box><box><788><557><788><565></box><box><791><557><791><565></box><box><795><557><795><565></box><box><798><557><798><565></box><box><802><557><802><565></box><box><805><557><805><565></box><box><809><557><809><565></box><box><812><557><812><565></box><box><816><557><815><565></box><box><820><557><820><565></box><box><823><557><823><565></box><box><826><557><827><565></box><box><830><557><830><565></box><box><834><557><834><565></box><box><838><557><838><565></box><box><841><557><841><565></box><box><845><557><845><565></box><box><848><557><848><565></box><box><852><557><850><565></box><box><855><557><853><565></box><box><859><557><856><565></box><box><862><557><860><565></box><box><866><557><864><565></box><box><870><557><868><565></box><box><873><557><873><565></box><box><877><557><877><565></box><box><880><557><880><565></box><box><884><557><884><565></box><box><888><557><888><565></box><box><891><557><891><565></box><box><895><557><894><565></box><box><898><557><898><565></box><box><901><557><902><565></box><box><905><557><905><565></box><box><909><557><909><565></box><box><912><557><912><565></box><box><916><557><916><565></box><box><920><557><920><565></box><box><924><557><924><565></box><box><927><557><927><565></box><box><930><557><930><565></box><box><934><557><934><565></box><box><938><557><938><565></box><box><941><557><941><565></box><box><945><557><945><565></box><box><948><557><948><565></box><box><952><557><952><565></box><box><955><557><955><565></box><box><959><557><959><565></box><box><962><557><962><565></box><box><966><557><966><565></box><box><970><557><969><565></box><box><973><557><973><565></box><box><977><557><977><565></box><box><980><557><980><565></box><box><984><557><984><565></box><box><988><557><988><565></box><box><991><557><991><565></box><box><995><557><995><565></box><ref>car</ref><box><312><460><459><704></box><box><438><535><464><631></box><box><500><519><594><671></box><box><580><532><615><628></box><box><627><560><670><611></box><box><661><558><719><639></box><box><681><458><968><821></box><box><958><597><999><761></box><ref>truck</ref><box><420><457><488><601></box><ref>bus</ref><box><851><461><999><635></box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><267><476><273><493></box><box><402><483><408><501></box><box><516><511><508><489></box><box><581><510><588><529></box><box><612><471><618><496></box><box><700><469><703><492></box><|im_end|>"
+  ],
+  "segundos": [
+   10.28,
+   9.96
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 14,
+  "file_name": "c9bbc56e-b61223fd.jpg",
+  "image_id": 9716,
+  "grupo": "chuva",
+  "estrato": "so_nevoa",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><159><446><170><497></box><box><168><447><177><496></box><box><309><433><330><556></box><box><334><443><359><549></box><ref>car</ref><box><0><460><152><718></box><box><38><450><105><464></box><box><109><432><141><489></box><box><277><431><320><486></box><box><462><381><999><746></box><box><534><440><630><558></box><ref>truck</ref><box><466><401><573><467></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><27><404><36><426></box><box><29><331><37><364></box><box><39><333><48><362></box><box><74><408><83><429></box><box><98><406><107><428></box><box><112><254><127><306></box><box><129><257><140><310></box><box><259><385><266><400></box><box><386><211><402><278></box><box><480><279><493><325></box><box><541><322><552><361></box><box><798><358><820><388></box><|im_end|>",
+   "<ref>person</ref><box><159><446><170><497></box><box><168><447><177><496></box><box><309><433><330><556></box><box><334><443><359><549></box><ref>car</ref><box><0><460><152><718></box><box><38><450><105><464></box><box><109><432><141><489></box><box><277><431><320><486></box><box><462><381><999><746></box><box><534><440><630><558></box><ref>truck</ref><box><466><401><573><467></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><27><404><36><426></box><box><29><331><37><364></box><box><39><333><48><362></box><box><74><408><83><429></box><box><98><406><107><428></box><box><112><254><127><306></box><box><129><257><140><310></box><box><259><385><266><400></box><box><386><211><402><278></box><box><480><279><493><325></box><box><541><322><552><361></box><box><798><358><820><388></box><|im_end|>"
+  ],
+  "segundos": [
+   3.96,
+   4.04
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 15,
+  "file_name": "c055ff34-c10a74d4.jpg",
+  "image_id": 5734,
+  "grupo": "chuva",
+  "estrato": "so_nevoa",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><91><389><130><510></box><box><129><406><173><501></box><box><241><429><255><486></box><box><291><412><302><460></box><box><305><408><314><446></box><box><641><426><673><544></box><box><670><432><691><504></box><ref>car</ref><box><341><404><388><440></box><box><343><407><387><533></box><box><362><358><591><697></box><box><562><421><655><611></box><box><773><499><999><736></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><306><261><316><292></box><box><493><210><505><258></box><box><506><218><520><260></box><box><536><318><548><342></box><|im_end|>",
+   "<ref>person</ref><box><91><389><130><510></box><box><129><406><173><501></box><box><241><429><255><486></box><box><291><412><302><460></box><box><305><408><314><446></box><box><641><426><673><544></box><box><670><432><691><504></box><ref>car</ref><box><341><404><388><440></box><box><343><407><387><533></box><box><362><358><591><697></box><box><562><421><655><611></box><box><773><499><999><736></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><306><261><316><292></box><box><493><210><505><258></box><box><506><218><520><260></box><box><536><318><548><342></box><|im_end|>"
+  ],
+  "segundos": [
+   3.43,
+   3.41
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 16,
+  "file_name": "b266db29-403143cc.jpg",
+  "image_id": 276,
+  "grupo": "chuva",
+  "estrato": "so_nevoa",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><98><361><120><453></box><box><109><310><184><521></box><box><155><364><170><467></box><box><188><358><209><469></box><box><205><351><230><482></box><box><227><362><255><483></box><box><883><501><902><579></box><box><948><511><966><543></box><ref>car</ref><box><298><357><577><753></box><box><520><382><541><415></box><box><534><433><588><536></box><box><548><399><573><435></box><box><559><411><591><439></box><box><905><517><999><606></box><ref>truck</ref><box><584><329><734><551></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><12><183><38><238></box><box><34><62><62><150></box><box><48><153><84><217></box><box><241><336><259><365></box><box><248><260><264><312></box><box><327><314><338><346></box><box><733><425><755><450></box><box><735><375><744><412></box><|im_end|>",
+   "<ref>person</ref><box><98><361><120><453></box><box><109><310><184><521></box><box><155><364><170><467></box><box><188><358><209><469></box><box><205><351><230><482></box><box><227><362><255><483></box><box><883><501><902><579></box><box><948><511><966><543></box><ref>car</ref><box><298><357><577><753></box><box><520><382><541><415></box><box><534><433><588><536></box><box><548><399><573><435></box><box><559><411><591><439></box><box><905><517><999><606></box><ref>truck</ref><box><584><329><734><551></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><12><183><38><238></box><box><34><62><62><150></box><box><48><153><84><217></box><box><241><336><259><365></box><box><248><260><264><312></box><box><327><314><338><346></box><box><733><425><755><450></box><box><735><375><744><412></box><|im_end|>"
+  ],
+  "segundos": [
+   3.59,
+   3.6
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 17,
+  "file_name": "c5d864fa-dec84644.jpg",
+  "image_id": 8110,
+  "grupo": "chuva",
+  "estrato": "combinacao",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><48><486><98><628></box><box><148><493><198><621></box><box><412><474><427><593></box><box><426><469><445><586></box><box><638><440><648><472></box><box><645><439><655><471></box><box><652><436><662><468></box><box><691><406><702><435></box><box><704><408><712><433></box><box><713><407><720><432></box><box><719><410><727><429></box><box><730><411><734><428></box><box><738><414><741><425></box><box><745><415><748><424></box><box><752><417><752><422></box><box><755><418><759><421></box><box><760><419><762><421></box><box><763><419><766><421></box><box><767><419><770><421></box><box><771><419><773><421></box><box><774><419><777><421></box><box><778><419><780><421></box><box><784><419><784><421></box><box><788><419><788><421></box><box><791><419><791><421></box><box><795><419><795><421></box><box><798><419><798><421></box><box><802><419><802><421></box><box><805><419><805><421></box><box><808><419><809><421></box><box><812><419><812><421></box><box><816><419><816><421></box><box><820><419><820><421></box><box><823><419><823><421></box><box><825><419><825><421></box><box><827><419><827><421></box><box><830><419><830><421></box><box><834><419><834><421></box><box><838><419><838><421></box><box><841><419><841><421></box><box><845><419><845><421></box><box><848><419><848><421></box><box><852><419><852><421></box><box><855><419><855><421></box><box><859><419><859><421></box><box><862><419><862><421></box><box><866><419><866><421></box><box><870><419><868><421></box><box><873><419><872><421></box><box><877><419><875><421></box><box><880><419><880><421></box><box><884><419><884><421></box><box><888><419><888><421></box><box><891><419><891><421></box><box><895><419><894><421></box><box><898><419><898><421></box><box><901><419><902><421></box><box><905><419><905><421></box><box><909><419><909><421></box><box><912><419><912><421></box><box><916><419><916><421></box><box><920><419><920><421></box><box><924><419><924><421></box><box><930><419><928><421></box><box><934><419><934><421></box><box><938><419><938><421></box><box><941><419><941><421></box><box><945><419><945><421></box><box><948><419><948><421></box><box><952><419><952><421></box><box><955><419><955><421></box><box><959><419><959><421></box><box><962><419><962><421></box><box><966><419><966><421></box><box><970><419><969><421></box><box><973><419><973><421></box><box><977><419><977><421></box><box><980><419><980><421></box><box><984><419><984><421></box><box><988><419><988><421></box><box><991><419><991><421></box><box><995><419><995><421></box><ref>car</ref><box><252><426><398><642></box><box><391><465><470><582></box><box><477><438><580><607></box><box><566><467><609><546></box><box><605><489><634><531></box><box><633><471><659><538></box><box><644><404><781><606></box><box><758><442><797><565></box><box><792><475><811><501></box><box><796><481><839><544></box><box><826><454><923><551></box><box><940><436><999><558></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><409><460><420><478></box><box><604><431><610><447></box><|im_end|>",
+   "<ref>person</ref><box><48><486><98><628></box><box><148><493><198><621></box><box><412><474><427><593></box><box><426><469><445><586></box><box><638><440><648><472></box><box><645><439><655><471></box><box><652><436><662><468></box><box><691><406><702><435></box><box><704><408><712><433></box><box><713><407><720><432></box><box><719><410><727><429></box><box><730><411><734><428></box><box><738><414><741><425></box><box><745><415><748><424></box><box><752><417><752><422></box><box><755><418><759><421></box><box><760><419><762><421></box><box><763><419><766><421></box><box><767><419><770><421></box><box><771><419><773><421></box><box><774><419><777><421></box><box><778><419><780><421></box><box><784><419><784><421></box><box><788><419><788><421></box><box><791><419><791><421></box><box><795><419><795><421></box><box><798><419><798><421></box><box><802><419><802><421></box><box><805><419><805><421></box><box><808><419><809><421></box><box><812><419><812><421></box><box><816><419><816><421></box><box><820><419><820><421></box><box><823><419><823><421></box><box><825><419><825><421></box><box><827><419><827><421></box><box><830><419><830><421></box><box><834><419><834><421></box><box><838><419><838><421></box><box><841><419><841><421></box><box><845><419><845><421></box><box><848><419><848><421></box><box><852><419><852><421></box><box><855><419><855><421></box><box><859><419><859><421></box><box><862><419><862><421></box><box><866><419><866><421></box><box><870><419><868><421></box><box><873><419><872><421></box><box><877><419><875><421></box><box><880><419><880><421></box><box><884><419><884><421></box><box><888><419><888><421></box><box><891><419><891><421></box><box><895><419><894><421></box><box><898><419><898><421></box><box><901><419><902><421></box><box><905><419><905><421></box><box><909><419><909><421></box><box><912><419><912><421></box><box><916><419><916><421></box><box><920><419><920><421></box><box><924><419><924><421></box><box><930><419><928><421></box><box><934><419><934><421></box><box><938><419><938><421></box><box><941><419><941><421></box><box><945><419><945><421></box><box><948><419><948><421></box><box><952><419><952><421></box><box><955><419><955><421></box><box><959><419><959><421></box><box><962><419><962><421></box><box><966><419><966><421></box><box><970><419><969><421></box><box><973><419><973><421></box><box><977><419><977><421></box><box><980><419><980><421></box><box><984><419><984><421></box><box><988><419><988><421></box><box><991><419><991><421></box><box><995><419><995><421></box><ref>car</ref><box><252><426><398><642></box><box><391><465><470><582></box><box><477><438><580><607></box><box><566><467><609><546></box><box><605><489><634><531></box><box><633><471><659><538></box><box><644><404><781><606></box><box><758><442><797><565></box><box><792><475><811><501></box><box><796><481><839><544></box><box><826><454><923><551></box><box><940><436><999><558></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><409><460><420><478></box><box><604><431><610><447></box><|im_end|>"
+  ],
+  "segundos": [
+   8.94,
+   8.88
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 18,
+  "file_name": "b97124d9-bea19450.jpg",
+  "image_id": 3031,
+  "grupo": "chuva",
+  "estrato": "combinacao",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><465><38><518></box><box><37><460><77><511></box><box><98><474><134><510></box><box><152><469><170><504></box><box><166><467><205><501></box><box><209><468><284><538></box><box><298><475><298><499></box><box><299><476><316><500></box><box><412><482><433><508></box><box><438><478><470><525></box><box><480><483><498><512></box><box><493><471><566><579></box><box><559><481><570><507></box><box><573><485><588><515></box><box><583><479><619><539></box><box><625><492><648><514></box><box><688><490><716><517></box><box><723><489><745><521></box><box><766><497><784><531></box><box><788><499><812><533></box><box><805><494><855><540></box><box><848><488><909><549></box><box><905><469><999><565></box><ref>truck</ref><box><68><435><130><503></box><box><569><472><595><496></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><416><464><423><442></box><box><420><426><459><443></box><box><552><431><558><446></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><465><38><518></box><box><37><460><77><511></box><box><98><474><134><510></box><box><152><469><170><504></box><box><166><467><205><501></box><box><209><468><284><538></box><box><298><475><298><499></box><box><299><476><316><500></box><box><412><482><433><508></box><box><438><478><470><525></box><box><480><483><498><512></box><box><493><471><566><579></box><box><559><481><570><507></box><box><573><485><588><515></box><box><583><479><619><539></box><box><625><492><648><514></box><box><688><490><716><517></box><box><723><489><745><521></box><box><766><497><784><531></box><box><788><499><812><533></box><box><805><494><855><540></box><box><848><488><909><549></box><box><905><469><999><565></box><ref>truck</ref><box><68><435><130><503></box><box><569><472><595><496></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><416><464><423><442></box><box><420><426><459><443></box><box><552><431><558><446></box><|im_end|>"
+  ],
+  "segundos": [
+   3.21,
+   3.29
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 19,
+  "file_name": "c5d864fa-b0b2380b.jpg",
+  "image_id": 8108,
+  "grupo": "chuva",
+  "estrato": "combinacao",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><662><456><673><511></box><box><674><446><688><519></box><box><691><453><705><510></box><box><704><450><716><512></box><box><717><447><730><514></box><box><727><443><738><508></box><box><741><440><748><550></box><box><752><439><777><551></box><box><770><408><791><457></box><box><852><419><891><585></box><box><927><385><962><607></box><box><959><378><995><593></box><box><984><388><999><504></box><ref>car</ref><box><84><536><212><628></box><box><184><506><277><600></box><box><266><517><312><579></box><box><314><476><441><642></box><box><442><489><470><526></box><box><468><486><484><518></box><box><480><482><516><538></box><box><591><469><634><586></box><box><630><461><652><494></box><box><834><438><855><479></box><box><977><361><999><433></box><ref>truck</ref><box><377><467><466><521></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><537><99><552><172></box><box><890><279><912><326></box><box><915><286><934><325></box><|im_end|>",
+   "<ref>person</ref><box><662><456><673><511></box><box><674><446><688><519></box><box><691><453><705><510></box><box><704><450><716><512></box><box><717><447><730><514></box><box><727><443><738><508></box><box><741><440><748><550></box><box><752><439><777><551></box><box><770><408><791><457></box><box><852><419><891><585></box><box><927><385><962><607></box><box><959><378><995><593></box><box><984><388><999><504></box><ref>car</ref><box><84><536><212><628></box><box><184><506><277><600></box><box><266><517><312><579></box><box><314><476><441><642></box><box><442><489><470><526></box><box><468><486><484><518></box><box><480><482><516><538></box><box><591><469><634><586></box><box><630><461><652><494></box><box><834><438><855><479></box><box><977><361><999><433></box><ref>truck</ref><box><377><467><466><521></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><537><99><552><172></box><box><890><279><912><326></box><box><915><286><934><325></box><|im_end|>"
+  ],
+  "segundos": [
+   3.93,
+   3.96
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 20,
+  "file_name": "bb5cc516-c98d1fbe.jpg",
+  "image_id": 3719,
+  "grupo": "chuva",
+  "estrato": "combinacao",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><392><62><517></box><box><348><333><370><365></box><box><380><304><445><412></box><box><443><325><459><354></box><box><462><317><484><356></box><box><477><319><530><390></box><box><577><324><598><358></box><box><673><307><855><472></box><ref>truck</ref><box><552><282><595><374></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><312><258><320><285></box><box><331><286><338><306></box><box><401><250><405><267></box><box><448><257><454><278></box><box><545><294><555><310></box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><0><392><62><517></box><box><348><333><370><365></box><box><380><304><445><412></box><box><443><325><459><354></box><box><462><317><484><356></box><box><477><319><530><390></box><box><577><324><598><358></box><box><673><307><855><472></box><ref>truck</ref><box><552><282><595><374></box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><312><258><320><285></box><box><331><286><338><306></box><box><401><250><405><267></box><box><448><257><454><278></box><box><545><294><555><310></box><|im_end|>"
+  ],
+  "segundos": [
+   3.36,
+   3.34
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 21,
+  "file_name": "c79687a5-c8dae3f7.jpg",
+  "image_id": 8847,
+  "grupo": "controle",
+  "estrato": "controle",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><9><388><30><501></box><box><27><392><48><504></box><box><62><389><91><551></box><box><88><361><138><553></box><box><202><375><220><503></box><box><259><378><277><483></box><box><276><385><291><475></box><box><302><376><309><478></box><box><310><374><327><476></box><box><373><390><393><499></box><box><391><386><409><489></box><box><416><383><438><469></box><box><562><372><591><493></box><box><655><371><695><497></box><box><748><368><770><461></box><box><766><367><791><490></box><box><788><364><809><486></box><box><811><365><830><456></box><box><827><354><859><488></box><box><888><351><909><485></box><ref>car</ref><box><434><406><502><482></box><box><495><412><516><464></box><box><509><408><530><453></box><box><527><404><541><442></box><box><538><401><552><436></box><box><548><399><570><440></box><box><588><394><598><419></box><box><597><396><605><414></box><box><609><397><620><417></box><box><616><382><666><454></box><box><682><392><752><447></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><255><167><270><211></box><box><267><308><288><336></box><box><359><192><370><217></box><box><870><286><898><314></box><box><873><349><883><369></box><box><880><204><895><238></box><|im_end|>",
+   "<ref>person</ref><box><9><388><30><501></box><box><27><392><48><504></box><box><62><389><91><551></box><box><88><361><138><553></box><box><202><375><220><503></box><box><259><378><277><483></box><box><276><385><291><475></box><box><302><376><309><478></box><box><310><374><327><476></box><box><373><390><393><499></box><box><391><386><409><489></box><box><416><383><438><469></box><box><562><372><591><493></box><box><655><371><695><497></box><box><748><368><770><461></box><box><766><367><791><490></box><box><788><364><809><486></box><box><811><365><830><456></box><box><827><354><859><488></box><box><888><351><909><485></box><ref>car</ref><box><434><406><502><482></box><box><495><412><516><464></box><box><509><408><530><453></box><box><527><404><541><442></box><box><538><401><552><436></box><box><548><399><570><440></box><box><588><394><598><419></box><box><597><396><605><414></box><box><609><397><620><417></box><box><616><382><666><454></box><box><682><392><752><447></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><255><167><270><211></box><box><267><308><288><336></box><box><359><192><370><217></box><box><870><286><898><314></box><box><873><349><883><369></box><box><880><204><895><238></box><|im_end|>"
+  ],
+  "segundos": [
+   4.51,
+   4.5
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 22,
+  "file_name": "bdfc6bf1-523e96ae.jpg",
+  "image_id": 4808,
+  "grupo": "controle",
+  "estrato": "controle",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><0><326><55><706></box><box><234><426><248><478></box><box><247><425><259><476></box><box><262><422><291><485></box><box><290><429><302><481></box><box><303><431><312><479></box><box><314><428><320><482></box><box><316><419><338><486></box><box><341><421><355><483></box><box><348><418><366><488></box><box><359><414><377><490></box><box><373><417><391><492></box><box><402><412><395><489></box><box><403><411><416><494></box><box><415><415><434><497></box><box><427><432><441><496></box><box><438><433><455><499></box><box><456><435><470><503></box><box><473><410><491><501></box><box><484><424><505><493></box><box><509><408><527><508></box><box><523><412><541><506></box><box><538><410><555><504></box><box><550><407><570><507></box><box><567><412><588><510></box><box><587><421><602><511></box><box><598><408><620><512></box><box><623><394><655><589></box><box><645><417><659><446></box><box><680><371><716><649></box><box><681><392><755><593></box><box><730><399><752><561></box><box><738><315><852><674></box><box><745><390><777><558></box><box><786><397><805><544></box><box><934><372><966><531></box><box><962><375><999><540></box><ref>car</ref><box><16><358><173><560></box><box><148><389><205><500></box><box><195><393><233><489></box><box><731><260><998><862></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><241><304><249><329></box><box><331><317><339><340></box><box><666><285><688><333></box><|im_end|>",
+   "<ref>person</ref><box><0><326><55><706></box><box><234><426><248><478></box><box><247><425><259><476></box><box><262><422><291><485></box><box><290><429><302><481></box><box><303><431><312><479></box><box><314><428><320><482></box><box><316><419><338><486></box><box><341><421><355><483></box><box><348><418><366><488></box><box><359><414><377><490></box><box><373><417><391><492></box><box><402><412><395><489></box><box><403><411><416><494></box><box><415><415><434><497></box><box><427><432><441><496></box><box><438><433><455><499></box><box><456><435><470><503></box><box><473><410><491><501></box><box><484><424><505><493></box><box><509><408><527><508></box><box><523><412><541><506></box><box><538><410><555><504></box><box><550><407><570><507></box><box><567><412><588><510></box><box><587><421><602><511></box><box><598><408><620><512></box><box><623><394><655><589></box><box><645><417><659><446></box><box><680><371><716><649></box><box><681><392><755><593></box><box><730><399><752><561></box><box><738><315><852><674></box><box><745><390><777><558></box><box><786><397><805><544></box><box><934><372><966><531></box><box><962><375><999><540></box><ref>car</ref><box><16><358><173><560></box><box><148><389><205><500></box><box><195><393><233><489></box><box><731><260><998><862></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><241><304><249><329></box><box><331><317><339><340></box><box><666><285><688><333></box><|im_end|>"
+  ],
+  "segundos": [
+   4.25,
+   4.22
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 23,
+  "file_name": "b1f0efd9-e900c6e5.jpg",
+  "image_id": 80,
+  "grupo": "controle",
+  "estrato": "controle",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box>None</box><ref>car</ref><box><559><442><616><485></box><box><612><439><784><636></box><box><816><401><999><892></box><box><838><474><916><514></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>",
+   "<ref>person</ref><box>None</box><ref>car</ref><box><559><442><616><485></box><box><612><439><784><636></box><box><816><401><999><892></box><box><838><474><916><514></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box>None</box><|im_end|>"
+  ],
+  "segundos": [
+   1.9,
+   1.91
+  ],
+  "iguais": true
+ },
+ {
+  "folha": 24,
+  "file_name": "ba47af6d-548205ea.jpg",
+  "image_id": 3327,
+  "grupo": "controle",
+  "estrato": "controle",
+  "largura": 1280,
+  "altura": 720,
+  "respostas": [
+   "<ref>person</ref><box><462><540><477><579></box><box><484><535><498><576></box><box><534><550><548><581></box><box><623><506><670><718></box><box><855><418><970><929></box><box><930><429><999><892></box><ref>car</ref><box><0><515><191><732></box><box><180><544><256><664></box><box><238><538><291><635></box><box><270><525><470><818></box><box><284><551><305><600></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><334><490><343><510></box><box><406><521><416><536></box><|im_end|>",
+   "<ref>person</ref><box><462><540><477><579></box><box><484><535><498><576></box><box><534><550><548><581></box><box><623><506><670><718></box><box><855><418><970><929></box><box><930><429><999><892></box><ref>car</ref><box><0><515><191><732></box><box><180><544><256><664></box><box><238><538><291><635></box><box><270><525><470><818></box><box><284><551><305><600></box><ref>truck</ref><box>None</box><ref>bus</ref><box>None</box><ref>train</ref><box>None</box><ref>motorcycle</ref><box>None</box><ref>bicycle</ref><box>None</box><ref>traffic light</ref><box><334><490><343><510></box><box><406><521><416><536></box><|im_end|>"
+  ],
+  "segundos": [
+   2.36,
+   2.32
+  ],
+  "iguais": true
+ }
+]
