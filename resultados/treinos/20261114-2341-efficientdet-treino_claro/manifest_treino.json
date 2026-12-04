@@ -1,0 +1,307 @@
+{
+  "treino_id": "20261114-2341-efficientdet-treino_claro",
+  "data": "2026-11-14T23:41:24-03:00",
+  "detector": "efficientdet",
+  "checkpoint_inicial": "tf_efficientdet_d0_34-f153e0cf.pth",
+  "checkpoint_inicial_sha256": "f153e0cfe3c987981ab2d02ce32c8a5fa0b4092bc97abcf95c887e2e05bd4003",
+  "checkpoint_treino": "BDD100K",
+  "conjunto": "treino_claro",
+  "conjunto_sha256": "7fb8fae04f1d13c382fc1e9cc427de58becf2f0e8f77beb0cb2f7cf328de34a4",
+  "pacote_sha256": "0517d15237f00476fd21215ac32d0fbbf9fec9afb0fbd2d292a8d79d22c149a7",
+  "commit_pacote": "24d2ac8",
+  "script_sha256": "c5da1c92eeba36895b2cae8bbb1cd55ff8033b855e5cc4754b252cc51a203f09",
+  "classes": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motor",
+    "bike",
+    "traffic light",
+    "traffic sign"
+  ],
+  "nomes_no_treino": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light",
+    "traffic sign"
+  ],
+  "classes_iniciadas_do_coco": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light"
+  ],
+  "entrada": "512x512, ResizePad do effdet (bicubic), preenchimento com a media",
+  "epocas_planejadas": 50,
+  "parar_apos": null,
+  "epocas_feitas": 50,
+  "tempo_por_epoca_s": [
+    {
+      "epoca": 1,
+      "segundos": 533.4
+    },
+    {
+      "epoca": 2,
+      "segundos": 488.3
+    },
+    {
+      "epoca": 3,
+      "segundos": 489.9
+    },
+    {
+      "epoca": 4,
+      "segundos": 489.3
+    },
+    {
+      "epoca": 5,
+      "segundos": 490.9
+    },
+    {
+      "epoca": 6,
+      "segundos": 487.5
+    },
+    {
+      "epoca": 7,
+      "segundos": 487.8
+    },
+    {
+      "epoca": 8,
+      "segundos": 490.7
+    },
+    {
+      "epoca": 9,
+      "segundos": 489.3
+    },
+    {
+      "epoca": 10,
+      "segundos": 489.6
+    },
+    {
+      "epoca": 11,
+      "segundos": 488.6
+    },
+    {
+      "epoca": 12,
+      "segundos": 489.5
+    },
+    {
+      "epoca": 13,
+      "segundos": 489.8
+    },
+    {
+      "epoca": 14,
+      "segundos": 487.3
+    },
+    {
+      "epoca": 15,
+      "segundos": 487.0
+    },
+    {
+      "epoca": 16,
+      "segundos": 487.4
+    },
+    {
+      "epoca": 17,
+      "segundos": 487.4
+    },
+    {
+      "epoca": 18,
+      "segundos": 489.2
+    },
+    {
+      "epoca": 19,
+      "segundos": 488.7
+    },
+    {
+      "epoca": 20,
+      "segundos": 487.1
+    },
+    {
+      "epoca": 21,
+      "segundos": 487.3
+    },
+    {
+      "epoca": 22,
+      "segundos": 487.2
+    },
+    {
+      "epoca": 23,
+      "segundos": 487.6
+    },
+    {
+      "epoca": 24,
+      "segundos": 489.6
+    },
+    {
+      "epoca": 25,
+      "segundos": 487.4
+    },
+    {
+      "epoca": 26,
+      "segundos": 489.5
+    },
+    {
+      "epoca": 27,
+      "segundos": 487.7
+    },
+    {
+      "epoca": 28,
+      "segundos": 491.2
+    },
+    {
+      "epoca": 29,
+      "segundos": 490.8
+    },
+    {
+      "epoca": 30,
+      "segundos": 488.4
+    },
+    {
+      "epoca": 31,
+      "segundos": 488.2
+    },
+    {
+      "epoca": 32,
+      "segundos": 488.7
+    },
+    {
+      "epoca": 33,
+      "segundos": 488.0
+    },
+    {
+      "epoca": 34,
+      "segundos": 490.9
+    },
+    {
+      "epoca": 35,
+      "segundos": 489.6
+    },
+    {
+      "epoca": 36,
+      "segundos": 487.2
+    },
+    {
+      "epoca": 37,
+      "segundos": 489.7
+    },
+    {
+      "epoca": 38,
+      "segundos": 490.0
+    },
+    {
+      "epoca": 39,
+      "segundos": 489.3
+    },
+    {
+      "epoca": 40,
+      "segundos": 488.1
+    },
+    {
+      "epoca": 41,
+      "segundos": 487.1
+    },
+    {
+      "epoca": 42,
+      "segundos": 489.4
+    },
+    {
+      "epoca": 43,
+      "segundos": 487.9
+    },
+    {
+      "epoca": 44,
+      "segundos": 487.7
+    },
+    {
+      "epoca": 45,
+      "segundos": 490.2
+    },
+    {
+      "epoca": 46,
+      "segundos": 486.8
+    },
+    {
+      "epoca": 47,
+      "segundos": 488.0
+    },
+    {
+      "epoca": 48,
+      "segundos": 487.8
+    },
+    {
+      "epoca": 49,
+      "segundos": 489.4
+    },
+    {
+      "epoca": 50,
+      "segundos": 491.9
+    }
+  ],
+  "lote": 32,
+  "receita": {
+    "epocas": 50,
+    "lote": 32,
+    "taxa_base": 0.08,
+    "lote_base": 64,
+    "momento": 0.9,
+    "decaimento": 4e-05,
+    "aquecimento_iter": null,
+    "aquecimento_fator": 0.1,
+    "agenda": "cosseno",
+    "degraus": null,
+    "corte_gradiente": 10.0
+  },
+  "taxa": 0.04,
+  "aumento": "espelhamento horizontal com p=0,5",
+  "precisao_mista": true,
+  "seed": 42,
+  "limite_smoke": null,
+  "torch": "2.14.1+cu130",
+  "bibliotecas": {
+    "torchvision": "0.29.1+cu130",
+    "pycocotools": "2.0.11",
+    "effdet": "0.4.1",
+    "timm": "1.0.30"
+  },
+  "gpu": "NVIDIA L4",
+  "cpus": 12,
+  "ram_gb": 53.0,
+  "uso_gpu_pct": {
+    "media": 77.5,
+    "mediana": 93,
+    "amostras": 5169
+  },
+  "uso_cpu_pct": {
+    "media": 21.6,
+    "mediana": 20.9,
+    "amostras": 5169
+  },
+  "duracao_s": 27075,
+  "best_epoca": 33,
+  "best_sha256": "6c323eeb64cc0d6b2c37b3ba6477e612a963bea708810d6806dbbd68485b7fe4",
+  "metricas_validacao_do_treino": {
+    "epoca": 50,
+    "segundos_treino": 491.9,
+    "segundos_validacao": 53.2,
+    "lr_final": 3.22737547797658e-11,
+    "class_loss": 0.1183,
+    "box_loss": 0.0018,
+    "mAP": 0.1404,
+    "mAP_50": 0.2735,
+    "caixas": 200000
+  },
+  "nota": "mAP da validacao do treino (2.000 imagens do train claro, 10 classes, pycocotools). Nao se compara com nenhuma run."
+}

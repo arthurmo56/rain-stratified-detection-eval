@@ -1,0 +1,56 @@
+{
+  "treino_id": "20261107-1727-yolo11n-treino_claro-medicao",
+  "data": "2026-11-07T17:27:46-03:00",
+  "detector": "yolo11n",
+  "checkpoint_inicial": "yolo11n.pt",
+  "checkpoint_inicial_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "checkpoint_treino": "BDD100K",
+  "conjunto": "treino_claro",
+  "conjunto_sha256": "7fb8fae04f1d13c382fc1e9cc427de58becf2f0e8f77beb0cb2f7cf328de34a4",
+  "pacote_sha256": "0517d15237f00476fd21215ac32d0fbbf9fec9afb0fbd2d292a8d79d22c149a7",
+  "commit_pacote": "24d2ac8",
+  "classes": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motor",
+    "bike",
+    "traffic light",
+    "traffic sign"
+  ],
+  "epocas_planejadas": 50,
+  "parar_apos": 2,
+  "epocas_feitas": 3,
+  "tempo_por_epoca_s": [
+    {
+      "epoca": 1,
+      "segundos": 613.4
+    },
+    {
+      "epoca": 2,
+      "segundos": 589.5
+    },
+    {
+      "epoca": 3,
+      "segundos": 589.5
+    }
+  ],
+  "lote": 32,
+  "imgsz": 640,
+  "seed": 42,
+  "ultralytics": "8.4.177",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "cpus": 2,
+  "duracao_s": 1284,
+  "best_sha256": "da28e1e7b44d453c2fc17b50f26f8b3e3e7c48a3ed6f1e2809795ade21953ddb",
+  "metricas_validacao_do_treino": {
+    "metrics/precision(B)": 0.461,
+    "metrics/recall(B)": 0.2878,
+    "metrics/mAP50(B)": 0.2855,
+    "metrics/mAP50-95(B)": 0.1406
+  }
+}

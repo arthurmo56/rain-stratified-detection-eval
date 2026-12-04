@@ -1,0 +1,269 @@
+{
+  "treino_id": "20261107-2321-yolo11n-treino_claro",
+  "data": "2026-11-07T23:21:09-03:00",
+  "detector": "yolo11n",
+  "checkpoint_inicial": "yolo11n.pt",
+  "checkpoint_inicial_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "checkpoint_treino": "BDD100K",
+  "conjunto": "treino_claro",
+  "conjunto_sha256": "7fb8fae04f1d13c382fc1e9cc427de58becf2f0e8f77beb0cb2f7cf328de34a4",
+  "pacote_sha256": "0517d15237f00476fd21215ac32d0fbbf9fec9afb0fbd2d292a8d79d22c149a7",
+  "commit_pacote": "24d2ac8",
+  "classes": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motor",
+    "bike",
+    "traffic light",
+    "traffic sign"
+  ],
+  "nomes_no_treino": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light",
+    "traffic sign"
+  ],
+  "epocas_planejadas": 50,
+  "parar_apos": null,
+  "epocas_feitas": 50,
+  "tempo_por_epoca_s": [
+    {
+      "epoca": 1,
+      "segundos": 206.9
+    },
+    {
+      "epoca": 2,
+      "segundos": 193.7
+    },
+    {
+      "epoca": 3,
+      "segundos": 186.6
+    },
+    {
+      "epoca": 4,
+      "segundos": 185.9
+    },
+    {
+      "epoca": 5,
+      "segundos": 186.2
+    },
+    {
+      "epoca": 6,
+      "segundos": 185.8
+    },
+    {
+      "epoca": 7,
+      "segundos": 186.2
+    },
+    {
+      "epoca": 8,
+      "segundos": 186.4
+    },
+    {
+      "epoca": 9,
+      "segundos": 186.8
+    },
+    {
+      "epoca": 10,
+      "segundos": 186.2
+    },
+    {
+      "epoca": 11,
+      "segundos": 187.1
+    },
+    {
+      "epoca": 12,
+      "segundos": 187.1
+    },
+    {
+      "epoca": 13,
+      "segundos": 186.3
+    },
+    {
+      "epoca": 14,
+      "segundos": 186.7
+    },
+    {
+      "epoca": 15,
+      "segundos": 186.9
+    },
+    {
+      "epoca": 16,
+      "segundos": 186.0
+    },
+    {
+      "epoca": 17,
+      "segundos": 186.7
+    },
+    {
+      "epoca": 18,
+      "segundos": 186.7
+    },
+    {
+      "epoca": 19,
+      "segundos": 186.0
+    },
+    {
+      "epoca": 20,
+      "segundos": 186.5
+    },
+    {
+      "epoca": 21,
+      "segundos": 186.4
+    },
+    {
+      "epoca": 22,
+      "segundos": 187.0
+    },
+    {
+      "epoca": 23,
+      "segundos": 186.6
+    },
+    {
+      "epoca": 24,
+      "segundos": 186.9
+    },
+    {
+      "epoca": 25,
+      "segundos": 186.9
+    },
+    {
+      "epoca": 26,
+      "segundos": 186.5
+    },
+    {
+      "epoca": 27,
+      "segundos": 187.1
+    },
+    {
+      "epoca": 28,
+      "segundos": 186.6
+    },
+    {
+      "epoca": 29,
+      "segundos": 186.7
+    },
+    {
+      "epoca": 30,
+      "segundos": 187.4
+    },
+    {
+      "epoca": 31,
+      "segundos": 186.9
+    },
+    {
+      "epoca": 32,
+      "segundos": 187.1
+    },
+    {
+      "epoca": 33,
+      "segundos": 186.9
+    },
+    {
+      "epoca": 34,
+      "segundos": 186.2
+    },
+    {
+      "epoca": 35,
+      "segundos": 186.6
+    },
+    {
+      "epoca": 36,
+      "segundos": 185.7
+    },
+    {
+      "epoca": 37,
+      "segundos": 186.0
+    },
+    {
+      "epoca": 38,
+      "segundos": 185.9
+    },
+    {
+      "epoca": 39,
+      "segundos": 185.6
+    },
+    {
+      "epoca": 40,
+      "segundos": 185.6
+    },
+    {
+      "epoca": 41,
+      "segundos": 177.6
+    },
+    {
+      "epoca": 42,
+      "segundos": 175.3
+    },
+    {
+      "epoca": 43,
+      "segundos": 175.4
+    },
+    {
+      "epoca": 44,
+      "segundos": 175.0
+    },
+    {
+      "epoca": 45,
+      "segundos": 175.3
+    },
+    {
+      "epoca": 46,
+      "segundos": 175.1
+    },
+    {
+      "epoca": 47,
+      "segundos": 175.0
+    },
+    {
+      "epoca": 48,
+      "segundos": 175.5
+    },
+    {
+      "epoca": 49,
+      "segundos": 175.6
+    },
+    {
+      "epoca": 50,
+      "segundos": 175.1
+    }
+  ],
+  "lote": 32,
+  "imgsz": 640,
+  "otimizador": "MuSGD",
+  "lr0": 0.01,
+  "seed": 42,
+  "ultralytics": "8.4.177",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA L4",
+  "cpus": 12,
+  "ram_gb": 53.0,
+  "uso_gpu_pct": {
+    "media": 78.9,
+    "mediana": 86,
+    "amostras": 1840
+  },
+  "uso_cpu_pct": {
+    "media": 35.2,
+    "mediana": 34.7,
+    "amostras": 1840
+  },
+  "duracao_s": 9263,
+  "best_sha256": "ef7d62295d10aa972c3c63b4e33a69f4f65607d00e79bff8e8ea4dd65b2ca002",
+  "metricas_validacao_do_treino": {
+    "metrics/precision(B)": 0.5826,
+    "metrics/recall(B)": 0.4315,
+    "metrics/mAP50(B)": 0.4594,
+    "metrics/mAP50-95(B)": 0.2426
+  }
+}

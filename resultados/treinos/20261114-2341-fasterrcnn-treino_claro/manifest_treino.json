@@ -1,0 +1,158 @@
+{
+  "treino_id": "20261114-2341-fasterrcnn-treino_claro",
+  "data": "2026-11-14T23:41:22-03:00",
+  "detector": "fasterrcnn",
+  "checkpoint_inicial": "fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+  "checkpoint_inicial_sha256": "258fb6c638b15964ddcdd1ae0748c5eef1be9e732750120cc857feed3faac384",
+  "checkpoint_treino": "BDD100K",
+  "conjunto": "treino_claro",
+  "conjunto_sha256": "7fb8fae04f1d13c382fc1e9cc427de58becf2f0e8f77beb0cb2f7cf328de34a4",
+  "pacote_sha256": "0517d15237f00476fd21215ac32d0fbbf9fec9afb0fbd2d292a8d79d22c149a7",
+  "commit_pacote": "24d2ac8",
+  "script_sha256": "c5da1c92eeba36895b2cae8bbb1cd55ff8033b855e5cc4754b252cc51a203f09",
+  "classes": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motor",
+    "bike",
+    "traffic light",
+    "traffic sign"
+  ],
+  "nomes_no_treino": [
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light",
+    "traffic sign"
+  ],
+  "classes_iniciadas_do_coco": [
+    "person",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light"
+  ],
+  "entrada": "lado menor 800, lado maior ate 1333 (GeneralizedRCNNTransform)",
+  "epocas_planejadas": 12,
+  "parar_apos": null,
+  "epocas_feitas": 12,
+  "tempo_por_epoca_s": [
+    {
+      "epoca": 1,
+      "segundos": 3764.0
+    },
+    {
+      "epoca": 2,
+      "segundos": 3745.2
+    },
+    {
+      "epoca": 3,
+      "segundos": 3745.9
+    },
+    {
+      "epoca": 4,
+      "segundos": 3746.6
+    },
+    {
+      "epoca": 5,
+      "segundos": 3743.8
+    },
+    {
+      "epoca": 6,
+      "segundos": 3742.3
+    },
+    {
+      "epoca": 7,
+      "segundos": 3742.8
+    },
+    {
+      "epoca": 8,
+      "segundos": 3744.0
+    },
+    {
+      "epoca": 9,
+      "segundos": 3740.0
+    },
+    {
+      "epoca": 10,
+      "segundos": 3741.1
+    },
+    {
+      "epoca": 11,
+      "segundos": 3741.5
+    },
+    {
+      "epoca": 12,
+      "segundos": 3742.0
+    }
+  ],
+  "lote": 8,
+  "receita": {
+    "epocas": 12,
+    "lote": 8,
+    "taxa_base": 0.02,
+    "lote_base": 16,
+    "momento": 0.9,
+    "decaimento": 0.0001,
+    "aquecimento_iter": 1000,
+    "aquecimento_fator": 0.001,
+    "agenda": "degraus",
+    "degraus": [
+      0.6666666666666666,
+      0.9166666666666666
+    ],
+    "corte_gradiente": null
+  },
+  "taxa": 0.01,
+  "aumento": "espelhamento horizontal com p=0,5",
+  "precisao_mista": true,
+  "seed": 42,
+  "limite_smoke": null,
+  "torch": "2.14.1+cu130",
+  "bibliotecas": {
+    "torchvision": "0.29.1+cu130",
+    "pycocotools": "2.0.11"
+  },
+  "gpu": "NVIDIA L4",
+  "cpus": 12,
+  "ram_gb": 53.0,
+  "uso_gpu_pct": {
+    "media": 96.0,
+    "mediana": 100,
+    "amostras": 9220
+  },
+  "uso_cpu_pct": {
+    "media": 11.7,
+    "mediana": 11.1,
+    "amostras": 9220
+  },
+  "duracao_s": 46723,
+  "best_epoca": 12,
+  "best_sha256": "a5b251c02c7af65e51b8e4b2e55d3492761d93a14f9d27665eed5882fc4337c9",
+  "metricas_validacao_do_treino": {
+    "epoca": 12,
+    "segundos_treino": 3742.0,
+    "segundos_validacao": 143.3,
+    "lr_final": 0.00010000000000000002,
+    "loss_classifier": 0.1837,
+    "loss_box_reg": 0.3467,
+    "loss_objectness": 0.0236,
+    "loss_rpn_box_reg": 0.1189,
+    "mAP": 0.3035,
+    "mAP_50": 0.5875,
+    "caixas": 93977
+  },
+  "nota": "mAP da validacao do treino (2.000 imagens do train claro, 10 classes, pycocotools). Nao se compara com nenhuma run."
+}
