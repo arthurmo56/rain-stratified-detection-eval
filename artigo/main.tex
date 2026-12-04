@@ -1,0 +1,818 @@
+% Versão do artigo de 30/11/2026, em inglês.
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil,english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage[square, numbers]{natbib}
+
+\sloppy
+
+% Se faltar o arquivo de uma imagem do BDD100K, entra um espaço reservado.
+\newcommand{\imagemoureserva}[2]{%
+  \IfFileExists{#1}{\includegraphics[width=\linewidth]{#1}}%
+  {\fbox{\parbox{0.9\linewidth}{\centering\vspace{1.2cm}\textit{#2}\vspace{1.2cm}}}}}
+
+\title{Object Detection Under Real Rain: A Degradation-Type-Stratified\\
+Evaluation Across Detector Architectures}
+
+\author{Arthur M. M. Oliveira\inst{1}, Silvio Jamil F. Guimarães\inst{1} }
+
+\address{Instituto de Ciências Exatas e Informática\\
+Pontifícia Universidade Católica de Minas Gerais (PUC Minas)\\
+Caixa Postal 1.686 -- 30.535-901 -- Belo Horizonte -- MG -- Brasil
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Object detectors are usually evaluated under rain by an aggregate measure. This work
+investigates whether separating the images by degradation type (veiling, rain streaks and raindrops) reveals losses that the mean hides. Rain images from BDD100K were annotated by type, and
+625 were compared with 1,875 clear-weather ones matched by scene and time of day, on
+three detectors, with and without fine-tuning, and on a vision-language model. In mAP, rain is
+not distinguishable from clear weather for any detector. On the final boxes, recall and
+precision on medium and large objects drop in almost all models. By type, this drop is
+beyond chance only with raindrops, but the types do not differ beyond chance. Deraining and
+classical filters do not help under rain.
+\end{abstract}
+
+\begin{resumo}
+Detectores de objetos costumam ser avaliados sob chuva por uma medida agregada. Este
+trabalho investiga se separar as imagens pelo tipo de degradação (névoa, rastro e gota na lente)
+revela perdas que a média esconde. Imagens de chuva do BDD100K foram anotadas por tipo, e 625
+foram comparadas com 1.875 de tempo claro pareadas por cena e período do dia, em
+três detectores, com e sem ajuste fino, e num modelo de visão e linguagem. No mAP,
+a chuva não se distingue do tempo claro em nenhum detector. Nas caixas
+finais, a cobertura e a precisão dos objetos médios e grandes caem em quase todos os modelos. Por
+tipo, essa queda só sai do acaso com gota na lente, mas os tipos não diferem fora do
+acaso. \textit{Deraining} e filtros clássicos não ajudam na chuva.
+\end{resumo}
+
+\section{Introduction}
+\label{sec:introduction}
+
+Camera-based perception is a core component of advanced driver-assistance systems and
+autonomous vehicles, which must locate pedestrians, vehicles and traffic lights in real
+time \cite{hnewa2021}. Deep object detectors, both two-stage, such as Faster R-CNN
+\cite{ren2017faster}, and single-stage, such as the YOLO family \cite{redmon2016,
+terven2023}, are usually trained on images captured in good visibility. Rain is one of the
+most frequent conditions that breaks this assumption \cite{hnewa2021}.
+
+Rain degrades the image through distinct mechanisms: the veiling formed by accumulated rain
+reduces the contrast of distant regions, rain streaks are produced by falling drops, and raindrops
+on the lens or windshield blur or hide part of the scene \cite{yang2021deraining}. Large driving datasets, however, usually record the
+weather with a single label. In BDD100K \cite{yu2020}, an image is marked as rainy or not, with
+no indication of which degradation it shows.
+
+\looseness=-1 Studies of detection under rain follow the same aggregate view. Hnewa and Radha
+\cite{hnewa2021} trained Faster R-CNN and YOLOv3 on clear BDD100K images and observed a
+lower mAP on rainy images, and deraining the images before detection lowered it further.
+Adaptive enhancement methods, such as IA-YOLO \cite{liu2022} and ERUP-YOLO
+\cite{ogino2025erup}, report gains under adverse weather, also measured by the average
+mAP. The works that break results down do so by weather category \cite{mirza2021itsc}, by
+rain intensity \cite{li2024da} or by object class \cite{hnewa2021}. In the works reviewed,
+separating the results by the type of degradation present in the image is little explored, and
+it remains open whether the aggregate measure hides differences among degradation types.
+Knowing in which type the loss appears would indicate which effect mitigation needs to address.
+
+\looseness=-1 This work investigates whether stratifying the evaluation by degradation type reveals effects
+of real rain on object detection that the aggregate measure hides. No new detector or
+enhancement method is proposed: the contribution is the evaluation lens. The rain images of the BDD100K
+validation split were annotated, at image level and following written criteria, with the
+degradation types they show. The rain images are compared with a clear-weather control group
+drawn with the same composition of scene and time of day. Seven models are evaluated. Six are
+detectors: YOLO11n \cite{yolo11}, EfficientDet-D0 \cite{tan2020efficientdet} and Faster R-CNN
+\cite{ren2017faster}, each with the public COCO weights and after fine-tuning on clear-weather
+BDD100K images. The seventh is the vision-language model LocateAnything
+\cite{locateanything2026}, which assigns no score to its boxes. Five preprocessing conditions
+are also tested: deraining with PReNet \cite{ren2019prenet}, aimed at streaks, and with
+DeRaindrop \cite{qian2018}, aimed at raindrops, sharpening, Gaussian smoothing and median
+filtering. The six detectors are measured by mAP, and the seven models by the recall, precision
+and F1 of the boxes that each one outputs as its final result, with bootstrap confidence
+intervals.
+
+\looseness=-1 Of the 730 rain images of the matched set, 42\% show none of
+the three degradation types. In mAP, rain is not distinguishable from clear weather for any of
+the six detectors. On the final boxes, recall and precision on medium and large objects drop
+under rain in almost all models. By type, on these objects, only the images with raindrops show a recall drop
+beyond chance, but the difference between types is not beyond chance. None of the five
+preprocessing conditions helps more under rain than in clear weather, and both deraining methods
+lower the mAP of the rain images, as in Hnewa and Radha \cite{hnewa2021}.
+
+\subsection{General objective}
+
+To investigate, stratified by degradation type, how real rain affects object detection in
+traffic scenes, across detectors of different architectures.
+
+\subsection{Specific objectives}
+
+\begin{itemize}
+  \item define an operational taxonomy of rain degradation types and an image-level
+        annotation protocol, and apply them to the rain images of the BDD100K validation
+        split;
+  \item measure the difference in detection performance between rain and a matched
+        clear-weather control, overall and by degradation type, for three detectors with
+        COCO weights and fine-tuned on clear-weather BDD100K images, and for a
+        vision-language model;
+  \item measure, under the same protocol, the effect of deraining and of classical image
+        filters on each degradation type;
+  \item verify whether the aggregate mAP hides differences that appear by degradation
+        type, by object size or in the measures on the final boxes of each model.
+\end{itemize}
+
+\section{Background and Related Work}
+\label{sec:background}
+
+\subsection{Object detection with deep learning}
+
+Object detection consists of localizing objects with bounding boxes and assigning a class
+to each box. Detectors based on convolutional neural networks are usually divided into two
+families \cite{terven2023}. Two-stage detectors, whose landmark is Faster R-CNN
+\cite{ren2017faster}, first propose candidate regions with a Region Proposal Network and then
+classify and refine each region. Single-stage detectors predict boxes and classes in a single
+pass, which favors speed. The YOLO line \cite{redmon2016} predicts boxes directly over a grid
+of the image. YOLO11 \cite{yolo11}, used in this work, does so without anchor boxes.
+EfficientDet \cite{tan2020efficientdet} combines an EfficientNet backbone with a bidirectional
+feature pyramid (BiFPN), which fuses features at several scales, and predicts boxes relative to
+anchors.
+
+These detectors work with a fixed set of classes, and each box comes with a confidence
+score. Detection accuracy is usually reported by the mean average precision (mAP)
+\cite{terven2023}, described in Section~\ref{sec:medidas}. Another
+family of models locates objects from free text. LocateAnything \cite{locateanything2026}
+is a vision-language model that receives an image and a description, such as a list of
+object classes, and generates as text the boxes of the corresponding instances. It does not
+assign a confidence score to each box, and its authors evaluate it by F1 at fixed thresholds
+of IoU (the ratio between the intersection and the union of the predicted box and the object
+box), and not by mAP.
+
+\subsection{Rain-induced degradation}
+
+Rain degrades the image through distinct physical phenomena \cite{yang2021deraining}. A
+rain streak is a falling drop captured by the camera, which adds high-frequency patterns and
+partial occlusions. Rain accumulated along the line of sight produces a veil, the veiling,
+which reduces the contrast of distant regions. A raindrop adhered to the lens or windshield blurs
+or hides the region it covers \cite{qian2018}. Wet pavement also adds reflections. Some of
+these effects are global (veiling), and others are local (streaks and raindrops). The same
+mitigation strategy may therefore work for one type and fail for another.
+
+\subsection{Deraining}
+\label{sec:deraining}
+
+Deraining is a preprocessing step: it takes the rainy image, estimates what the same
+scene would look like without rain and passes this image to the detector. The detector
+stays the same, and only the image it receives changes \cite{yang2021deraining}. Methods
+differ in the effect they target. Streaks are semi-transparent, so the methods aimed at them
+can subtract the rain layer and recover the background behind it. A raindrop hides the
+region it covers, so the method must locate the raindrop and fill the region from its
+surroundings. DeRaindrop \cite{qian2018} follows this second approach, with a generative
+adversarial network guided by an attention map of the raindrops.
+
+PReNet \cite{ren2019prenet} is a reference method aimed at streaks. It processes the image
+in six recurrent stages. At each stage, the network receives the rainy image and the
+current estimate and refines the estimate. The weights used in this work were trained on
+the synthetic streaks of the Rain12600 dataset \cite{fu2017ddn}, with a loss function based
+on the similarity between images. For this reason, PReNet is optimized for visual quality,
+and not for detection.
+
+Hnewa and Radha \cite{hnewa2021} applied three pretrained deraining methods (DDN,
+DeRaindrop and PReNet) to real rainy images of BDD100K before detection. All three lowered
+the mAP of both detectors. With PReNet, the mAP at IoU 0.5 fell by about 5 points in both
+detectors. The authors attribute the loss to two causes: deraining smooths object edges, and
+the methods are designed on synthetic rain, which differs from the natural rain seen by a
+moving vehicle.
+
+\subsection{Related work}
+\label{sec:relacionados}
+
+\looseness=-1 The work closest to this one is that of Hnewa and Radha (Section~\ref{sec:deraining}), who
+separate the results by object class. Mirza et al. \cite{mirza2021itsc} separate the results by
+condition (day, night and rain) on datasets of real images, and the intensity of rain and fog
+varies only in the synthetic tests. Li et al. \cite{li2024da} use domain adaptation, which
+adjusts the detector to the shift between clear weather and rain without restoring the image,
+and separate the results by synthetic rain intensity. Robustness benchmarks separate by type,
+but with degradation generated by an algorithm: Hendrycks and Dietterich
+\cite{hendrycks2019benchmarking} created fifteen corruptions, such as noise, blur, snow and fog,
+each at five levels, and Michaelis et al. \cite{michaelis2019benchmarking} brought this protocol
+to object detection. Rain is not among these types, and Michaelis et al. evaluate the real rain
+of BDD100K as a single condition.
+
+\looseness=-1 A third line enhances the image for the detector. IA-YOLO \cite{liu2022} learns the
+parameters of image filters from the detection loss itself and was evaluated on fog and on
+low light. ERUP-YOLO \cite{ogino2025erup} extends this idea and includes rain images, but
+reports only the mAP of each weather condition. DTRDNet \cite{huang2024dtrd} adapts
+restoration to what it calls the degradation type, but, for its authors, the type is
+the weather condition of the image (clear, fog, rain or snow), and the rain is synthetic.
+Classical spatial filters are the simplest alternative: unsharp masking enhances edges, and
+Gaussian and median filters smooth noise and fine texture \cite{gonzalez2018dip}.
+
+\section{Methodology}
+\label{sec:methodology}
+
+\subsection{Overview}
+\label{sec:visao-geral}
+
+The study compares detection performance on the rain images with that of a clear-weather
+control group, overall and separated by degradation type. Each run records the predictions and a manifest with the versions, the parameters
+and the image set, and all tables in this paper are generated from these files. The dataset's
+own boxes, passed as predictions, yield an mAP of 1, which checks the evaluation code.
+
+% A figura das etapas fica fora do texto, em figuras/pipeline_linear_en.pdf
+% (e na versão em blocos, pipeline_en.pdf).
+
+\subsection{The BDD100K dataset and its rain images}
+\label{sec:base}
+
+BDD100K \cite{yu2020} gathers 100,000 images from vehicle cameras, at 1280$\times$720 pixels,
+split into training (70,000), validation (10,000) and test (20,000). Each image comes with boxes
+of ten object classes and three attributes: weather (\texttt{weather}), scene (\texttt{scene})
+and time of day (\texttt{timeofday}). Weather has seven values, among them \texttt{rainy} and
+\texttt{clear}, and time of day separates \texttt{daytime}, \texttt{night} and
+\texttt{dawn/dusk}. Evaluation uses the validation split, and fine-tuning uses the training
+split.
+
+Rainy weather (\texttt{rainy}) is marked on 7,127 images, 7.1\% of the dataset, of which 738
+are in the validation split. There is a single label: the dataset does not indicate which
+degradation each image shows. Of the rain images, 43\% are nighttime images (3,098 of 7,127).
+Night lowers performance even without rain: in the control group of this study, the mAP of
+Faster R-CNN with COCO weights falls from 22.85 on daytime images to 12.44 on nighttime ones,
+and that of the other two detectors also falls. Nighttime images remain in the sample, and the
+control group has the same share of night as the rain group, so that time of day is not
+confounded with the effect of rain.
+
+\looseness=-1 The annotation (Section~\ref{sec:anotacao}) showed that the rain label of the dataset is
+inaccurate. Of the 730 rain images that enter the matched set, 105 (14\%) show no sign of
+rain at all: there is no wet ground, puddle or water on the glass. Another 201 (28\%) show
+signs of rain, such as wet ground or puddles, without any of the three degradation types.
+Together, 306 images (42\%) show no veiling, streaks or raindrops, and streaks appeared in
+a single image. Hnewa and Radha \cite{hnewa2021} report the same problem: many images labeled as
+rain in BDD100K show no rain, and they picked by hand the ones they used. Michaelis et al.
+\cite{michaelis2019benchmarking} note that many show only wet ground. During the annotation, it
+was also noticed that, even in the images with some type marked, the degradation often covers
+little of the image or does not reach the objects.
+
+Of the ten classes of the dataset, eight have a COCO equivalent: person, car, truck, bus,
+train, motorcycle, bicycle and traffic light. The traffic sign class (\texttt{traffic sign}),
+with 18.8\% of the boxes of the validation split, has no corresponding class in COCO, and a
+detector with COCO weights would have zero AP on it by construction. The evaluation
+therefore uses the eight classes. The cyclist class (\texttt{rider}) does not exist in COCO
+either, since COCO does not separate a person on a vehicle from a person on foot. Its boxes
+become ignored regions, which count neither as a hit nor as an error. The same rules apply
+to the seven models.
+% 18,8% = 34.908 de 185.526 caixas: resultados/tabelas/caixas_por_classe_val.csv
+
+\subsection{Taxonomy, annotation and control group}
+\label{sec:anotacao}
+
+The taxonomy has three degradation types, which follow the mechanisms described in
+Section~\ref{sec:background}:
+
+\begin{itemize}
+  \item \textbf{veiling}: a bright veil between the camera and the background, which makes
+        what is far away brighter and lower in contrast than what is near. It includes the water
+        thrown up by tires. A gray sky alone does not count;
+  \item \textbf{rain streak}: thin, slanted lines of falling rain, visible in the air;
+  \item \textbf{raindrop}: water adhered to the windshield over the part of the image that
+        shows the scene, which appears out of focus and in front of everything. A raindrop on the
+        hood of the ego vehicle does not count, because there is no object to detect there.
+\end{itemize}
+
+Annotation is done per image: each image receives none, one or more types. An image with
+signs of rain and none of the three types is labeled ``no type'', and an image without
+signs of rain is discarded. The criteria were written before the annotation, with reference
+images for each case, and require marking only what is visible with the image at normal
+size, without zooming in. All images were annotated by the first author, following the
+written criteria.
+
+Since an image may have more than one type, the analysis uses exclusive strata: raindrop
+only (308 images), veiling only (56), type combination (60) and no type (201). The rain
+streak type, present in a single image, does not form a stratum of its own.
+Figure~\ref{fig:exemplos} shows an example of each stratum.
+
+\begin{figure}[ht]
+\centering
+% experimentos/dados/figura_estratos.py (estrato conferido em resultados/anotacao/arthur.csv).
+% Imagens do BDD100K: uso educacional e de pesquisa, com o aviso da licença.
+\imagemoureserva{figuras/estratos_exemplos.jpg}{Image not included in this build: BDD100K
+images are not versioned.}
+\caption{One example of each stratum, from left to right: veiling only, raindrop only,
+combination (veiling and raindrops) and no type, in which rain appears only as wet ground.
+BDD100K images, \copyright{} 2018 The Regents of the University of California.}
+\label{fig:exemplos}
+\end{figure}
+
+The control group comes from the clear-weather (\texttt{clear}) images of the validation
+split. The images are grouped into cells of scene and time of day, and in each cell the
+control group receives three clear images for each rain image, drawn once with a fixed
+seed. The two groups thus have the same composition, and the larger control group reduces
+the variability of its measure. Of the 738 rain images, 730 enter the matching. The other
+eight have no defined time of day or lie in cells without enough clear images. The 105
+images discarded in the annotation leave the whole group, and the control group is drawn
+again for the remaining 625. The final set has 625 rain images and 1,875 control images,
+with 237 nighttime images (37.9\%) in the rain group and 711 in the control group.
+
+\subsection{Models}
+\label{sec:modelos}
+
+The three detectors cover the families of Section~\ref{sec:background}: Faster R-CNN
+ResNet-50 FPN \cite{ren2017faster} has two stages, EfficientDet-D0 \cite{tan2020efficientdet}
+has one stage with anchors, and YOLO11n \cite{yolo11}, one stage without anchors. The
+versions were chosen to have similar performance on COCO (Section~\ref{sec:results}), so
+that no model would be much stronger than the others, even though the number of parameters
+varies (Table~\ref{tab:modelos}). The COCO weights \cite{lin2014coco} and the configuration
+of each detector are those published by the \texttt{ultralytics}, \texttt{effdet} and
+\texttt{torchvision} libraries. Predictions are stored with a low score threshold, so as not
+to truncate the mAP curve.
+
+Each detector uses the input resolution of its published configuration
+(Table~\ref{tab:modelos}), and this changes the size at which objects reach the network: an
+object 20 pixels wide in the original image reaches YOLO11n with 10 pixels and EfficientDet-D0
+with 8.
+
+% Treinos do EfficientDet-D0: resultados/treinos/20261114-2341-efficientdet-treino_claro (14,23) e
+% 20261123-2122-efficientdet-treino_claro-v2 (16,53, época 34).
+\looseness=-1 With COCO weights, part of the low performance comes from the detectors never having seen
+the dataset, and not from rain. To separate the two effects, the three detectors were also
+fine-tuned on the 35,412 clear-weather images of the training split, with another 2,000 for
+validation and no rain images. The final layer has the ten classes of the dataset, and the
+eight that exist in COCO start from the COCO weights. Each detector uses the standard recipe
+of its library. YOLO11n trains for 50 epochs, with the same input as in the runs with COCO
+weights, and Faster R-CNN follows the 12-epoch Detectron recipe. EfficientDet-D0 trains for 50
+epochs, with the scale variation in the data augmentation and the moving average of the weights
+of the official recipe. The 300 epochs of that recipe are for training on COCO from ImageNet,
+and here the starting point is already COCO. The fine-tuned models form a separate family: they are compared
+between rain and control, but are not compared statistically with the models with COCO weights.
+
+LocateAnything \cite{locateanything2026} is a vision-language model with 3 billion
+parameters. It receives the image and the names of the eight evaluated classes. It was used with
+the published weights, without fine-tuning, and with greedy decoding, which is deterministic: ten
+images run again gave the same output. Of the generated boxes, 1,482 (3.3\%) had zero or
+negative width or height, almost all of them of the person class and in a few images, in which
+the model fell into repetition. These boxes were discarded, and the other boxes generated in that
+repetition count as errors.
+
+\begin{table}[ht]
+\centering
+\caption{The seven models evaluated. The factor is the ratio between the size of the image
+that enters the network and that of the original image (1280$\times$720). Parameters, in
+millions, are the published ones, and for LocateAnything the value comes from the model name.}
+\label{tab:modelos}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrll}
+\toprule
+Model & Family & Params & Input (factor) & Weights \\
+\midrule
+YOLO11n & single-stage, anchor-free & 2.6 & 640$\times$360 (0.5) & COCO; fine-tuned \\
+EfficientDet-D0 & single-stage, anchor-based & 3.9 & 512$\times$288 (0.4) & COCO; fine-tuned \\
+Faster R-CNN & two-stage & 41.8 & 1333$\times$750 (1.04) & COCO; fine-tuned \\
+LocateAnything 3B & vision-language & 3,000 & model's own & published \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Preprocessing conditions}
+\label{sec:preproc}
+
+Each preprocessing condition starts from a hypothesis about the origin of the loss and is
+measured on the whole group and on each degradation type, because a gain only on the images
+with raindrops would be diluted in the mean.
+
+% DeRaindrop: saída 20261123-2146-deraindrop-pareado_completo_3para1 (../100k_deraining/).
+\textbf{Deraining.} Hnewa and Radha saw the mAP drop with three deraining methods
+(Section~\ref{sec:deraining}). This study repeats the test with two of them: PReNet, aimed at
+streaks, with the six-stage weights trained on Rain12600, and DeRaindrop, aimed at raindrops,
+with the weights published by the authors. Since the loss on the final boxes appears in raindrop only (Section~\ref{sec:res-tipos}), DeRaindrop tests whether removing the raindrops improves
+detection. Its code, written for an old version of PyTorch, was ported, and the port reproduces the
+authors' output on the sample images. Both methods are applied only to the rain images, and the
+control group keeps the original image, because the question is whether deraining brings rain
+closer to clear weather. Both were applied to the three detectors with COCO weights.
+
+\textbf{Sharpening.} In images with raindrops, the edges of objects are blurred. If the
+loss comes from this blur, enhancing the edges should help more under rain than in clear
+weather. Unsharp masking adds to the image the difference between the image and a blurred
+version of it \cite{gonzalez2018dip}. Here, the blur is Gaussian, with a standard deviation
+of 2 pixels in the original image, the strength is 1, and differences smaller than 3 levels
+(out of 255) are not enhanced, which spares smooth regions such as the sky.
+
+\looseness=-1 \textbf{Smoothing.} This is the opposite path: if the loss comes from fine detail, such as
+small raindrops and water texture, smoothing should help. The Gaussian filter and the median
+filter were tested \cite{gonzalez2018dip}. The value of each one was chosen before looking
+at the validation split, in a sweep over 500 rain images of the training split, which no
+model used in fine-tuning: a standard deviation of 1, 2 and 3 pixels for the Gaussian filter
+and a window of 3, 5 and 7 pixels for the median filter. By the rule fixed before the sweep,
+the value with the highest mean mAP was kept: the Gaussian filter with 1 pixel and the
+median filter with window 3, the smallest values tested. Larger values lowered the mAP.
+
+The three filters act only on luminance, so as not to create colored edges, and are applied
+to both groups, because they also change the image without rain. The measure is the effect
+of the filter on rain minus its effect on the control group, on the whole group and on each
+degradation type: a positive value indicates that the filter helps more on images with that
+type than in clear weather. The filters were run on the three detectors with COCO weights
+and, as a check, on the fine-tuned YOLO11n, to see whether the result holds on a detector
+that already knows the dataset. The other models did not go through the preprocessing
+conditions.
+
+\subsection{Metrics and statistical analysis}
+\label{sec:medidas}
+
+% Funcionamento do mAP: pycocotools 2.0.11, COCOeval (evaluateImg e accumulate): casamento por imagem
+% na ordem do score, recThrs de 0 a 1 em 101 pontos, precisão interpolada, maxDets 100 no AP.
+\textbf{mAP.} The mAP follows the COCO protocol \cite{lin2014coco}, computed with the
+\texttt{pycocotools} library. In each image and class, the boxes are matched with the objects
+from the highest score to the lowest: each box takes the still unmatched object with which it
+has the highest IoU, if the IoU exceeds a threshold, and a box without a match counts as an
+error. Then the boxes of all images are sorted by score, and at each box of the list the
+precision (the fraction of the boxes up to that point that are hits) and the recall (the
+fraction of the objects of the class already found) are recomputed. The average precision (AP)
+of the class is the mean of the precision at 101 recall levels, from 0 to 1. At each level, the
+value is the highest precision reached from that level on, and a level that the list does not
+reach counts as zero. The mAP is the mean of the AP over the classes and over ten IoU
+thresholds, from 0.50 to 0.95 in steps of 0.05, and the AP50 uses only the threshold of 0.5. The
+AP has no score threshold: the 100 highest-scoring boxes of each image enter the curve. And it
+depends only on the order of the boxes, and not on the value of the score: halving all scores
+does not change the AP. The mean is over the eight classes of Section~\ref{sec:base}. The
+control group of the final set has no image with a train, and each comparison uses only the
+classes present on both sides. For this reason, in the tables of this paper, the mAP is the mean
+over seven classes.
+As secondary measures, the mAP of the five most frequent classes (person, car, truck, bus
+and traffic light) and the AP by object size are recorded.
+
+\textbf{Final boxes.} To measure
+what each model delivers as its result, the boxes of the detectors are filtered at a score
+of 0.3 or above, and all boxes of LocateAnything are kept. The matching is that of the mAP,
+with an IoU of at least 0.5, and recall, precision and F1, the harmonic mean of the two, are
+computed on these boxes. Unlike the AP, these measures depend on the value of the score,
+because the threshold is fixed. The measures are
+separated by size, following the COCO rule: a small object has an area smaller than
+32$\times$32 pixels, and medium and large objects are grouped together. A box that is a hit
+inherits the size of its object, and a box that is not a hit uses its own area. Boxes over an
+ignored region do not count.
+
+\looseness=-1 \textbf{Confidence intervals.} Each model runs once on each image, and the per-image counts
+are stored. The interval comes from a bootstrap \cite{efron1993bootstrap} with 1,000
+resamples and a fixed seed. In each resample, the images of each group are drawn with
+replacement within each cell of scene and time of day, which preserves the composition of
+the groups, and the measure is recomputed. For the mAP, the matching between boxes and objects
+is done once, and only the precision curve is rebuilt. In a stratum, the rain images of the
+stratum are resampled, and the control is drawn from the whole control group with the same cell
+composition as the stratum. The control value of the stratum is the mean of these draws. The
+95\% interval of the difference between rain and control goes from the 2.5th to the 97.5th
+percentile of the 1,000 differences. A difference is said to be beyond chance when the interval
+does not contain zero. To compare the types with each other, the difference of the no type
+stratum is subtracted, in each resample, from the difference between rain and control of each
+stratum with a type, and the interval comes from these 1,000 subtractions. A negative value
+indicates that the stratum loses more than the no type stratum.
+
+
+\section{Results}
+\label{sec:results}
+
+% Fontes: resultados/tabelas/pareado_3para1_sem_descarte/ (chuva_controle.csv, tipos_arthur.csv,
+% precisao_chuva_controle.csv, prenet_arthur.csv, {nitidez,gaussiano,mediana}_arthur.csv), as
+% subpastas de cada ajuste fino e locateanything/; conferência no COCO: runs
+% 20261101-*-coco_val2017-baseline; 730 imagens: resultados/tabelas/pareado_completo_3para1/.
+% Níveis da literatura na 4.1: yu2020, Tabela 4 (Faster R-CNN ResNet-50,
+% treinos de 30 mil imagens, COCO API); bdd100kmodels, det/README.md (Faster R-CNN R-50-FPN 1x).
+% EfficientDet-D0 com ajuste fino: run 20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline.
+
+\subsection{Sanity check and performance levels}
+\label{sec:res-niveis}
+
+\looseness=-1 With COCO weights, the mAP of the three detectors on the control group lies between 11.69 and
+20.13 (Table~\ref{tab:map-f1}), well below what they achieve on COCO. To rule out an error in
+the evaluation code, the same code was run on COCO val2017, and the three detectors reproduce
+the published mAP: 39.21 for YOLO11n (published: 39.5), 34.29 for EfficientDet-D0 (34.3) and
+36.95 for Faster R-CNN (37.0). The code, therefore, does not explain the low level on BDD100K.
+Fine-tuning on clear weather, without any rain image, raises the mAP of the control group to
+18.58 to 32.75, which suggests that much of the low level came from the detectors not knowing
+the dataset. With fine-tuning, Faster R-CNN (32.75) is close to what was published for the same
+architecture trained on BDD100K, from 23.6 to 30.6 \cite{yu2020} and 31.04
+\cite{bdd100kmodels}. The classes and images differ, and the comparison only situates the level.
+
+\begin{table}[ht]
+\centering
+\caption{mAP and F1 ($\times$100) on the control group and difference between rain and control,
+with the 95\% interval in brackets, on the 625 rain images and 1,875 control images. The mAP is
+the mean over seven classes, and F1 uses the final boxes and all objects.}
+\label{tab:map-f1}
+\small
+\setlength{\tabcolsep}{3pt}
+% Diferença em três colunas (estimativa, limite inferior, limite superior) para alinhar os números;
+% sinais sempre em modo matemático, para que + e - tenham a mesma largura.
+\begin{tabular}{@{}lrr@{\ [}r@{;\ }r@{]\hspace{7pt}}rr@{\ [}r@{;\ }r@{]}@{}}
+\toprule
+ & \multicolumn{4}{c}{mAP} & \multicolumn{4}{c}{F1} \\
+\cmidrule(r{7pt}){2-5} \cmidrule{6-9}
+Model & Control & \multicolumn{3}{c}{Difference} & Control & \multicolumn{3}{c}{Difference} \\
+\midrule
+YOLO11n (COCO) & 14.56 & $+$1.61 & $-$0.69 & $+$4.47 & 42.04 & $-$0.93 & $-$2.62 & $+$0.61 \\
+EfficientDet-D0 (COCO) & 11.69 & $+$1.49 & $-$0.46 & $+$3.99 & 34.98 & $+$0.52 & $-$0.93 & $+$1.91 \\
+Faster R-CNN (COCO) & 20.13 & $-$1.13 & $-$3.38 & $+$1.66 & 53.37 & $-$3.67 & $-$4.96 & $-$2.54 \\
+YOLO11n (fine-tuned) & 27.00 & $-$0.27 & $-$2.98 & $+$2.86 & 66.51 & $-$2.76 & $-$4.00 & $-$1.47 \\
+EfficientDet-D0 (fine-tuned) & 18.58 & $+$1.49 & $-$0.99 & $+$4.55 & 49.30 & $-$0.50 & $-$1.82 & $+$0.82 \\
+Faster R-CNN (fine-tuned) & 32.75 & $-$0.96 & $-$4.31 & $+$2.24 & 67.68 & $-$2.90 & $-$4.05 & $-$1.83 \\
+LocateAnything & \multicolumn{4}{c}{no score} & 68.38 & $-$2.39 & $-$3.83 & $-$0.98 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Rain versus control}
+\label{sec:res-map}
+
+The difference in mAP between rain and control is not beyond chance for any of the six
+detectors, neither with COCO weights nor with fine-tuning (Table~\ref{tab:map-f1}). For the two
+lightest detectors with COCO weights, the estimate is even positive, also within chance. The
+exceptions are in the secondary measures. On the mAP of the five most frequent classes, Faster
+R-CNN drops under rain in both versions, $-$2.47 [$-$4.46; $-$0.45] with COCO weights and $-$3.17
+[$-$5.47; $-$0.89] with fine-tuning.
+% AP por tamanho: chuva_controle.csv, recorte grupo, medidas AP_grande e AP_pequeno (pasta das 625 e
+% subpastas do Faster R-CNN e do EfficientDet-D0 com ajuste fino). Nenhum AP_medio sai do acaso.
+In the AP by size, the AP of large objects is higher under rain for YOLO11n with COCO weights,
+$+$7.96 [$+$0.70; $+$15.94], and for the fine-tuned Faster R-CNN, $+$6.61 [$+$0.71; $+$11.49],
+and the AP of small objects drops in both EfficientDet-D0 models, which hardly find small objects.
+
+On the final boxes, the F1 under rain is below the control in six of
+the seven models, and the drop is beyond chance in four: Faster R-CNN with COCO weights
+($-$3.67) and with fine-tuning ($-$2.90), the fine-tuned YOLO11n ($-$2.76) and LocateAnything
+($-$2.39).
+
+\subsection{Recall and precision by size}
+\label{sec:res-caixas}
+
+Almost half of the objects in the rain group are small (48.5\%), and the lighter detectors
+with COCO weights hardly find them, even in clear weather: YOLO11n finds 4.59\% of the small
+objects of the control group, and EfficientDet-D0, 1.14\%. On these objects, rain has little to
+take away. In the models that find more, recall on small objects also drops beyond chance: in
+Faster R-CNN in both versions, in the fine-tuned YOLO11n and EfficientDet-D0 and in
+LocateAnything, by 2.25 to 5.23 points.
+
+\looseness=-1 On medium and large objects, the drop appears in almost all models
+(Figure~\ref{fig:diferencas}). Recall drops beyond chance in six of the seven, from $-$2.06
+points in EfficientDet-D0 to $-$5.06 in YOLO11n, both fine-tuned. The exception is
+EfficientDet-D0 with COCO weights. Precision drops in all seven, from $-$2.19 to $-$5.63 points.
+Under rain, the models miss objects and also output more wrong boxes. As a result, the F1 on
+medium and large objects drops beyond chance in six models, against four when all sizes are
+included.
+
+% Checagens (A1 a A6, com o EfficientDet-D0 retreinado): precisao_cortes.csv (A2),
+% composicao_objetos.csv e cobertura_nao_ocluidos.csv (A5), multiplas_comparacoes_resumo.csv (A4),
+% na pasta das 625 e nas subpastas de cada ajuste fino.
+The result holds under the checks. With score thresholds of 0.2, 0.4 and 0.5, and with the
+threshold of best F1 of each detector on the control group, the F1 on medium and large objects
+drops beyond chance in four to six of the six detectors. Above 0.3, the effect vanishes in both
+EfficientDet-D0 models. The rain group has slightly fewer occluded objects than the control
+group, and, without them, recall on medium and large objects still drops beyond chance in five
+of the seven models. Of the 315 comparisons on the final boxes (the three measures in all
+subsets and models), 104 are beyond chance, all with rain below the control, against about 16 that chance
+would give.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\linewidth]{figuras/diferencas_en.pdf}
+\caption{Difference between rain and control, in percentage points, in the recall and precision
+of the final boxes, with the 95\% interval, on the whole group (625 rain images). Filled marker:
+the interval does not contain zero.}
+\label{fig:diferencas}
+\end{figure}
+
+\subsection{By degradation type}
+\label{sec:res-tipos}
+
+\looseness=-1 On medium and large objects, recall drops beyond chance only on the images with raindrops:
+in raindrop only, in six of the seven models, by
+3.27 to 6.76 points, and precision also in six, by 3.51 to 6.76. Precision also drops beyond
+chance in the no type stratum, in three models, and in the combination, in one. In the no type
+images, which show rain only through signs such as wet ground, recall does not drop beyond
+chance in any model. In veiling only, the seven recall estimates are also negative, and in the
+combination, six of the seven, but none is beyond chance: with 56 and 60 images, the intervals
+of these strata reach twice the width of those of raindrop only. With all sizes, the picture changes: recall drops beyond chance in three
+models both in raindrop only and in veiling only, and in one in no type. In mAP, as on the whole
+group, none of the 24 combinations of detector
+and stratum is beyond chance.
+
+% Comparação entre estratos: interacao_estratos.csv na pasta das 625 e nas subpastas (A1).
+Comparing each stratum with its own control does not show that the types differ from each
+other. Compared with that of the no type stratum (Section~\ref{sec:medidas}), the recall drop on
+medium and large objects in raindrop only is larger in all seven models, by 1.47 to 4.21
+points, but it is beyond chance only for the fine-tuned Faster R-CNN ($-$4.01 [$-$7.93;
+$-$0.13]). Of the 189 comparisons between strata (each stratum with a type against no type, in the three
+measures, the three size subsets and the seven models), 8 are beyond chance (six in veiling
+only), close to the about 9 that chance would give.
+
+\subsection{Preprocessing conditions}
+\label{sec:res-preproc}
+
+PReNet lowers the mAP of the rain images in the three detectors, beyond chance, by 1.19 to
+1.61 points. By stratum, the twelve effects are negative, and six are beyond chance. The drop
+appears even in the no type stratum, in which the annotation saw no degradation at all, and it
+is largest there for YOLO11n and EfficientDet-D0 ($-$2.05 and $-$2.15).
+
+% deraindrop_arthur.csv; bases 20261111-2032-yolo11n, 20261111-2054-efficientdet e
+% 20261112-0109-fasterrcnn (-pareado_completo_3para1-baseline), as mesmas dos filtros.
+DeRaindrop, aimed at raindrops, lowers the mAP of the rain images even more, by 1.65 to 2.28
+points, beyond chance in the three detectors. In raindrop only, the type it was designed for,
+the drop is beyond chance in the three detectors, and in no type as well. The loss is on large
+objects, whose AP drops by 6.29 to 10.82 points, and the AP of small objects does not change.
+
+% Os 12 valores dos filtros estão em
+% {nitidez,gaussiano,mediana}_arthur.csv, recorte grupo, medida mAP; vão de -0,50 a +0,51.
+The filters change the mAP little, and almost equally under rain and on the control group: on
+the whole group, the effect on rain minus the effect on the control lies between $-$0.50 and
++0.51 points, and no filter helps more under rain. The only differences
+beyond chance on the group are those of the Gaussian and median filters on EfficientDet-D0, in
+the direction of hurting rain more than the control.
+
+\looseness=-1 By stratum, the hypothesis of each filter is not confirmed either. In raindrop only, where the
+blur of the raindrop should favor sharpening, the difference stays within chance in the four
+models, from $-$0.19 to +0.74. Of the 100 comparisons of each filter, none
+departs from zero with sharpening, 7 with the Gaussian filter and 4 with the median filter, close
+to the 5 that chance would give. Only two indicate a gain under rain, both
+in the combination, the smallest stratum (60 images), and with a different filter and model:
+the Gaussian filter on Faster R-CNN and the median filter on the fine-tuned YOLO11n.
+
+\section{Discussion}
+\label{sec:discussion}
+
+% Números desta seção: os da Seção 4 (Tabela 2, figura das diferenças, texto da 4.4), mais:
+% - largura dos intervalos da Tabela 2 (mAP: 4,45 a 6,55 pontos; F1: 2,22 a 3,23). Os 2,5 pontos são a
+%   menor distância entre a estimativa de mAP e o limite superior do intervalo (EfficientDet-D0 COCO:
+%   3,99 menos 1,49); uma queda menor que essa ainda deixaria o zero dentro do intervalo.
+% - score_acertos.csv (A3b, media, medio_grande), ap50_chuva_controle.csv (A3a) e
+%   erros_chuva_controle.csv (A6), na pasta das 625 e nas subpastas; DeRaindrop: deraindrop_arthur.csv.
+% - IoU 0,7: precisao_cortes_iou70.csv (corte 0,3, grupo, medio_grande), encaixe_iou.csv
+%   (grupo, medio_grande) e as linhas AP70 de ap50_chuva_controle.csv.
+% - Objetos não achados: menos a diferença da cobertura vezes objetos_chuva, em precisao_chuva_controle.csv
+%   (medio_grande, corte 0,3; grupo: 4.657 objetos, de 95,9 a 235,6; so_gota: 2.358, de 77,1 a 159,4;
+%   sem_tipo: 1.449, no máximo 46,9).
+% - Composição: resultados/anotacao/arthur.csv (as 60 combinações têm gota: 59 com névoa, 1 com os
+%   três tipos). Origem da base: yu2020, seção 3 ("mainly from the US").
+% - Em precisao_chuva_controle.csv (cobertura, corte 0,3): a queda do grupo nos
+%   médios e grandes é menor que a do só gota nos sete modelos; com todos os tamanhos, a cobertura cai
+%   fora do acaso em 3 modelos no só gota, 3 no só névoa e 1 no sem tipo.
+
+\textbf{Why the mAP does not show the rain.} The first explanation lies in the form of the
+measure (Section~\ref{sec:medidas}): the AP depends only on the order of the boxes by score, and
+the final boxes use a fixed threshold. On medium and large objects, the mean score of the correct
+boxes is lower under rain in the six detectors, beyond chance in four. A correct box whose score
+drops stays in the AP curve, which changes only if the box falls behind wrong boxes. At the 0.3
+threshold, the same box may be left out. The fixed threshold registers this drop in score, and the
+AP does not. Whether rain preserves
+the order of the boxes was not measured directly, but the null AP is consistent with it, at IoU
+0.5 and 0.7, on the group and in the strata. The second explanation is the precision of the
+estimate: the intervals of the difference in mAP are about twice as wide as those of F1
+(Table~\ref{tab:map-f1}), and an mAP drop of up to 2.5 points would not separate from chance in
+any detector. The null result does not come only from weak detectors: the
+fine-tuned Faster R-CNN, the detector with the highest F1, does not show the rain in the mAP
+either.
+
+The pattern holds with a stricter fit. With an IoU of 0.7 on the final boxes, precision on
+medium and large objects drops beyond chance in the seven models, F1 in six and recall in five.
+Of the boxes that are hits at IoU 0.5, the fraction that remains a hit at 0.7 does not differ
+between rain and control in five models and is lower under rain, beyond chance, only in the two
+Faster R-CNN models: rain mostly hinders finding the object and being confident about it, and less the
+fit of the box. Hnewa and Radha \cite{hnewa2021} saw the mAP drop under the rain of BDD100K, with
+hand-picked images and the mAP at IoU 0.5. The threshold does not explain the difference,
+because the AP50 is also null here, and neither does the choice of images, because the mAP is
+null even in raindrop only, where the degradation is visible. The difference remains open, and
+the width of the intervals is a possible explanation. In this dataset, evaluating by mAP alone
+would miss a loss that appears in the boxes the detector outputs.
+
+\textbf{What the stratification answers.} The stratification shows in which images the drop is beyond chance. By type,
+recall on medium and large objects drops beyond chance only in raindrop only, and the no type
+stratum, about a third of the group (201 of 625), does not lose recall beyond chance in any
+model. In number of objects, the recall drop on the group amounts to missing 96 to 236 of the
+4,657 medium and large objects of the rain group, in the six models in which it is beyond chance.
+In raindrop only, which has half of these objects (2,358), the drop amounts to 77 to 159
+objects, and in no type, with 1,449 objects, to at most 47. The mean of the group joins the
+images with raindrops and those without a type, and the drop of the group is smaller than that of
+raindrop only in all seven models. The stratification, however, does not show that the types
+differ from each other: of the 189 comparisons between strata, 8 are beyond chance, close to the
+about 9 that chance would give. With all sizes, veiling only drops in as many models as raindrop
+only.
+
+The composition of the dataset helps explain why the types do not separate. BDD100K is diverse
+in scene, city and time of day \cite{yu2020}, but not in degradation type: rain reaches the image
+mostly as water on the windshield, in front of the camera. Of the 424 images with some type, 368
+(87\%) have raindrops. Veiling without raindrops appears in 56, and streaks in one. The veiling and
+combination strata, with 56 and 60 images, have intervals up to twice as wide as those of raindrop only. Even raindrops, compared with no type, lose more in all seven models and are
+beyond chance in only one. Staying within chance does not show that the types have the same
+effect: separating them requires more images of each type. The rain label of the dataset also
+weighs: 42\% of the 730 images labeled as rain show none of the three types, and 105 show no rain
+at all (Section~\ref{sec:base}). A study that uses the label as it is compares a mixed group with
+clear weather and tends to underestimate the effect of rain. The results therefore hold for rain seen through the windshield, in a
+dataset mostly from the United States \cite{yu2020}.
+
+\textbf{Wrong boxes.} Precision on medium and large objects drops under rain in the seven models,
+which suggests that, besides hiding objects, rain creates wrong boxes. The error decomposition of
+TIDE \cite{bolya2020tide} shows no common mechanism: no error type grows under rain beyond chance
+in more than two of the seven models. In an image with raindrops on the windshield against the sky,
+Faster R-CNN with COCO weights marked several raindrops as birds (Figure~\ref{fig:gota}a). Bird is not
+an evaluated class, but the case shows how a raindrop can become a box. In the no type stratum, in
+which the annotation saw none of the three types, precision also drops in three models, and one
+hypothesis is that the drop comes from the reflections of the wet ground or from differences that
+the matching does not cover.
+
+\begin{figure}[ht]
+\centering
+% experimentos/dados/figura_gota.py. (a) caixas bird com score a partir de 0,3 da run
+% 20261028-0956-fasterrcnn-pareado_completo_3para1-baseline; (b) e (c) folha 10 dos casos extremos.
+% Imagens do BDD100K: uso educacional e de pesquisa, com o aviso da licença.
+\imagemoureserva{figuras/gota_detector_filtro.jpg}{Image not included in this build: BDD100K
+images are not versioned.}
+\caption{Crops of raindrop only images. (a) Raindrops against the sky marked as bird by Faster R-CNN
+with COCO weights: 20 boxes, with scores from 0.30 to 0.63. (b) Crop of another image and (c) the
+same crop with sharpening, which mostly enhances the edges of the raindrops. BDD100K images,
+\copyright{} 2018 The Regents of the University of California.}
+\label{fig:gota}
+\end{figure}
+
+\textbf{Small objects.} The effect is smaller when all sizes are included because YOLO11n and
+EfficientDet-D0 with COCO weights hardly find small objects, even on the control group
+(Section~\ref{sec:res-caixas}). One hypothesis is the input scale (Section~\ref{sec:modelos}). But
+fine-tuning, with the same input, raises the recall of small objects on the control group to
+38.06\% and 20.54\%. Not knowing the dataset therefore weighs more.
+
+% Varredura: resultados/tabelas/treino_chuva_varredura/varredura_filtros.csv (500 imagens de
+% chuva do train, sem intervalo). Efeito no controle: efeito_controle de {nitidez,gaussiano,
+% mediana}_arthur.csv, recorte grupo, medida mAP, nos três COCO e no YOLO11n com ajuste fino.
+\textbf{Preprocessing conditions.} None of the hypotheses of the preprocessing conditions
+(Section~\ref{sec:preproc}) was confirmed. PReNet, aimed at streaks, repeats the test of Hnewa
+and Radha on a sample with almost no streaks, and lowers the mAP. Sharpening assumed that raindrops
+blur the edges of objects. It does not help more under rain. The fit of the boxes that are hits
+only worsens under rain in the two Faster R-CNN models, and sharpening did not help even in
+Faster R-CNN with COCO weights. Smoothing, the opposite path, did not help more under rain either. Since the loss on
+the final boxes is in raindrop only, DeRaindrop tested whether removing the raindrops improves detection.
+It lowers the mAP even more, including in raindrop only.
+
+One interpretation is that the degradation that matters is local, and the preprocessing changes
+the whole image. In Figure~\ref{fig:gota}c, sharpening mostly enhances the edges of the raindrops, and
+the car behind them remains blurred. Even on the control group, without rain,
+sharpening lowers the mAP beyond chance in the four models in which it ran, the Gaussian
+filter in two and the median filter in one, and, in the sweep, the Gaussian filter of 3 pixels
+took the mAP of Faster R-CNN from 20.55 to 10.44. The detectors were trained on unfiltered
+images. Both deraining methods also lower the mAP on the no type images, in which there is no
+degradation to remove, and there the loss can only come from what they change in the image. Hnewa and Radha \cite{hnewa2021} attribute this loss to the smoothing of
+edges.
+
+\textbf{Limitations.} Besides the composition of the dataset, discussed above, the matching
+covers only scene and time of day. It does not separate raindrops from rain at the moment of
+the photo: raindrop only may also carry the light and sky of rainy weather, and no type the wet
+ground of rain that has already passed. The seven models see the same images, without independent
+replicas. LocateAnything may have seen BDD100K in training. Boxes on objects that the dataset does
+not annotate count as errors, which weighs on the precision of both groups. The detectors are
+the smallest or base versions of each family, and larger versions were not tested. The fine-tuning of EfficientDet-D0 used
+50 epochs, and not the 300 of the official recipe (Section~\ref{sec:modelos}). The preprocessing
+conditions did not run on all models.
+
+\section{Conclusions and Future Work}
+\label{sec:conclusion}
+
+\looseness=-1 This work investigated whether separating the rain images by degradation type reveals
+differences that the aggregate mean hides. In mAP, rain is not distinguishable from clear weather
+for any of the six detectors, unlike what Hnewa and Radha \cite{hnewa2021} observed with
+hand-picked images. On the final boxes, recall and precision on medium and large objects drop
+under rain in almost all models, from the smallest to the largest, and, by type, the recall drop
+on these objects is beyond chance only on images with raindrops. Compared with each other, however, the types
+are not distinguishable from chance in this sample, which is not enough to separate them. The
+most likely explanation for the mAP not showing this loss is the form of the measure, which
+depends on the order of the boxes and not on the value of the score that rain reduces in the
+correct boxes, added to the width of the intervals in this sample. In the mean of the group, the
+images that show only wet ground, about a third, reduce the drop. The preprocessing conditions did
+not improve detection under rain: the global filters did not help more under rain, and both
+deraining methods lowered the mAP, as in Hnewa and Radha \cite{hnewa2021}, including DeRaindrop on
+the images with raindrops. The contribution is the evaluation lens: the taxonomy with written
+criteria, the annotation by type of the 738 rain images of the BDD100K validation split and the
+matched comparison with clear weather. The annotation measured a problem that Hnewa and Radha
+\cite{hnewa2021} and Michaelis et al. \cite{michaelis2019benchmarking} had already pointed out:
+42\% of the images labeled as rain show none of the three types, and 14\% show no rain at all.
+And the comparison between the mAP and the final boxes showed that the usual measure may not
+register the loss that rain causes.
+
+As future work, there remain raindrop removal with methods trained on real rain, including
+generative image models, and raindrop removal followed by edge enhancement. Detectors with larger
+input and in larger versions would separate the effect of scale. A score for the boxes of
+LocateAnything, from the probability of the tokens, would allow computing its mAP. Finally, a
+dataset with more images of veiling and streaks would give these strata a sufficient size.
+
+\section*{Acknowledgments}
+
+In compliance with the regulations for the undergraduate thesis (\textit{Trabalho de Conclusão
+de Curso}, TCC) of the Computer Science program at PUC Minas (Articles 6 to 8), the use of the
+assistant Claude, by Anthropic, through Claude Code, is declared. The tool supported the search
+and checking of references, the development of the experiment code and the writing and revision of this
+text. It also performed an independent second reading of the rain images, with the written
+criteria, used to check the annotation. The final labels were decided by the first author. The author reviewed all the content and is fully responsible for it.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}
