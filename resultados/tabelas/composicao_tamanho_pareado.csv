@@ -1,0 +1,9 @@
+grupo,recorte,caixas,pequeno,medio,grande,fracao_pequeno,fracao_medio,fracao_grande
+chuva,grupo,10532,5065,3644,1823,0.4809,0.346,0.1731
+chuva,timeofday=dawn/dusk,860,431,291,138,0.5012,0.3384,0.1605
+chuva,timeofday=daytime,5965,2822,2109,1034,0.4731,0.3536,0.1733
+chuva,timeofday=night,3707,1812,1244,651,0.4888,0.3356,0.1756
+controle,grupo,11036,5753,3723,1560,0.5213,0.3374,0.1414
+controle,timeofday=dawn/dusk,946,512,299,135,0.5412,0.3161,0.1427
+controle,timeofday=daytime,6267,3243,2128,896,0.5175,0.3396,0.143
+controle,timeofday=night,3823,1998,1296,529,0.5226,0.339,0.1384

@@ -1,0 +1,26 @@
+{
+  "gerado_em": "2026-11-21T04:23:56",
+  "script": "experimentos/deteccao/comparar_grupos.py",
+  "commit_codigo": "f4305015fa7ab1e851b3555dfd98982472588727",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline"
+  ],
+  "subconjunto": "pareado_completo_3para1.csv",
+  "conjunto": "pareado_completo_3para1.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes",
+  "classes": "as que os dois grupos tem na amostra original (classes_fora lista as demais), na estimativa e nas reamostras; a que some do sorteio entra com o AP original",
+  "classes_frequentes": [
+    "bus",
+    "car",
+    "person",
+    "traffic light",
+    "truck"
+  ],
+  "saidas": [
+    "chuva_controle.csv",
+    "composicao_tamanho_pareado.csv"
+  ]
+}

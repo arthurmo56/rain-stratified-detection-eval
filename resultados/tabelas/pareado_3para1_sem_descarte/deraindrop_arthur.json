@@ -1,0 +1,36 @@
+{
+  "gerado_em": "2026-11-24T04:02:27",
+  "script": "experimentos/deteccao/comparar_filtros.py",
+  "commit_codigo": "66b496b654ca21672534741569868d33cefd55f3",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "filtro": {
+    "run_id": "20261123-2146-deraindrop-pareado_completo_3para1",
+    "metodo": "deraindrop",
+    "peso": "weights/gen.pkl",
+    "peso_sha256": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+    "peso_treino": "861 pares de treino do Raindrop de Qian et al. (2018): gota em vidro, fotografada de dia, com o par limpo. O README nao descreve como o gen.pkl foi gerado; a origem e' o commit f4abb1f do repositorio dos autores",
+    "aplicado_ao_grupo": "chuva"
+  },
+  "pares": [
+    [
+      "20261111-2032-yolo11n-pareado_completo_3para1-baseline",
+      "20261124-0000-yolo11n-pareado_completo_3para1-deraindrop"
+    ],
+    [
+      "20261111-2054-efficientdet-pareado_completo_3para1-baseline",
+      "20261124-0006-efficientdet-pareado_completo_3para1-deraindrop"
+    ],
+    [
+      "20261112-0109-fasterrcnn-pareado_completo_3para1-baseline",
+      "20261124-0016-fasterrcnn-pareado_completo_3para1-deraindrop"
+    ]
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "classes": "as que o recorte da chuva e o controle inteiro tem (classes_fora lista as demais), na estimativa e nas reamostras; a que some do sorteio entra com o AP original",
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "mesmo sorteio de imagens nas runs com e sem filtro; chuva e controle independentes",
+  "controle": "grupo: controle inteiro reamostrado por celula; estrato: sorteio com a contagem por celula scene x timeofday do estrato"
+}

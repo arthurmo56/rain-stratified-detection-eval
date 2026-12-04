@@ -1,0 +1,10 @@
+run_id,detector,preprocessamento,tipo,chuva,controle,diferenca,descritivo
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Cls,0.0767,0.0797,-0.003,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Loc,0.0763,0.0681,0.0082,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Both,0.006,0.0066,-0.0006,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Dupe,0.0085,0.0094,-0.0009,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Bkg,0.0277,0.017,0.0107,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_Miss,0.1354,0.0671,0.0683,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_FalsePos,0.1669,0.1793,-0.0124,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,dAP_FalseNeg,0.2865,0.179,0.1075,sem intervalo; dAP com todas as caixas da run
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,AP50_tide,0.4086,0.416,-0.0074,sem intervalo; dAP com todas as caixas da run

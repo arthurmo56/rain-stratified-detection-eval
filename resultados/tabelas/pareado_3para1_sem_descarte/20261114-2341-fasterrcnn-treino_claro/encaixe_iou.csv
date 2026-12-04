@@ -1,0 +1,16 @@
+run_id,detector,preprocessamento,corte,recorte,n_imagens_chuva,faixa,medida,acertos_iou50_chuva,acertos_iou70_chuva,acertos_iou50_controle,acertos_iou70_controle,chuva,chuva_ic95_inf,chuva_ic95_sup,controle,controle_ic95_inf,controle_ic95_sup,diferenca,diferenca_ic95_inf,diferenca_ic95_sup,p_bootstrap
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,grupo,625,todos,encaixe,6882,4595,22697,15507,0.6677,0.6548,0.6793,0.6832,0.6766,0.6897,-0.0155,-0.0304,-0.0019,0.028
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,grupo,625,pequeno,encaixe,2862,1214,10317,4781,0.4242,0.4069,0.4423,0.4634,0.4529,0.474,-0.0392,-0.059,-0.0183,0.0
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,grupo,625,medio_grande,encaixe,4020,3381,12380,10726,0.841,0.828,0.8534,0.8664,0.8594,0.8735,-0.0254,-0.0395,-0.0108,0.0
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,sem_tipo,201,todos,encaixe,2176,1432,,,0.6581,0.6354,0.6799,0.6666,0.6433,0.6885,-0.0085,-0.0412,0.0214,0.634
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,sem_tipo,201,pequeno,encaixe,901,354,,,0.3929,0.3583,0.4292,0.4461,0.4119,0.4805,-0.0532,-0.1012,-0.0047,0.03
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,sem_tipo,201,medio_grande,encaixe,1275,1078,,,0.8455,0.8231,0.866,0.851,0.8287,0.8738,-0.0056,-0.0374,0.0253,0.722
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_nevoa,56,todos,encaixe,700,455,,,0.65,0.6153,0.6831,0.7085,0.669,0.7484,-0.0585,-0.109,-0.0061,0.032
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_nevoa,56,pequeno,encaixe,343,139,,,0.4052,0.3673,0.4441,0.4914,0.4291,0.5559,-0.0862,-0.1591,-0.0102,0.02
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_nevoa,56,medio_grande,encaixe,357,316,,,0.8852,0.8494,0.9236,0.889,0.8542,0.9237,-0.0039,-0.0536,0.0466,0.89
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_gota,308,todos,encaixe,3310,2215,,,0.6692,0.651,0.6872,0.6834,0.6666,0.7006,-0.0142,-0.0387,0.0114,0.25
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_gota,308,pequeno,encaixe,1317,578,,,0.4389,0.4104,0.4666,0.4633,0.4399,0.4885,-0.0244,-0.0634,0.012,0.176
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,so_gota,308,medio_grande,encaixe,1993,1637,,,0.8214,0.8015,0.8413,0.866,0.8501,0.883,-0.0447,-0.0707,-0.0193,0.0
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,combinacao,60,todos,encaixe,696,493,,,0.7083,0.6791,0.7415,0.7091,0.6713,0.7453,-0.0008,-0.0471,0.0489,0.974
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,combinacao,60,pequeno,encaixe,301,143,,,0.4751,0.427,0.5261,0.4882,0.4304,0.5444,-0.0131,-0.0903,0.0661,0.754
+20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,fasterrcnn,nenhum,0.3,combinacao,60,medio_grande,encaixe,395,350,,,0.8861,0.8568,0.9143,0.8941,0.8595,0.9278,-0.008,-0.0542,0.0373,0.712

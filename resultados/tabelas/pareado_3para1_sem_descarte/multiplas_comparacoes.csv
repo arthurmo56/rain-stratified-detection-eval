@@ -1,0 +1,316 @@
+modelo,run_id,recorte,faixa,medida,diferenca,ic95_inf,ic95_sup,p_bootstrap,p_holm,p_bh,p_conservador,p_conservador_holm,p_conservador_bh,sig_nominal,sig_holm,sig_bh,sig_holm_conservador,sig_bh_conservador
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0257,-0.0429,-0.0082,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.0052,-0.0199,0.0087,0.44,1.0,0.6026,0.4416,1.0,0.6047,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,todos,f1,-0.0093,-0.0262,0.0061,0.208,1.0,0.3947,0.2098,1.0,0.3981,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0309,-0.0998,0.0339,0.344,1.0,0.5391,0.3457,1.0,0.5417,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.0042,-0.0118,0.0032,0.288,1.0,0.4701,0.2897,1.0,0.4728,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0076,-0.0216,0.0057,0.286,1.0,0.4692,0.2877,1.0,0.472,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0262,-0.0436,-0.0087,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0342,-0.0564,-0.0138,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0327,-0.0518,-0.0157,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0126,-0.0491,0.022,0.456,1.0,0.6138,0.4575,1.0,0.6159,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,0.0096,-0.0191,0.0356,0.482,1.0,0.6326,0.4835,1.0,0.6346,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,todos,f1,0.0089,-0.0251,0.0392,0.572,1.0,0.6984,0.5734,1.0,0.7001,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0041,-0.1508,0.1416,0.992,1.0,0.9952,0.993,1.0,0.9962,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0019,-0.0166,0.0147,0.798,1.0,0.8485,0.7992,1.0,0.8498,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0034,-0.0302,0.0266,0.798,1.0,0.8485,0.7992,1.0,0.8498,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0145,-0.0488,0.019,0.42,1.0,0.5906,0.4216,1.0,0.5928,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.0075,-0.0496,0.0354,0.752,1.0,0.8254,0.7532,1.0,0.8267,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0098,-0.0463,0.0263,0.58,1.0,0.7054,0.5814,1.0,0.7071,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0279,-0.0882,0.0356,0.354,1.0,0.5426,0.3556,1.0,0.5451,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0531,-0.1054,-0.0033,0.038,1.0,0.1234,0.04,1.0,0.1298,True,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0589,-0.1139,-0.0038,0.034,1.0,0.1152,0.036,1.0,0.1218,True,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.1561,-0.3452,0.0231,0.094,1.0,0.2331,0.0959,1.0,0.2379,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0226,-0.0507,0.004,0.108,1.0,0.2558,0.1099,1.0,0.2603,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0404,-0.0898,0.0062,0.094,1.0,0.2331,0.0959,1.0,0.2379,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0136,-0.0749,0.0495,0.678,1.0,0.771,0.6793,1.0,0.7725,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0295,-0.1022,0.0441,0.426,1.0,0.5911,0.4276,1.0,0.5933,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0236,-0.0766,0.033,0.396,1.0,0.5722,0.3976,1.0,0.5745,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.0325,-0.0597,-0.0053,0.02,1.0,0.0733,0.022,1.0,0.0805,True,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0054,-0.0289,0.0181,0.65,1.0,0.7523,0.6513,1.0,0.7539,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0105,-0.0366,0.0157,0.424,1.0,0.591,0.4256,1.0,0.5932,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.013,-0.1325,0.0919,0.848,1.0,0.8816,0.8492,1.0,0.8828,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.0043,-0.0183,0.0085,0.518,1.0,0.6606,0.5195,1.0,0.6625,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.0077,-0.0331,0.0158,0.524,1.0,0.6654,0.5255,1.0,0.6673,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0356,-0.0646,-0.007,0.014,1.0,0.0558,0.016,1.0,0.0637,True,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0496,-0.085,-0.0145,0.018,1.0,0.0683,0.02,1.0,0.0758,True,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0467,-0.078,-0.0161,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.029,-0.0859,0.0306,0.366,1.0,0.5464,0.3676,1.0,0.5488,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,todos,cobertura,-0.0062,-0.059,0.0478,0.856,1.0,0.8841,0.8571,1.0,0.8852,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0109,-0.0654,0.0473,0.702,1.0,0.7869,0.7033,1.0,0.7884,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,-0.0314,-0.2577,0.1833,0.784,1.0,0.8479,0.7852,1.0,0.8492,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,0.0073,-0.0323,0.0438,0.71,1.0,0.7931,0.7113,1.0,0.7945,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,pequeno,f1,0.012,-0.0563,0.0739,0.734,1.0,0.8113,0.7353,1.0,0.8127,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0278,-0.0898,0.032,0.376,1.0,0.5535,0.3776,1.0,0.5558,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.0412,-0.1118,0.0305,0.258,1.0,0.4465,0.2597,1.0,0.4496,False,False,False,False,False
+yolo11n COCO,20261028-0937-yolo11n-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0364,-0.0899,0.0224,0.188,1.0,0.3678,0.1898,1.0,0.3714,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0243,-0.0439,-0.0055,0.01,1.0,0.042,0.012,1.0,0.0503,True,False,True,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,todos,cobertura,0.0081,-0.0043,0.0197,0.23,1.0,0.4116,0.2318,1.0,0.4148,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,todos,f1,0.0052,-0.0093,0.0191,0.532,1.0,0.6675,0.5335,1.0,0.6693,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0366,-0.1018,0.0341,0.274,1.0,0.4591,0.2757,1.0,0.462,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.003,-0.0061,0.0003,0.084,1.0,0.2187,0.0859,1.0,0.2237,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0056,-0.0116,0.0007,0.09,1.0,0.2286,0.0919,1.0,0.2335,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0316,-0.0516,-0.0132,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0076,-0.0255,0.0111,0.408,1.0,0.5815,0.4096,1.0,0.5838,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0157,-0.0314,0.0004,0.064,1.0,0.1784,0.0659,1.0,0.1838,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0123,-0.0527,0.0287,0.568,1.0,0.6984,0.5694,1.0,0.7001,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,0.0187,-0.0091,0.0428,0.176,1.0,0.3531,0.1778,1.0,0.3568,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,todos,f1,0.0188,-0.0139,0.0476,0.248,1.0,0.4364,0.2498,1.0,0.4395,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.1085,-0.2469,0.0254,0.144,1.0,0.3065,0.1459,1.0,0.3104,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0054,-0.0114,0.0003,0.062,1.0,0.1744,0.0639,1.0,0.1798,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0103,-0.0218,0.0005,0.062,1.0,0.1744,0.0639,1.0,0.1798,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.018,-0.0597,0.0259,0.398,1.0,0.5725,0.3996,1.0,0.5748,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,0.0148,-0.0254,0.0558,0.488,1.0,0.6326,0.4895,1.0,0.6346,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,0.0051,-0.0327,0.0412,0.782,1.0,0.8479,0.7832,1.0,0.8492,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.035,-0.1025,0.0367,0.348,1.0,0.5426,0.3497,1.0,0.5451,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0359,-0.081,0.0109,0.122,1.0,0.2706,0.1239,1.0,0.2748,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0437,-0.0971,0.0113,0.112,1.0,0.2613,0.1139,1.0,0.2657,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.2004,-0.4212,0.0,0.06,1.0,0.1718,0.0619,1.0,0.1774,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0126,-0.0266,-0.0016,0.02,1.0,0.0733,0.022,1.0,0.0805,True,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0237,-0.0493,-0.0029,0.02,1.0,0.0733,0.022,1.0,0.0805,True,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.04,-0.1073,0.0322,0.278,1.0,0.4609,0.2797,1.0,0.4637,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0097,-0.0733,0.0598,0.778,1.0,0.8479,0.7792,1.0,0.8492,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0201,-0.0805,0.0404,0.55,1.0,0.6821,0.5514,1.0,0.6839,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.0258,-0.0586,0.0077,0.126,1.0,0.2776,0.1279,1.0,0.2817,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,todos,cobertura,0.0106,-0.0109,0.0334,0.358,1.0,0.5426,0.3596,1.0,0.5451,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,todos,f1,0.0078,-0.0171,0.035,0.594,1.0,0.7197,0.5954,1.0,0.7214,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,0.0212,-0.0932,0.1433,0.792,1.0,0.8485,0.7932,1.0,0.8498,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,0.0006,-0.0057,0.0071,0.878,1.0,0.9009,0.8791,1.0,0.902,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,pequeno,f1,0.0012,-0.0106,0.0134,0.87,1.0,0.8956,0.8711,1.0,0.8968,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0351,-0.0674,-0.0015,0.042,1.0,0.131,0.044,1.0,0.1371,True,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0206,-0.0514,0.0131,0.224,1.0,0.4116,0.2258,1.0,0.4148,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.026,-0.0541,0.0041,0.076,1.0,0.1995,0.0779,1.0,0.2045,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.0434,-0.1126,0.0292,0.268,1.0,0.4563,0.2697,1.0,0.4593,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,todos,cobertura,0.0052,-0.0414,0.0522,0.808,1.0,0.8533,0.8092,1.0,0.8546,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0011,-0.0547,0.0537,0.964,1.0,0.9733,0.965,1.0,0.9743,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,-0.0365,-0.26,0.2259,0.818,1.0,0.8589,0.8192,1.0,0.8601,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,-0.0019,-0.0189,0.0126,0.79,1.0,0.8485,0.7912,1.0,0.8498,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,pequeno,f1,-0.0036,-0.0343,0.0235,0.782,1.0,0.8479,0.7832,1.0,0.8492,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0483,-0.1134,0.019,0.17,1.0,0.3433,0.1718,1.0,0.347,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.007,-0.0741,0.063,0.844,1.0,0.8803,0.8452,1.0,0.8815,False,False,False,False,False
+efficientdet COCO,20261028-0944-efficientdet-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0214,-0.0772,0.0352,0.454,1.0,0.6138,0.4555,1.0,0.6159,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.034,-0.0468,-0.0217,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.0397,-0.0568,-0.0236,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,todos,f1,-0.0367,-0.0496,-0.0254,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0377,-0.0555,-0.0208,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.0504,-0.0722,-0.0306,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0436,-0.0615,-0.0273,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0401,-0.0559,-0.0252,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0497,-0.0691,-0.0308,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0447,-0.0603,-0.0299,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.032,-0.0566,-0.007,0.012,1.0,0.0485,0.014,1.0,0.0565,True,False,True,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,-0.0325,-0.0688,-0.0004,0.046,1.0,0.1407,0.048,1.0,0.1466,True,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,todos,f1,-0.0326,-0.0574,-0.0095,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0446,-0.0854,-0.0076,0.018,1.0,0.0683,0.02,1.0,0.0758,True,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0553,-0.0982,-0.0156,0.01,1.0,0.042,0.012,1.0,0.0503,True,False,True,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0495,-0.0836,-0.0179,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0327,-0.0645,-0.0006,0.04,1.0,0.1273,0.042,1.0,0.1335,True,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.0324,-0.0721,0.0027,0.07,1.0,0.1885,0.0719,1.0,0.1937,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0339,-0.0656,-0.0026,0.036,1.0,0.1194,0.038,1.0,0.1259,True,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0122,-0.0585,0.0362,0.646,1.0,0.7523,0.6474,1.0,0.7539,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0471,-0.1091,0.0123,0.118,1.0,0.2693,0.1199,1.0,0.2736,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0261,-0.0673,0.0139,0.224,1.0,0.4116,0.2258,1.0,0.4148,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.0004,-0.061,0.0683,0.984,1.0,0.9903,0.985,1.0,0.9913,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0357,-0.1148,0.0445,0.386,1.0,0.5603,0.3876,1.0,0.5627,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0166,-0.0758,0.0448,0.606,1.0,0.7258,0.6074,1.0,0.7275,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0149,-0.0689,0.0414,0.61,1.0,0.7278,0.6114,1.0,0.7295,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0208,-0.0711,0.0329,0.422,1.0,0.5908,0.4236,1.0,0.593,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0172,-0.0615,0.0274,0.476,1.0,0.6274,0.4775,1.0,0.6294,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.0415,-0.0628,-0.0197,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0477,-0.0767,-0.0187,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0445,-0.0657,-0.0235,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.0439,-0.076,-0.0118,0.01,1.0,0.042,0.012,1.0,0.0503,True,False,True,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.06,-0.0988,-0.0241,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.0513,-0.0817,-0.0225,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0524,-0.0781,-0.0264,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0676,-0.1,-0.0354,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0593,-0.0831,-0.0332,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.0282,-0.0678,0.0121,0.166,1.0,0.3374,0.1678,1.0,0.3411,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,todos,cobertura,-0.0197,-0.0793,0.0391,0.486,1.0,0.6326,0.4875,1.0,0.6346,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0252,-0.0643,0.0141,0.2,1.0,0.3818,0.2018,1.0,0.3853,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,-0.0404,-0.1064,0.0275,0.218,1.0,0.4088,0.2198,1.0,0.4121,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,-0.019,-0.0992,0.0619,0.652,1.0,0.7523,0.6533,1.0,0.7539,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,pequeno,f1,-0.0308,-0.0974,0.0292,0.322,1.0,0.5149,0.3237,1.0,0.5176,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0193,-0.0708,0.0361,0.5,1.0,0.6429,0.5015,1.0,0.6448,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.0343,-0.0884,0.0178,0.192,1.0,0.371,0.1938,1.0,0.3745,False,False,False,False,False
+fasterrcnn COCO,20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0248,-0.07,0.0197,0.28,1.0,0.4618,0.2817,1.0,0.4646,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0096,-0.0224,0.0021,0.122,1.0,0.2706,0.1239,1.0,0.2748,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.0363,-0.0519,-0.0202,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,todos,f1,-0.0276,-0.04,-0.0147,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0136,-0.0376,0.0085,0.268,1.0,0.4563,0.2697,1.0,0.4593,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.046,-0.0656,-0.0261,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0414,-0.0603,-0.0225,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0219,-0.0359,-0.0091,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0506,-0.0694,-0.0324,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0377,-0.0513,-0.0245,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0083,-0.0338,0.0169,0.526,1.0,0.6654,0.5275,1.0,0.6673,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,-0.0133,-0.048,0.0205,0.44,1.0,0.6026,0.4416,1.0,0.6047,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,f1,-0.0117,-0.0375,0.0139,0.352,1.0,0.5426,0.3536,1.0,0.5451,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0032,-0.0519,0.0476,0.888,1.0,0.9064,0.8891,1.0,0.9075,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0202,-0.0641,0.0234,0.36,1.0,0.5426,0.3616,1.0,0.5451,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0169,-0.06,0.0217,0.414,1.0,0.5848,0.4156,1.0,0.587,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0243,-0.0537,0.0057,0.108,1.0,0.2558,0.1099,1.0,0.2603,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.031,-0.0681,0.0049,0.09,1.0,0.2286,0.0919,1.0,0.2335,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0279,-0.0527,-0.003,0.03,1.0,0.1038,0.032,1.0,0.1107,True,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0317,-0.0781,0.0145,0.18,1.0,0.3589,0.1818,1.0,0.3625,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0843,-0.1443,-0.0236,0.006,1.0,0.027,0.008,1.0,0.036,True,False,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0687,-0.1174,-0.0239,0.006,1.0,0.027,0.008,1.0,0.036,True,False,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.0178,-0.1022,0.0668,0.648,1.0,0.7523,0.6494,1.0,0.7539,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0678,-0.1441,0.002,0.06,1.0,0.1718,0.0619,1.0,0.1774,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0625,-0.1325,0.009,0.098,1.0,0.2412,0.0999,1.0,0.2458,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0371,-0.0889,0.0155,0.148,1.0,0.3108,0.1499,1.0,0.3147,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0552,-0.1133,0.0107,0.108,1.0,0.2558,0.1099,1.0,0.2603,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0467,-0.088,-0.0022,0.04,1.0,0.1273,0.042,1.0,0.1335,True,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.006,-0.0285,0.016,0.618,1.0,0.7346,0.6194,1.0,0.7362,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0446,-0.0744,-0.0146,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0319,-0.0544,-0.0089,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.0267,-0.0731,0.0144,0.186,1.0,0.3678,0.1878,1.0,0.3714,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.0621,-0.1005,-0.0251,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.058,-0.0939,-0.0238,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0144,-0.0378,0.0086,0.234,1.0,0.4164,0.2358,1.0,0.4196,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0652,-0.0986,-0.0318,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0427,-0.0676,-0.0197,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.011,-0.0521,0.0314,0.56,1.0,0.6918,0.5614,1.0,0.6935,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,todos,cobertura,-0.014,-0.0674,0.0468,0.656,1.0,0.7542,0.6573,1.0,0.7557,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0129,-0.0538,0.0315,0.57,1.0,0.6984,0.5714,1.0,0.7001,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,0.0144,-0.0601,0.0851,0.69,1.0,0.7785,0.6913,1.0,0.78,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,-0.0163,-0.0852,0.0594,0.676,1.0,0.771,0.6773,1.0,0.7725,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,f1,-0.0092,-0.0725,0.0626,0.81,1.0,0.8533,0.8112,1.0,0.8546,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0373,-0.0873,0.0102,0.122,1.0,0.2706,0.1239,1.0,0.2748,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.0291,-0.0898,0.0344,0.38,1.0,0.5567,0.3816,1.0,0.5591,False,False,False,False,False
+yolo11n ajuste fino,20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0328,-0.0755,0.0109,0.138,1.0,0.2977,0.1399,1.0,0.3018,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0006,-0.0148,0.0146,0.916,1.0,0.9278,0.9171,1.0,0.9289,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.0076,-0.0226,0.0077,0.33,1.0,0.5198,0.3317,1.0,0.5224,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,todos,f1,-0.005,-0.0182,0.0082,0.47,1.0,0.6273,0.4715,1.0,0.6294,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0174,-0.0375,0.0011,0.066,1.0,0.1824,0.0679,1.0,0.1877,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.0225,-0.0371,-0.0069,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0214,-0.0366,-0.0056,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0282,-0.0434,-0.013,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0206,-0.0386,-0.0032,0.022,1.0,0.0788,0.024,1.0,0.0858,True,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0239,-0.0382,-0.0103,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0011,-0.0333,0.0302,0.892,1.0,0.9064,0.8931,1.0,0.9075,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,-0.0067,-0.0408,0.0252,0.648,1.0,0.7523,0.6494,1.0,0.7539,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,f1,-0.0045,-0.0343,0.0246,0.746,1.0,0.8216,0.7473,1.0,0.823,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0358,-0.0775,-0.0023,0.036,1.0,0.1194,0.038,1.0,0.1259,True,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0326,-0.0683,0.0006,0.058,1.0,0.1692,0.0599,1.0,0.1748,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0345,-0.0716,-0.003,0.038,1.0,0.1234,0.04,1.0,0.1298,True,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0093,-0.0414,0.0243,0.534,1.0,0.6675,0.5355,1.0,0.6693,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.0106,-0.0495,0.0272,0.54,1.0,0.6723,0.5415,1.0,0.6741,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0101,-0.0409,0.019,0.474,1.0,0.6274,0.4755,1.0,0.6294,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0414,-0.1009,0.0152,0.15,1.0,0.3109,0.1518,1.0,0.3147,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0471,-0.1033,0.0066,0.102,1.0,0.2491,0.1039,1.0,0.2537,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0458,-0.0992,0.0062,0.074,1.0,0.1975,0.0759,1.0,0.2027,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.0203,-0.0901,0.0505,0.53,1.0,0.6675,0.5315,1.0,0.6693,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0292,-0.0833,0.024,0.266,1.0,0.4563,0.2677,1.0,0.4593,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0273,-0.0835,0.0288,0.326,1.0,0.5186,0.3277,1.0,0.5213,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0403,-0.0995,0.0228,0.22,1.0,0.4101,0.2218,1.0,0.4134,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0136,-0.0762,0.0531,0.69,1.0,0.7785,0.6913,1.0,0.78,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0247,-0.0769,0.0298,0.408,1.0,0.5815,0.4096,1.0,0.5838,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,todos,precisao,0.0016,-0.0249,0.0286,0.892,1.0,0.9064,0.8931,1.0,0.9075,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0058,-0.0325,0.0225,0.692,1.0,0.7785,0.6933,1.0,0.78,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0031,-0.0271,0.0206,0.8,1.0,0.8485,0.8012,1.0,0.8498,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.0176,-0.0531,0.0166,0.322,1.0,0.5149,0.3237,1.0,0.5176,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.0226,-0.0504,0.0048,0.116,1.0,0.2667,0.1179,1.0,0.271,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.0215,-0.0493,0.0059,0.15,1.0,0.3109,0.1518,1.0,0.3147,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0379,-0.0655,-0.0113,0.006,1.0,0.027,0.008,1.0,0.036,True,False,True,False,True
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0327,-0.0637,-0.0016,0.044,1.0,0.1359,0.046,1.0,0.1419,True,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0351,-0.0593,-0.0102,0.01,1.0,0.042,0.012,1.0,0.0503,True,False,True,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,todos,precisao,0.0268,-0.0323,0.0899,0.352,1.0,0.5426,0.3536,1.0,0.5451,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,todos,cobertura,0.0226,-0.0355,0.0845,0.452,1.0,0.6137,0.4535,1.0,0.6158,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,todos,f1,0.0248,-0.0266,0.0785,0.366,1.0,0.5464,0.3676,1.0,0.5488,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,0.0444,-0.0281,0.1162,0.23,1.0,0.4116,0.2318,1.0,0.4148,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,0.0187,-0.0377,0.0801,0.51,1.0,0.653,0.5115,1.0,0.655,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,f1,0.0281,-0.0289,0.0892,0.37,1.0,0.5498,0.3716,1.0,0.5522,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0271,-0.0791,0.0308,0.308,1.0,0.5001,0.3097,1.0,0.5028,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,0.0073,-0.0555,0.0696,0.836,1.0,0.8749,0.8372,1.0,0.8761,False,False,False,False,False
+efficientdet ajuste fino,20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0071,-0.0552,0.0404,0.786,1.0,0.8479,0.7872,1.0,0.8492,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0242,-0.0363,-0.012,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.036,-0.0498,-0.0215,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,todos,f1,-0.029,-0.0405,-0.0183,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0204,-0.0382,-0.0041,0.022,1.0,0.0788,0.024,1.0,0.0858,True,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.0523,-0.0733,-0.0304,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0315,-0.0464,-0.0157,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0563,-0.074,-0.0389,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0313,-0.0473,-0.0171,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0467,-0.0606,-0.0334,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0183,-0.0471,0.0104,0.216,1.0,0.4074,0.2178,1.0,0.4108,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,-0.0173,-0.0458,0.0105,0.228,1.0,0.4116,0.2298,1.0,0.4148,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,todos,f1,-0.0184,-0.0412,0.0056,0.116,1.0,0.2667,0.1179,1.0,0.271,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0223,-0.0572,0.0148,0.25,1.0,0.4375,0.2517,1.0,0.4406,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.038,-0.084,0.0012,0.054,1.0,0.159,0.0559,1.0,0.1647,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0281,-0.0606,0.0054,0.092,1.0,0.2318,0.0939,1.0,0.2366,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0385,-0.0741,-0.0041,0.024,1.0,0.084,0.026,1.0,0.0909,True,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.0091,-0.0361,0.0169,0.5,1.0,0.6429,0.5015,1.0,0.6448,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0271,-0.055,0.0003,0.054,1.0,0.159,0.0559,1.0,0.1647,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0046,-0.051,0.0451,0.852,1.0,0.8828,0.8531,1.0,0.884,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.041,-0.0889,0.0092,0.11,1.0,0.2586,0.1119,1.0,0.263,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0183,-0.0555,0.0211,0.376,1.0,0.5535,0.3776,1.0,0.5558,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,0.0225,-0.0415,0.0848,0.462,1.0,0.6193,0.4635,1.0,0.6213,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0465,-0.1167,0.0282,0.248,1.0,0.4364,0.2498,1.0,0.4395,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0006,-0.0561,0.0508,0.998,1.0,0.998,0.999,1.0,0.999,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0342,-0.0934,0.0237,0.274,1.0,0.4591,0.2757,1.0,0.462,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0111,-0.0568,0.0344,0.648,1.0,0.7523,0.6494,1.0,0.7539,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0246,-0.0709,0.0206,0.316,1.0,0.5105,0.3177,1.0,0.5132,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.0309,-0.0533,-0.0093,0.004,1.0,0.0188,0.006,1.0,0.0282,True,False,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0486,-0.0749,-0.0238,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0379,-0.0576,-0.0204,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.0302,-0.06,0.0003,0.054,1.0,0.159,0.0559,1.0,0.1647,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.0666,-0.1057,-0.0307,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.0431,-0.0714,-0.0162,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0676,-0.0973,-0.0392,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0492,-0.0765,-0.0213,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0607,-0.0848,-0.0374,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.0328,-0.0764,0.0142,0.188,1.0,0.3678,0.1898,1.0,0.3714,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,todos,cobertura,-0.025,-0.0745,0.0253,0.33,1.0,0.5198,0.3317,1.0,0.5224,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0305,-0.0677,0.0094,0.132,1.0,0.2868,0.1339,1.0,0.2908,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,-0.0173,-0.0762,0.0446,0.634,1.0,0.7503,0.6354,1.0,0.7519,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,-0.0319,-0.109,0.0469,0.442,1.0,0.6027,0.4436,1.0,0.6048,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,pequeno,f1,-0.0223,-0.0756,0.0327,0.484,1.0,0.6326,0.4855,1.0,0.6346,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0767,-0.137,-0.0172,0.012,1.0,0.0485,0.014,1.0,0.0565,True,False,True,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.026,-0.0673,0.0185,0.198,1.0,0.3803,0.1998,1.0,0.3838,False,False,False,False,False
+fasterrcnn ajuste fino,20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0563,-0.104,-0.0138,0.012,1.0,0.0485,0.014,1.0,0.0565,True,False,True,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,todos,precisao,-0.0267,-0.0431,-0.0102,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,todos,cobertura,-0.0211,-0.0372,-0.0048,0.01,1.0,0.042,0.012,1.0,0.0503,True,False,True,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,todos,f1,-0.0239,-0.0383,-0.0098,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,pequeno,precisao,-0.0307,-0.055,-0.0055,0.018,1.0,0.0683,0.02,1.0,0.0758,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,pequeno,cobertura,-0.0358,-0.058,-0.0133,0.002,0.526,0.0103,0.004,1.0,0.0206,True,False,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,pequeno,f1,-0.0332,-0.0536,-0.0124,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,medio_grande,precisao,-0.0474,-0.0642,-0.031,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,medio_grande,cobertura,-0.0245,-0.0417,-0.0094,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,grupo,medio_grande,f1,-0.0359,-0.0497,-0.0227,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,todos,precisao,-0.0218,-0.0579,0.0192,0.274,1.0,0.4591,0.2757,1.0,0.462,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,todos,cobertura,-0.0065,-0.0403,0.0258,0.718,1.0,0.7986,0.7193,1.0,0.8,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,todos,f1,-0.0142,-0.0448,0.0179,0.36,1.0,0.5426,0.3616,1.0,0.5451,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,pequeno,precisao,-0.0249,-0.0797,0.031,0.384,1.0,0.56,0.3856,1.0,0.5624,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,pequeno,cobertura,-0.0135,-0.0623,0.036,0.598,1.0,0.7217,0.5994,1.0,0.7234,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,pequeno,f1,-0.0193,-0.0646,0.0271,0.414,1.0,0.5848,0.4156,1.0,0.587,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,medio_grande,precisao,-0.0399,-0.0743,-0.0083,0.018,1.0,0.0683,0.02,1.0,0.0758,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,medio_grande,cobertura,-0.0181,-0.051,0.0154,0.278,1.0,0.4609,0.2797,1.0,0.4637,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,sem_tipo,medio_grande,f1,-0.0289,-0.0586,-0.0009,0.042,1.0,0.131,0.044,1.0,0.1371,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,todos,precisao,-0.0351,-0.0994,0.0379,0.356,1.0,0.5426,0.3576,1.0,0.5451,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,todos,cobertura,-0.0671,-0.1241,-0.0059,0.034,1.0,0.1152,0.036,1.0,0.1218,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,todos,f1,-0.0513,-0.1046,0.0033,0.068,1.0,0.1847,0.0699,1.0,0.1899,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,pequeno,precisao,-0.0379,-0.1327,0.0765,0.474,1.0,0.6274,0.4755,1.0,0.6294,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,pequeno,cobertura,-0.0829,-0.1644,-0.0003,0.048,1.0,0.1454,0.05,1.0,0.1513,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,pequeno,f1,-0.0608,-0.1393,0.0194,0.154,1.0,0.3171,0.1558,1.0,0.3209,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,medio_grande,precisao,-0.0143,-0.0671,0.0435,0.606,1.0,0.7258,0.6074,1.0,0.7275,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,medio_grande,cobertura,-0.0108,-0.0708,0.0493,0.72,1.0,0.7986,0.7213,1.0,0.8,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_nevoa,medio_grande,f1,-0.0124,-0.0635,0.0382,0.636,1.0,0.7503,0.6374,1.0,0.7519,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,todos,precisao,-0.0254,-0.0538,0.0071,0.122,1.0,0.2706,0.1239,1.0,0.2748,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,todos,cobertura,-0.0201,-0.0492,0.0073,0.144,1.0,0.3065,0.1459,1.0,0.3104,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,todos,f1,-0.0227,-0.046,0.0024,0.076,1.0,0.1995,0.0779,1.0,0.2045,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,pequeno,precisao,-0.0284,-0.0725,0.0169,0.226,1.0,0.4116,0.2278,1.0,0.4148,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,pequeno,cobertura,-0.0358,-0.074,0.0028,0.068,1.0,0.1847,0.0699,1.0,0.1899,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,pequeno,f1,-0.0319,-0.0681,0.0038,0.086,1.0,0.222,0.0879,1.0,0.227,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,medio_grande,precisao,-0.0582,-0.0835,-0.029,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,medio_grande,cobertura,-0.0328,-0.0615,-0.0051,0.024,1.0,0.084,0.026,1.0,0.0909,True,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,so_gota,medio_grande,f1,-0.0455,-0.0695,-0.0214,0.0,0.0,0.0,0.002,0.6294,0.0121,True,True,True,False,True
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,todos,precisao,-0.0468,-0.1027,0.0165,0.148,1.0,0.3108,0.1499,1.0,0.3147,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,todos,cobertura,-0.0251,-0.0806,0.0348,0.436,1.0,0.6024,0.4376,1.0,0.6045,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,todos,f1,-0.0358,-0.0842,0.0125,0.156,1.0,0.3191,0.1578,1.0,0.3229,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,pequeno,precisao,-0.0662,-0.1554,0.0347,0.19,1.0,0.3694,0.1918,1.0,0.373,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,pequeno,cobertura,-0.0521,-0.1365,0.0334,0.23,1.0,0.4116,0.2318,1.0,0.4148,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,pequeno,f1,-0.0585,-0.1357,0.0131,0.132,1.0,0.2868,0.1339,1.0,0.2908,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,medio_grande,precisao,-0.0418,-0.0952,0.0091,0.108,1.0,0.2558,0.1099,1.0,0.2603,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,medio_grande,cobertura,-0.0105,-0.0638,0.0451,0.674,1.0,0.771,0.6753,1.0,0.7725,False,False,False,False,False
+locateanything,20261119-1655-locateanything-pareado_completo_3para1-baseline,combinacao,medio_grande,f1,-0.0262,-0.0739,0.02,0.254,1.0,0.442,0.2557,1.0,0.4451,False,False,False,False,False

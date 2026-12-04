@@ -1,0 +1,23 @@
+{
+  "gerado_em": "2026-11-22T14:38:26",
+  "script": "experimentos/deteccao/comparar_precisao.py",
+  "commit_codigo": "cd6d6ad6f18f0b7e7cb95e3b84afff05277eae04",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "entrada": "resultados/tabelas/pareado_3para1_sem_descarte/20261107-2321-yolo11n-treino_claro/erros_por_imagem.csv",
+  "runs": [
+    "20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline"
+  ],
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "limiar_score": 0.3,
+  "iou": 0.5,
+  "faixas": "pequeno: area < 32x32 px; a caixa que acerta herda a faixa do objeto, a que erra fica com a propria area",
+  "tolerancia_conferencia": {
+    "padrao": 5e-05,
+    "runs_com_score_empatado": 0.0005,
+    "runs_com_score_empatado_lista": []
+  },
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "precisao, cobertura e F1 em fracao de 0 a 1; acertos, caixas e objetos em contagem"
+}

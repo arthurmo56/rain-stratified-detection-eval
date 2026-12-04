@@ -1,0 +1,19 @@
+{
+  "gerado_em": "2026-11-08T09:56:24",
+  "script": "experimentos/deteccao/comparar_destino.py",
+  "commit_codigo": "e055752f82b5decc926e2a712c2473cd745ce074",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "entrada": "resultados/tabelas/pareado_completo_3para1/20261107-2321-yolo11n-treino_claro/erros_por_imagem.csv",
+  "entrada_gerada_em": "2026-11-08T09:56:22",
+  "entrada_commit": "e055752f82b5decc926e2a712c2473cd745ce074",
+  "anotacao": "arthur.csv",
+  "runs": [
+    "20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline"
+  ],
+  "subconjunto": "pareado_completo_3para1.csv",
+  "limiar_score": 0.3,
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "chuva, controle e diferenca em fracao de 0 a 1 dos objetos da verdade; contagens em objetos"
+}

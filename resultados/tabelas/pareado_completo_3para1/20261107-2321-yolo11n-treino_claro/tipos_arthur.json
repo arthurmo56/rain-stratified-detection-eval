@@ -1,0 +1,17 @@
+{
+  "gerado_em": "2026-11-08T10:54:14",
+  "script": "experimentos/deteccao/avaliar_tipos.py",
+  "commit_codigo": "e055752f82b5decc926e2a712c2473cd745ce074",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline"
+  ],
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "n_anotadas": 738,
+  "n_anotadas_no_conjunto": 730,
+  "n_descartadas_no_conjunto": 105,
+  "reamostras": 1000,
+  "semente": 42,
+  "controle": "sorteio do controle com a mesma contagem por celula scene x timeofday de cada estrato"
+}

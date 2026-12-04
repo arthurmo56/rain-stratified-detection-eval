@@ -1,0 +1,16 @@
+run_id,detector,preprocessamento,corte,recorte,n_imagens_chuva,faixa,medida,acertos_iou50_chuva,acertos_iou70_chuva,acertos_iou50_controle,acertos_iou70_controle,chuva,chuva_ic95_inf,chuva_ic95_sup,controle,controle_ic95_inf,controle_ic95_sup,diferenca,diferenca_ic95_inf,diferenca_ic95_sup,p_bootstrap
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,grupo,625,todos,encaixe,4942,3696,16597,12231,0.7479,0.7337,0.7616,0.7369,0.7294,0.7442,0.0109,-0.0051,0.0259,0.164
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,grupo,625,pequeno,encaixe,1467,636,5570,2539,0.4335,0.4065,0.4614,0.4558,0.4421,0.4696,-0.0223,-0.0543,0.0107,0.168
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,grupo,625,medio_grande,encaixe,3475,3060,11027,9692,0.8806,0.8688,0.8927,0.8789,0.8722,0.8856,0.0016,-0.0126,0.0162,0.824
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,sem_tipo,201,todos,encaixe,1590,1157,,,0.7277,0.7026,0.755,0.7203,0.6962,0.744,0.0074,-0.026,0.0422,0.724
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,sem_tipo,201,pequeno,encaixe,493,190,,,0.3854,0.338,0.435,0.4368,0.395,0.4788,-0.0514,-0.1105,0.0146,0.128
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,sem_tipo,201,medio_grande,encaixe,1097,967,,,0.8815,0.858,0.9024,0.8664,0.8434,0.8889,0.0151,-0.0175,0.0454,0.374
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_nevoa,56,todos,encaixe,456,342,,,0.75,0.7097,0.791,0.7645,0.7252,0.8036,-0.0145,-0.0713,0.0396,0.612
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_nevoa,56,pequeno,encaixe,155,66,,,0.4258,0.3288,0.5118,0.4878,0.407,0.5655,-0.062,-0.1787,0.0595,0.29
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_nevoa,56,medio_grande,encaixe,301,276,,,0.9169,0.8804,0.9512,0.8979,0.8627,0.9323,0.019,-0.0256,0.0683,0.448
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_gota,308,todos,encaixe,2386,1816,,,0.7611,0.7429,0.7789,0.7368,0.7186,0.7544,0.0243,-0.0003,0.0507,0.062
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_gota,308,pequeno,encaixe,661,310,,,0.469,0.4322,0.5057,0.4549,0.4216,0.4878,0.0141,-0.0344,0.0645,0.596
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,so_gota,308,medio_grande,encaixe,1725,1506,,,0.873,0.8574,0.8888,0.8792,0.8625,0.8947,-0.0062,-0.0287,0.0179,0.608
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,combinacao,60,todos,encaixe,510,381,,,0.7471,0.7079,0.7876,0.7669,0.7287,0.8047,-0.0199,-0.0743,0.0364,0.508
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,combinacao,60,pequeno,encaixe,158,70,,,0.443,0.3743,0.5168,0.4898,0.4084,0.5656,-0.0467,-0.1493,0.0685,0.428
+20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline,yolo11n,nenhum,0.3,combinacao,60,medio_grande,encaixe,352,311,,,0.8835,0.8493,0.9195,0.9023,0.8669,0.9341,-0.0188,-0.0666,0.0301,0.458

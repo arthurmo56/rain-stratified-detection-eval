@@ -1,0 +1,26 @@
+{
+  "gerado_em": "2026-10-21T00:01:17",
+  "script": "experimentos/deteccao/comparar_grupos.py",
+  "commit_codigo": "0c606c3efb3fa0775234134e15b4d467bf8b7844",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261016-2031-yolo11n-pareado_completo-baseline",
+    "20261016-2035-efficientdet-pareado_completo-baseline",
+    "20261016-2041-fasterrcnn-pareado_completo-baseline"
+  ],
+  "subconjunto": "pareado_completo.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes",
+  "classes_frequentes": [
+    "bus",
+    "car",
+    "person",
+    "traffic light",
+    "truck"
+  ],
+  "saidas": [
+    "chuva_controle.csv",
+    "composicao_tamanho_pareado.csv"
+  ]
+}

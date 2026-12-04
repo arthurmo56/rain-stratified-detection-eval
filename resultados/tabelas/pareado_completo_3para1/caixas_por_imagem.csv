@@ -1,0 +1,7 @@
+run_id,detector,preprocessamento,grupo,n_imagens,n_objetos,achados,caixas_avaliadas,caixas_sem_equivalente,caixas_no_fundo,caixas_avaliadas_por_imagem,fracao_objetos_achados,fracao_caixas_que_acertam,caixas_no_fundo_por_imagem
+20261028-0937-yolo11n-pareado_completo_3para1-baseline,yolo11n,nenhum,chuva,730,10512,3000,4019,56,203,5.51,0.2854,0.7465,0.28
+20261028-0937-yolo11n-pareado_completo_3para1-baseline,yolo11n,nenhum,controle,2190,32970,9408,12254,78,571,5.6,0.2854,0.7677,0.26
+20261028-0944-efficientdet-pareado_completo_3para1-baseline,efficientdet,nenhum,chuva,730,10512,2572,3929,36,218,5.38,0.2447,0.6546,0.3
+20261028-0944-efficientdet-pareado_completo_3para1-baseline,efficientdet,nenhum,controle,2190,32970,7732,11514,87,674,5.26,0.2345,0.6715,0.31
+20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,fasterrcnn,nenhum,chuva,730,10512,6021,13638,501,2749,18.68,0.5728,0.4415,3.77
+20261028-0956-fasterrcnn-pareado_completo_3para1-baseline,fasterrcnn,nenhum,controle,2190,32970,19968,42485,1545,7449,19.4,0.6056,0.47,3.4

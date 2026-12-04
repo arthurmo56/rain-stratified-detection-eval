@@ -1,0 +1,16 @@
+run_id,detector,preprocessamento,corte,recorte,n_imagens_chuva,faixa,medida,acertos_iou50_chuva,acertos_iou70_chuva,acertos_iou50_controle,acertos_iou70_controle,chuva,chuva_ic95_inf,chuva_ic95_sup,controle,controle_ic95_inf,controle_ic95_sup,diferenca,diferenca_ic95_inf,diferenca_ic95_sup,p_bootstrap
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,grupo,625,todos,encaixe,3904,2629,12510,8228,0.6734,0.6577,0.6875,0.6577,0.6487,0.6666,0.0157,-0.0033,0.0323,0.102
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,grupo,625,pequeno,encaixe,802,154,3006,628,0.192,0.1659,0.2185,0.2089,0.1945,0.2218,-0.0169,-0.0446,0.0143,0.302
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,grupo,625,medio_grande,encaixe,3102,2475,9504,7600,0.7979,0.7834,0.8115,0.7997,0.7911,0.8085,-0.0018,-0.0196,0.0147,0.804
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,sem_tipo,201,todos,encaixe,1214,824,,,0.6787,0.6499,0.7071,0.6461,0.6169,0.6751,0.0326,-0.0065,0.0749,0.108
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,sem_tipo,201,pequeno,encaixe,240,54,,,0.225,0.1705,0.2844,0.2005,0.1601,0.243,0.0245,-0.0468,0.0951,0.428
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,sem_tipo,201,medio_grande,encaixe,974,770,,,0.7906,0.7644,0.8166,0.791,0.7656,0.818,-0.0004,-0.0382,0.0378,0.986
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_nevoa,56,todos,encaixe,355,239,,,0.6732,0.6324,0.7143,0.6774,0.6284,0.7285,-0.0042,-0.0672,0.0637,0.896
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_nevoa,56,pequeno,encaixe,85,18,,,0.2118,0.1398,0.2921,0.2175,0.1325,0.3026,-0.0057,-0.1175,0.1085,0.958
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_nevoa,56,medio_grande,encaixe,270,221,,,0.8185,0.7727,0.8633,0.8143,0.7665,0.8587,0.0043,-0.0575,0.0681,0.902
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_gota,308,todos,encaixe,1925,1299,,,0.6748,0.6526,0.6963,0.6574,0.6344,0.6795,0.0175,-0.0134,0.0474,0.284
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_gota,308,pequeno,encaixe,381,66,,,0.1732,0.1366,0.2104,0.2102,0.176,0.2444,-0.037,-0.0863,0.0169,0.156
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,so_gota,308,medio_grande,encaixe,1544,1233,,,0.7986,0.7773,0.8192,0.7992,0.777,0.8199,-0.0007,-0.0298,0.029,0.984
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,combinacao,60,todos,encaixe,410,267,,,0.6512,0.6071,0.6965,0.6802,0.6348,0.7294,-0.029,-0.0932,0.0365,0.388
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,combinacao,60,pequeno,encaixe,96,16,,,0.1667,0.0968,0.2314,0.2243,0.1454,0.3077,-0.0576,-0.1651,0.0478,0.268
+20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,0.3,combinacao,60,medio_grande,encaixe,314,251,,,0.7994,0.75,0.8444,0.8191,0.7752,0.8614,-0.0197,-0.0796,0.047,0.548

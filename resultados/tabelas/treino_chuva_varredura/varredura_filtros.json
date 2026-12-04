@@ -1,0 +1,49 @@
+{
+  "gerado_em": "2026-11-19T17:30:13",
+  "script": "experimentos/deteccao/varredura_filtros.py",
+  "commit_codigo": "6e1b841d89eccc2eea3c039b571cd1038c92a1df",
+  "conjunto": "treino_chuva_varredura.csv",
+  "conjunto_sha256": "c17ada7631c9b6c505d262a644effbe9b16856a9806d5244bf3a0aac6a242e77",
+  "modelos": [
+    "yolo11n",
+    "yolo11n-finetune",
+    "efficientdet",
+    "fasterrcnn"
+  ],
+  "treino_yolo11n_finetune": "20261107-2321-yolo11n-treino_claro",
+  "valores_testados": {
+    "gaussiano": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "mediana": [
+      3.0,
+      5.0,
+      7.0
+    ]
+  },
+  "regra": "fixada em 18/11/2026 antes de rodar: maior mAP medio dos quatro modelos no conjunto inteiro; no empate (4 casas), o menor valor",
+  "escolha": {
+    "gaussiano": {
+      "valor": 1.0,
+      "mAP_medio": 0.1838,
+      "mAP_medio_por_valor": {
+        "1": 0.1838,
+        "2": 0.1643,
+        "3": 0.1341
+      },
+      "na_ponta_de_cima": false
+    },
+    "mediana": {
+      "valor": 3.0,
+      "mAP_medio": 0.1862,
+      "mAP_medio_por_valor": {
+        "3": 0.1862,
+        "5": 0.173,
+        "7": 0.152
+      },
+      "na_ponta_de_cima": false
+    }
+  }
+}

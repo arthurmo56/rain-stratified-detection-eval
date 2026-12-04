@@ -1,0 +1,10 @@
+run_id,detector,preprocessamento,tipo,chuva,controle,diferenca,descritivo
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Cls,0.0524,0.0735,-0.0211,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Loc,0.1269,0.1293,-0.0024,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Both,0.0124,0.0066,0.0058,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Dupe,0.0008,0.0008,0.0,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Bkg,0.0191,0.0166,0.0025,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_Miss,0.0963,0.0846,0.0117,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_FalsePos,0.1545,0.1598,-0.0053,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,dAP_FalseNeg,0.2621,0.2558,0.0063,sem intervalo; dAP com todas as caixas da run
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,nenhum,AP50_tide,0.275,0.261,0.014,sem intervalo; dAP com todas as caixas da run

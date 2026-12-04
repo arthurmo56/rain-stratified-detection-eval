@@ -1,0 +1,24 @@
+{
+  "gerado_em": "2026-11-20T17:16:13",
+  "script": "experimentos/deteccao/converter_locateanything.py",
+  "commit_codigo": "7bfffd0fd9957d05349df23d812e97dbb9ad73ec",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261119-1655-locateanything-pareado_completo_3para1-baseline"
+  ],
+  "anotacao": "arthur.csv",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "saidas": [
+    "erros_por_imagem.csv",
+    "destino_objetos.csv",
+    "destino_chuva_controle.csv"
+  ],
+  "limiar_score": "nenhum: toda caixa tem score 1, entao o corte de 0.3 dos detectores deixa entrar todas",
+  "iou_positivo": 0.5,
+  "iou_fundo": 0.1,
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "chuva, controle e diferenca em fracao de 0 a 1 dos objetos da verdade; contagens em objetos",
+  "nota": "o AP do TIDE, com toda caixa empatada em score, nao e' gravado"
+}

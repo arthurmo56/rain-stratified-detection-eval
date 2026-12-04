@@ -1,0 +1,49 @@
+{
+  "script": "experimentos/deteccao/ap50_chuva_controle.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "medidas": "AP50 = AP no IoU 0,5; AP70 = AP no IoU 0,7; mAP = media de IoU 0,5 a 0,95; todos os tamanhos, nas mesmas reamostras",
+  "caixas": "todas as gravadas, sem corte de score (max 100 por imagem e classe, como o pycocotools)",
+  "classes": "as que chuva e controle tem na amostra original (classes_fora lista as demais)",
+  "reamostragem": "grupo: a do comparar_grupos.py (mesmos sorteios); estrato: a do comparar_precisao.py",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "fracao de 0 a 1",
+  "runs": {
+    "20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:43:01",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia_ap50_tide": {
+        "chuva": {
+          "AP50_aqui": 0.514417,
+          "classes_com_objeto": 8,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.514417,
+          "AP50_tide": 0.5144,
+          "convencao_do_tide": "so_classes_com_objeto",
+          "diferenca_abs": 1.7e-05
+        },
+        "controle": {
+          "AP50_aqui": 0.598398,
+          "classes_com_objeto": 7,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.523599,
+          "AP50_tide": 0.5984,
+          "convencao_do_tide": "so_classes_com_objeto",
+          "diferenca_abs": 2e-06
+        }
+      },
+      "conferencia_linhas_ja_gravadas": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/20261114-2341-fasterrcnn-treino_claro/ap50_chuva_controle.csv",
+        "valores_comparados": 100,
+        "maior_diferenca_abs": 4.9834382369454144e-05
+      },
+      "conferencia_chuva_controle_csv": {
+        "valores": 5,
+        "maior_diferenca_abs": 4.385930115696768e-05
+      }
+    }
+  }
+}

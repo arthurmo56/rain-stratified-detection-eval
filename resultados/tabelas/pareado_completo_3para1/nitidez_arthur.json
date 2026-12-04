@@ -1,0 +1,26 @@
+{
+  "gerado_em": "2026-11-12T06:19:36",
+  "script": "experimentos/deteccao/comparar_nitidez.py",
+  "commit_codigo": "dd625674c22535cddf048596acedb2539a7b3f3c",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "pares": [
+    [
+      "20261111-2032-yolo11n-pareado_completo_3para1-baseline",
+      "20261111-2038-yolo11n-pareado_completo_3para1-nitidez"
+    ],
+    [
+      "20261111-2054-efficientdet-pareado_completo_3para1-baseline",
+      "20261111-2108-efficientdet-pareado_completo_3para1-nitidez"
+    ],
+    [
+      "20261112-0109-fasterrcnn-pareado_completo_3para1-baseline",
+      "20261112-0258-fasterrcnn-pareado_completo_3para1-nitidez"
+    ]
+  ],
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "mesmo sorteio de imagens nas runs com e sem filtro; chuva e controle independentes",
+  "controle": "grupo: controle inteiro reamostrado por celula; estrato: sorteio com a contagem por celula scene x timeofday do estrato"
+}

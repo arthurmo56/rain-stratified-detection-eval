@@ -1,0 +1,34 @@
+{
+  "gerado_em": "2026-11-20T22:18:24",
+  "script": "experimentos/deteccao/comparar_filtros.py",
+  "commit_codigo": "f4305015fa7ab1e851b3555dfd98982472588727",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "filtro": {
+    "metodo": "desfoque gaussiano na luminancia, canal Y do YCrCb",
+    "filtro": "gaussiano",
+    "desvio_px": 1.0,
+    "aplicado_ao_grupo": "todos"
+  },
+  "pares": [
+    [
+      "20261111-2032-yolo11n-pareado_completo_3para1-baseline",
+      "20261119-1730-yolo11n-pareado_completo_3para1-gaussiano1"
+    ],
+    [
+      "20261111-2054-efficientdet-pareado_completo_3para1-baseline",
+      "20261119-1739-efficientdet-pareado_completo_3para1-gaussiano1"
+    ],
+    [
+      "20261112-0109-fasterrcnn-pareado_completo_3para1-baseline",
+      "20261119-1751-fasterrcnn-pareado_completo_3para1-gaussiano1"
+    ]
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "classes": "as que o recorte da chuva e o controle inteiro tem (classes_fora lista as demais), na estimativa e nas reamostras; a que some do sorteio entra com o AP original",
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "mesmo sorteio de imagens nas runs com e sem filtro; chuva e controle independentes",
+  "controle": "grupo: controle inteiro reamostrado por celula; estrato: sorteio com a contagem por celula scene x timeofday do estrato"
+}

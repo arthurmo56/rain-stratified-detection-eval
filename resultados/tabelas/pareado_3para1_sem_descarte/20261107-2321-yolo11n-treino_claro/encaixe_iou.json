@@ -1,0 +1,27 @@
+{
+  "script": "experimentos/deteccao/encaixe_iou.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "medida": "encaixe = acertos com IoU 0,7 / acertos com IoU 0,5, no mesmo corte; razao das coberturas",
+  "iou": [
+    0.5,
+    0.7
+  ],
+  "corte": "score >= 0.3; sem_score (LocateAnything): todas as caixas",
+  "reamostragem": "a do comparar_precisao.py (grupo nas celulas scene x timeofday; estrato com controle sorteado)",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0), da diferenca chuva menos controle",
+  "unidades": "encaixe em fracao de 0 a 1; acertos em contagem",
+  "runs": {
+    "20261108-0949-yolo11n-finetune-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:15:59",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "prova": {
+        "arquivo": "precisao_chuva_controle.csv",
+        "contagens_conferidas": 18
+      }
+    }
+  }
+}

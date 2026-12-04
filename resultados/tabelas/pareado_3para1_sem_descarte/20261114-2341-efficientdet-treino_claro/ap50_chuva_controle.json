@@ -1,0 +1,42 @@
+{
+  "script": "experimentos/deteccao/ap50_chuva_controle.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "medidas": "AP50 = AP no IoU 0,5 (por faixa de area do COCO); mAP = media de IoU 0,5 a 0,95, nas mesmas reamostras",
+  "caixas": "todas as gravadas, sem corte de score (max 100 por imagem e classe, como o pycocotools)",
+  "classes": "as que chuva e controle tem na amostra original (classes_fora lista as demais)",
+  "reamostragem": "grupo: a do comparar_grupos.py (mesmos sorteios); estrato: a do comparar_precisao.py",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "fracao de 0 a 1",
+  "runs": {
+    "20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T21:24:30",
+      "commit_codigo": "8b837f1291a09c93f01d427bab11c6e9864ed3c2",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia_ap50_tide": {
+        "chuva": {
+          "AP50_aqui": 0.274995,
+          "classes_com_objeto": 8,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.274995,
+          "AP50_tide": 0.275,
+          "diferenca_abs": 5e-06
+        },
+        "controle": {
+          "AP50_aqui": 0.298255,
+          "classes_com_objeto": 7,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.260974,
+          "AP50_tide": 0.261,
+          "diferenca_abs": 2.6e-05
+        }
+      },
+      "conferencia_chuva_controle_csv": {
+        "valores": 5,
+        "maior_diferenca_abs": 4.875420328056407e-05
+      }
+    }
+  }
+}

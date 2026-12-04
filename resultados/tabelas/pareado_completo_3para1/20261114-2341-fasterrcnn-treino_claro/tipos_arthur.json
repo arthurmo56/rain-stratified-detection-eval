@@ -1,0 +1,17 @@
+{
+  "gerado_em": "2026-11-15T20:53:26",
+  "script": "experimentos/deteccao/avaliar_tipos.py",
+  "commit_codigo": "a3071d01ccda0aa454a9ebbfdafdf8eee700d0d4",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline"
+  ],
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "n_anotadas": 738,
+  "n_anotadas_no_conjunto": 730,
+  "n_descartadas_no_conjunto": 105,
+  "reamostras": 1000,
+  "semente": 42,
+  "controle": "sorteio do controle com a mesma contagem por celula scene x timeofday de cada estrato"
+}

@@ -1,0 +1,24 @@
+{
+  "gerado_em": "2026-11-07T14:07:43",
+  "script": "experimentos/deteccao/comparar_destino.py",
+  "commit_codigo": "3c3b84014c4cc858a71c9ffadaecb6e7d4107a71",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "entrada": "resultados/tabelas/pareado_completo_3para1/erros_por_imagem.csv",
+  "entrada_gerada_em": "2026-11-02T13:01:52",
+  "entrada_commit": "5b74de10437f38afdb84d43f8490de5383042759",
+  "anotacao": "arthur.csv",
+  "runs": [
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline",
+    "20261029-0143-yolo11n-pareado_completo_3para1-prenet",
+    "20261029-0150-efficientdet-pareado_completo_3para1-prenet",
+    "20261029-0203-fasterrcnn-pareado_completo_3para1-prenet"
+  ],
+  "subconjunto": "pareado_completo_3para1.csv",
+  "limiar_score": 0.3,
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "chuva, controle e diferenca em fracao de 0 a 1 dos objetos da verdade; contagens em objetos"
+}

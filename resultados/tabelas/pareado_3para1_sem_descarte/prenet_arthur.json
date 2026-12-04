@@ -1,0 +1,36 @@
+{
+  "gerado_em": "2026-11-21T03:50:40",
+  "script": "experimentos/deteccao/comparar_filtros.py",
+  "commit_codigo": "f4305015fa7ab1e851b3555dfd98982472588727",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "filtro": {
+    "run_id": "20261028-2328-prenet-pareado_completo_3para1",
+    "metodo": "prenet",
+    "peso": "logs/Rain1400/PReNet6/net_latest.pth",
+    "peso_sha256": "d5744dc2e35d73187a3f34936b3413884d293277073ffb78b961a78e65337879",
+    "peso_treino": "Rain12600 (Fu et al., 2017): rastro sintetico em 14 direcoes e tamanhos",
+    "aplicado_ao_grupo": "chuva"
+  },
+  "pares": [
+    [
+      "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+      "20261029-0143-yolo11n-pareado_completo_3para1-prenet"
+    ],
+    [
+      "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+      "20261029-0150-efficientdet-pareado_completo_3para1-prenet"
+    ],
+    [
+      "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline",
+      "20261029-0203-fasterrcnn-pareado_completo_3para1-prenet"
+    ]
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "classes": "as que o recorte da chuva e o controle inteiro tem (classes_fora lista as demais), na estimativa e nas reamostras; a que some do sorteio entra com o AP original",
+  "anotacao": "arthur.csv",
+  "anotacao_sha256": "ec77cc4fad6e95d14fb785678a20effcd33be5cb10a8332282bf63aa411b9324",
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "mesmo sorteio de imagens nas runs com e sem filtro; chuva e controle independentes",
+  "controle": "grupo: controle inteiro reamostrado por celula; estrato: sorteio com a contagem por celula scene x timeofday do estrato"
+}

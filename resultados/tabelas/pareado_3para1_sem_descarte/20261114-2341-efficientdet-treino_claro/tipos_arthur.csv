@@ -1,0 +1,41 @@
+run_id,detector,estrato,n_imagens,fracao_noturna,medida,classes_fora,estrato_valor,estrato_ic95_inf,estrato_ic95_sup,controle,controle_ic95_inf,controle_ic95_sup,diferenca,diferenca_ic95_inf,diferenca_ic95_sup
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,sem_tipo,201,0.5473,mAP,train,0.2103,0.1769,0.2661,0.1776,0.1401,0.2221,0.0327,-0.0202,0.0998
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,sem_tipo,201,0.5473,mAP_5classes,train,0.224,0.1913,0.2616,0.2057,0.1677,0.2453,0.0183,-0.0336,0.0738
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,sem_tipo,201,0.5473,AP_pequeno,train,0.0079,0.0066,0.0097,0.0105,0.0083,0.0131,-0.0026,-0.0054,0.0004
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,sem_tipo,201,0.5473,AP_medio,train,0.1759,0.1398,0.2316,0.1689,0.1332,0.2256,0.0069,-0.0564,0.0777
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,sem_tipo,201,0.5473,AP_grande,train,0.4956,0.4321,0.5679,0.5491,0.4562,0.6578,-0.0535,-0.1789,0.0651
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_nevoa,56,0.1071,mAP,,0.2014,0.1268,0.284,0.185,0.122,0.2709,0.0164,-0.1022,0.1302
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_nevoa,56,0.1071,mAP_5classes,,0.1911,0.1304,0.2671,0.2094,0.1449,0.2725,-0.0183,-0.1023,0.0807
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_nevoa,56,0.1071,AP_pequeno,,0.0171,0.0119,0.0294,0.0152,0.0098,0.0232,0.0019,-0.006,0.0154
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_nevoa,56,0.1071,AP_medio,,0.1691,0.1121,0.2529,0.2002,0.1348,0.2945,-0.0311,-0.1398,0.0793
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_nevoa,56,0.1071,AP_grande,,0.4877,0.3791,0.6184,0.6476,0.4941,0.7668,-0.1599,-0.3182,0.0484
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_rastro,0,,mAP,,,,,,,,,,
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_rastro,0,,mAP_5classes,,,,,,,,,,
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_rastro,0,,AP_pequeno,,,,,,,,,,
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_rastro,0,,AP_medio,,,,,,,,,,
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_rastro,0,,AP_grande,,,,,,,,,,
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_gota,308,0.3799,mAP,,0.1664,0.1445,0.2048,0.1752,0.1488,0.2046,-0.0089,-0.0446,0.0387
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_gota,308,0.3799,mAP_5classes,,0.2008,0.1734,0.2309,0.205,0.1769,0.2328,-0.0042,-0.0412,0.0371
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_gota,308,0.3799,AP_pequeno,,0.0092,0.008,0.0119,0.0102,0.0086,0.0121,-0.0011,-0.0031,0.0022
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_gota,308,0.3799,AP_medio,,0.1569,0.1146,0.2195,0.1717,0.141,0.2097,-0.0147,-0.0691,0.0591
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,so_gota,308,0.3799,AP_grande,,0.4399,0.3844,0.5296,0.5399,0.4573,0.6406,-0.1,-0.2063,0.0248
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,combinacao,60,0.0667,mAP,bike,0.1339,0.1111,0.161,0.1923,0.1308,0.2768,-0.0584,-0.1476,0.0125
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,combinacao,60,0.0667,mAP_5classes,bike,0.1607,0.1334,0.1932,0.2093,0.1477,0.2694,-0.0485,-0.1171,0.0209
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,combinacao,60,0.0667,AP_pequeno,bike,0.0187,0.0134,0.0276,0.0154,0.0098,0.0221,0.0033,-0.0047,0.0147
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,combinacao,60,0.0667,AP_medio,bike,0.1815,0.1471,0.2408,0.2117,0.1468,0.3154,-0.0302,-0.1368,0.058
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,combinacao,60,0.0667,AP_grande,bike,0.4776,0.3673,0.6606,0.6505,0.4899,0.7772,-0.1729,-0.3466,0.0607
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_nevoa,116,0.0862,mAP,,0.1587,0.1135,0.2326,0.1795,0.1366,0.2344,-0.0207,-0.0938,0.0595
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_nevoa,116,0.0862,mAP_5classes,,0.167,0.139,0.2003,0.2057,0.1635,0.2523,-0.0387,-0.0927,0.0151
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_nevoa,116,0.0862,AP_pequeno,,0.0166,0.0134,0.0229,0.0141,0.0104,0.0185,0.0025,-0.0023,0.0098
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_nevoa,116,0.0862,AP_medio,,0.1706,0.1289,0.2438,0.197,0.1476,0.2699,-0.0264,-0.1092,0.0586
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_nevoa,116,0.0862,AP_grande,,0.4944,0.411,0.5954,0.6405,0.5254,0.731,-0.1461,-0.2676,-0.0076
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_rastro,1,0.0,mAP,person truck motor bike traffic light,0.243,0.243,0.243,0.3028,0.1466,0.6307,-0.0598,-0.3877,0.0964
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_rastro,1,0.0,mAP_5classes,person truck motor bike traffic light,0.243,0.243,0.243,0.3028,0.1466,0.6307,-0.0598,-0.3877,0.0964
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_rastro,1,0.0,AP_pequeno,person truck motor bike traffic light,0.1,0.1,0.1,0.052,0.0,0.2456,0.048,-0.1456,0.1
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_rastro,1,0.0,AP_medio,person truck motor bike traffic light,0.1665,0.1665,0.1665,0.2941,0.0525,0.5579,-0.1276,-0.3914,0.114
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_rastro,1,0.0,AP_grande,person truck motor bike traffic light,0.7389,0.7389,0.7389,0.8287,0.5832,1.0,-0.0898,-0.2611,0.1558
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_gota,368,0.3288,mAP,,0.1534,0.1329,0.1872,0.1743,0.1485,0.2012,-0.0209,-0.0527,0.0226
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_gota,368,0.3288,mAP_5classes,,0.1897,0.1692,0.2143,0.2042,0.1797,0.2287,-0.0145,-0.047,0.0217
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_gota,368,0.3288,AP_pequeno,,0.0093,0.0081,0.0116,0.0101,0.0087,0.0118,-0.0008,-0.0027,0.002
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_gota,368,0.3288,AP_medio,,0.1534,0.1171,0.2124,0.1728,0.1462,0.2057,-0.0195,-0.0667,0.0472
+20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline,efficientdet,com_gota,368,0.3288,AP_grande,,0.4276,0.3808,0.5197,0.5459,0.4723,0.6416,-0.1183,-0.2225,0.0082

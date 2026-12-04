@@ -1,0 +1,19 @@
+{
+  "script": "experimentos/deteccao/interacao_estratos.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "corte_score": 0.3,
+  "contraste": "(estrato menos o controle dele) menos (sem_tipo menos o controle dele)",
+  "reamostragem": "a do comparar_precisao.py: estrato reamostrado nas celulas scene x timeofday, controle sorteado com a mesma composicao; contraste dentro de cada reamostra",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "fracao de 0 a 1; estimativa em pontos de fracao (x100 para pontos percentuais)",
+  "runs": {
+    "20261115-1824-fasterrcnn-finetune-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T20:39:42",
+      "commit_codigo": "6dda533fdc45b78189746625953ef358d988f5d9",
+      "codigo_com_alteracoes_nao_comitadas": true
+    }
+  }
+}

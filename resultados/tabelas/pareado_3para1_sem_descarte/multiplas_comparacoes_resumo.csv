@@ -1,0 +1,58 @@
+agrupamento,valor,n_comparacoes,n_nominal,n_holm,n_bh,n_holm_conservador,n_bh_conservador
+total,toda a familia,315,104,52,78,0,70
+medida,cobertura,105,34,18,25,0,23
+medida,f1,105,38,21,31,0,29
+medida,precisao,105,32,13,22,0,18
+faixa,medio_grande,105,46,26,33,0,30
+faixa,pequeno,105,28,13,20,0,18
+faixa,todos,105,30,13,25,0,22
+recorte,combinacao,63,2,0,2,0,0
+recorte,grupo,63,45,33,42,0,40
+recorte,sem_tipo,63,14,0,4,0,2
+recorte,so_gota,63,34,19,28,0,26
+recorte,so_nevoa,63,9,0,2,0,2
+medida+faixa+recorte,cobertura medio_grande combinacao,7,0,0,0,0,0
+medida+faixa+recorte,cobertura medio_grande grupo,7,6,4,5,0,5
+medida+faixa+recorte,cobertura medio_grande sem_tipo,7,0,0,0,0,0
+medida+faixa+recorte,cobertura medio_grande so_gota,7,6,3,3,0,3
+medida+faixa+recorte,cobertura medio_grande so_nevoa,7,0,0,0,0,0
+medida+faixa+recorte,cobertura pequeno combinacao,7,0,0,0,0,0
+medida+faixa+recorte,cobertura pequeno grupo,7,5,3,5,0,5
+medida+faixa+recorte,cobertura pequeno sem_tipo,7,1,0,1,0,0
+medida+faixa+recorte,cobertura pequeno so_gota,7,3,3,3,0,3
+medida+faixa+recorte,cobertura pequeno so_nevoa,7,2,0,0,0,0
+medida+faixa+recorte,cobertura todos combinacao,7,0,0,0,0,0
+medida+faixa+recorte,cobertura todos grupo,7,4,3,4,0,3
+medida+faixa+recorte,cobertura todos sem_tipo,7,1,0,0,0,0
+medida+faixa+recorte,cobertura todos so_gota,7,3,2,3,0,3
+medida+faixa+recorte,cobertura todos so_nevoa,7,3,0,1,0,1
+medida+faixa+recorte,f1 medio_grande combinacao,7,1,0,1,0,0
+medida+faixa+recorte,f1 medio_grande grupo,7,6,6,6,0,6
+medida+faixa+recorte,f1 medio_grande sem_tipo,7,3,0,0,0,0
+medida+faixa+recorte,f1 medio_grande so_gota,7,6,4,6,0,5
+medida+faixa+recorte,f1 medio_grande so_nevoa,7,1,0,0,0,0
+medida+faixa+recorte,f1 pequeno combinacao,7,0,0,0,0,0
+medida+faixa+recorte,f1 pequeno grupo,7,5,4,5,0,5
+medida+faixa+recorte,f1 pequeno sem_tipo,7,2,0,1,0,1
+medida+faixa+recorte,f1 pequeno so_gota,7,3,2,3,0,3
+medida+faixa+recorte,f1 pequeno so_nevoa,7,1,0,0,0,0
+medida+faixa+recorte,f1 todos combinacao,7,0,0,0,0,0
+medida+faixa+recorte,f1 todos grupo,7,4,3,4,0,4
+medida+faixa+recorte,f1 todos sem_tipo,7,1,0,1,0,1
+medida+faixa+recorte,f1 todos so_gota,7,3,2,3,0,3
+medida+faixa+recorte,f1 todos so_nevoa,7,2,0,1,0,1
+medida+faixa+recorte,precisao medio_grande combinacao,7,1,0,1,0,0
+medida+faixa+recorte,precisao medio_grande grupo,7,7,6,7,0,7
+medida+faixa+recorte,precisao medio_grande sem_tipo,7,3,0,0,0,0
+medida+faixa+recorte,precisao medio_grande so_gota,7,6,3,4,0,4
+medida+faixa+recorte,precisao medio_grande so_nevoa,7,0,0,0,0,0
+medida+faixa+recorte,precisao pequeno combinacao,7,0,0,0,0,0
+medida+faixa+recorte,precisao pequeno grupo,7,3,1,1,0,1
+medida+faixa+recorte,precisao pequeno sem_tipo,7,2,0,0,0,0
+medida+faixa+recorte,precisao pequeno so_gota,7,1,0,1,0,0
+medida+faixa+recorte,precisao pequeno so_nevoa,7,0,0,0,0,0
+medida+faixa+recorte,precisao todos combinacao,7,0,0,0,0,0
+medida+faixa+recorte,precisao todos grupo,7,5,3,5,0,4
+medida+faixa+recorte,precisao todos sem_tipo,7,1,0,1,0,0
+medida+faixa+recorte,precisao todos so_gota,7,3,0,2,0,2
+medida+faixa+recorte,precisao todos so_nevoa,7,0,0,0,0,0

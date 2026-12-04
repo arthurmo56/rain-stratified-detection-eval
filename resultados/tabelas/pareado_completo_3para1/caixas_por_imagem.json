@@ -1,0 +1,14 @@
+{
+  "gerado_em": "2026-11-06T00:15:04",
+  "script": "experimentos/deteccao/caixas_por_imagem.py",
+  "commit_codigo": "611b51d01990e4f878bd40fc882feb52afcd9252",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "runs": [
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline"
+  ],
+  "fonte_dos_achados": "erros_por_imagem.csv",
+  "limiar_score": 0.3,
+  "unidades": "contagens; fracoes de 0 a 1; fracao_caixas_que_acertam e' aproximada (ver o script)"
+}

@@ -1,0 +1,24 @@
+{
+  "gerado_em": "2026-11-20T18:17:47",
+  "script": "experimentos/deteccao/comparar_destino.py",
+  "commit_codigo": "f4305015fa7ab1e851b3555dfd98982472588727",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "entrada": "resultados/tabelas/pareado_3para1_sem_descarte/erros_por_imagem.csv",
+  "entrada_gerada_em": "2026-11-20T18:17:34",
+  "entrada_commit": "8fb0f04d7c931a70a961c4bf6c48f7a108f4107b",
+  "anotacao": "arthur.csv",
+  "runs": [
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline",
+    "20261029-0143-yolo11n-pareado_completo_3para1-prenet",
+    "20261029-0150-efficientdet-pareado_completo_3para1-prenet",
+    "20261029-0203-fasterrcnn-pareado_completo_3para1-prenet"
+  ],
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "limiar_score": 0.3,
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "chuva, controle e diferenca em fracao de 0 a 1 dos objetos da verdade; contagens em objetos"
+}

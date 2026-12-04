@@ -1,0 +1,19 @@
+{
+  "script": "experimentos/deteccao/score_acertos.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "caixa_certa": "IoU >= 0,5 e classe certa, casamento do COCO, todas as caixas gravadas (sem corte), rider como regiao ignorada; faixa pelo objeto acertado",
+  "reamostragem": "a do comparar_precisao.py",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "score de 0 a 1; n_acertos em caixas",
+  "runs": {
+    "20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T20:39:30",
+      "commit_codigo": "6dda533fdc45b78189746625953ef358d988f5d9",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia": "caixas certas com score >= 0.3 batem com precisao_chuva_controle.csv"
+    }
+  }
+}

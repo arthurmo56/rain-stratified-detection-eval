@@ -1,0 +1,23 @@
+{
+  "gerado_em": "2026-11-25T15:05:11",
+  "script": "experimentos/analise/cobertura_nao_ocluidos.py",
+  "commit_codigo": "6c4bf776faf943a6f7d6db95db72d1b3781bc0d0",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "runs": [
+    "20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "ultimas_runs_rodadas": [
+    "20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "limiar_score": 0.3,
+  "iou": 0.5,
+  "reproducao": {
+    "20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline": "cobertura da versao inteira igual a do precisao_chuva_controle.csv"
+  },
+  "versoes": "inteira; nao_ocluidos (occluded = false); nao_ocluidos_nao_truncados",
+  "casamento": "um so, com a verdade inteira; os objetos excluidos saem do denominador e dos achados",
+  "unidades": "cobertura em fracao de 0 a 1; num = objetos achados, den = objetos; diferenca = chuva menos controle"
+}

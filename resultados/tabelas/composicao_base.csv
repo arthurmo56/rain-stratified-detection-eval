@@ -1,0 +1,75 @@
+split,weather,timeofday,n_imagens
+test,clear,dawn/dusk,565
+test,clear,daytime,3572
+test,clear,night,6618
+test,clear,undefined,1
+test,foggy,dawn/dusk,4
+test,foggy,daytime,15
+test,foggy,night,19
+test,overcast,dawn/dusk,377
+test,overcast,daytime,2163
+test,overcast,night,28
+test,partly cloudy,dawn/dusk,167
+test,partly cloudy,daytime,1267
+test,partly cloudy,night,7
+test,rainy,dawn/dusk,88
+test,rainy,daytime,614
+test,rainy,night,603
+test,rainy,undefined,1
+test,snowy,dawn/dusk,129
+test,snowy,daytime,790
+test,snowy,night,631
+test,snowy,undefined,1
+test,undefined,dawn/dusk,146
+test,undefined,daytime,2025
+test,undefined,night,130
+test,undefined,undefined,39
+train,clear,dawn/dusk,2004
+train,clear,daytime,12477
+train,clear,night,22929
+train,clear,undefined,2
+train,foggy,dawn/dusk,15
+train,foggy,daytime,48
+train,foggy,night,67
+train,overcast,dawn/dusk,1150
+train,overcast,daytime,7562
+train,overcast,night,72
+train,partly cloudy,dawn/dusk,570
+train,partly cloudy,daytime,4267
+train,partly cloudy,night,49
+train,rainy,dawn/dusk,329
+train,rainy,daytime,2532
+train,rainy,night,2209
+train,rainy,undefined,13
+train,snowy,dawn/dusk,437
+train,snowy,daytime,2873
+train,snowy,night,2259
+train,snowy,undefined,2
+train,undefined,dawn/dusk,528
+train,undefined,daytime,7041
+train,undefined,night,443
+train,undefined,undefined,122
+val,clear,dawn/dusk,307
+val,clear,daytime,1764
+val,clear,night,3274
+val,clear,undefined,1
+val,foggy,dawn/dusk,1
+val,foggy,daytime,5
+val,foggy,night,7
+val,overcast,dawn/dusk,182
+val,overcast,daytime,1039
+val,overcast,night,18
+val,partly cloudy,dawn/dusk,95
+val,partly cloudy,daytime,638
+val,partly cloudy,night,5
+val,rainy,dawn/dusk,55
+val,rainy,daytime,396
+val,rainy,night,286
+val,rainy,undefined,1
+val,snowy,dawn/dusk,74
+val,snowy,daytime,422
+val,snowy,night,273
+val,undefined,dawn/dusk,64
+val,undefined,daytime,994
+val,undefined,night,66
+val,undefined,undefined,33

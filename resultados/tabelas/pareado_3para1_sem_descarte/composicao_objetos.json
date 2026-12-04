@@ -1,0 +1,27 @@
+{
+  "gerado_em": "2026-11-23T20:27:49",
+  "script": "experimentos/analise/composicao_objetos.py",
+  "commit_codigo": "16b5141d4044f2afc65ebd564c57af95c1859cd6",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "runs": [
+    "rotulos"
+  ],
+  "ultimas_runs_rodadas": [
+    "rotulos"
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "reamostras": 1000,
+  "limiar_score": null,
+  "fonte_dos_rotulos": "bdd100k_val_coco.json",
+  "conferencias": {
+    "scalabel_objetos_ocluidos_truncados": [
+      37517,
+      20253,
+      3037
+    ],
+    "composicao_tamanho_pareado": "chuva e controle batem"
+  },
+  "unidades": "fracoes de 0 a 1 dos objetos das oito classes avaliadas; objetos_por_imagem em objetos; diferenca = chuva menos controle; num e den em contagem"
+}

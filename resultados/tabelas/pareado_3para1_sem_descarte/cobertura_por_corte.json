@@ -1,0 +1,63 @@
+{
+  "script": "experimentos/deteccao/cobertura_por_corte.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "cortes": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "casamento": "um so, com todas as caixas; achado no corte c = a caixa que acha o objeto tem score >= c",
+  "reamostragem": "grupo, a do comparar_precisao.py",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "cobertura em fracao de 0 a 1; acertos e objetos em contagem",
+  "runs": {
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T20:38:02",
+      "commit_codigo": "6dda533fdc45b78189746625953ef358d988f5d9",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "prova_de_reproducao": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/precisao_chuva_controle.csv",
+        "valores_comparados": 26,
+        "maior_diferenca_abs": 4.986830553116439e-05
+      }
+    },
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T20:38:28",
+      "commit_codigo": "6dda533fdc45b78189746625953ef358d988f5d9",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "prova_de_reproducao": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/precisao_chuva_controle.csv",
+        "valores_comparados": 26,
+        "maior_diferenca_abs": 4.982256626526356e-05
+      }
+    },
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-23T20:38:51",
+      "commit_codigo": "6dda533fdc45b78189746625953ef358d988f5d9",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "prova_de_reproducao": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/precisao_chuva_controle.csv",
+        "valores_comparados": 26,
+        "maior_diferenca_abs": 4.877834889505106e-05
+      }
+    }
+  }
+}

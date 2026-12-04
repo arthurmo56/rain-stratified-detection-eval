@@ -1,0 +1,21 @@
+{
+  "gerado_em": "2026-11-02T12:15:32",
+  "script": "experimentos/deteccao/tabela_grupos.py",
+  "commit_codigo": "b4f7af511aac03347ce4a5f385f3cf0dbc66ef1d",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "fontes": [
+    "chuva_controle.csv",
+    "tipos_arthur.csv",
+    "metrics.json de cada run"
+  ],
+  "runs": [
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline",
+    "20261029-0143-yolo11n-pareado_completo_3para1-prenet",
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline",
+    "20261029-0150-efficientdet-pareado_completo_3para1-prenet",
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline",
+    "20261029-0203-fasterrcnn-pareado_completo_3para1-prenet"
+  ],
+  "controle_no_estrato": "media dos sorteios do controle com a mesma composicao do estrato (avaliar_tipos.py)",
+  "ic95_vazio": "intervalo ainda nao calculado para esse valor"
+}

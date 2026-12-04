@@ -1,0 +1,20 @@
+{
+  "gerado_em": "2026-11-25T13:59:19",
+  "script": "experimentos/deteccao/decompor_erros.py",
+  "commit_codigo": "6c4bf776faf943a6f7d6db95db72d1b3781bc0d0",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "tidecv": "1.0.1",
+  "iou_positivo": 0.5,
+  "iou_fundo": 0.1,
+  "runs": [
+    "20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "saidas": [
+    "erros_tide.csv",
+    "destino_objetos.csv",
+    "erros_por_imagem.csv"
+  ],
+  "unidades": "AP50, dAP e fracoes de 0 a 1, como o metrics.json; n_* sao contagens de erro do TIDE, com todas as predicoes da run; sem_equivalente so com score >= 0.3; destino_objetos com todas as predicoes e com score >= 0.3; erros_por_imagem em contagens, so com score >= 0.3"
+}

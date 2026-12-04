@@ -1,0 +1,117 @@
+{
+  "script": "experimentos/deteccao/ap50_chuva_controle.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "medidas": "AP50 = AP no IoU 0,5; AP70 = AP no IoU 0,7; mAP = media de IoU 0,5 a 0,95; todos os tamanhos, nas mesmas reamostras",
+  "caixas": "todas as gravadas, sem corte de score (max 100 por imagem e classe, como o pycocotools)",
+  "classes": "as que chuva e controle tem na amostra original (classes_fora lista as demais)",
+  "reamostragem": "grupo: a do comparar_grupos.py (mesmos sorteios); estrato: a do comparar_precisao.py",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0)",
+  "unidades": "fracao de 0 a 1",
+  "runs": {
+    "20261028-0937-yolo11n-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:29:18",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia_ap50_tide": {
+        "chuva": {
+          "AP50_aqui": 0.23157,
+          "classes_com_objeto": 8,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.23157,
+          "AP50_tide": 0.2316,
+          "convencao_do_tide": "so_classes_com_objeto",
+          "diferenca_abs": 3e-05
+        },
+        "controle": {
+          "AP50_aqui": 0.249278,
+          "classes_com_objeto": 7,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.218119,
+          "AP50_tide": 0.2181,
+          "convencao_do_tide": "todas_as_classes_da_verdade",
+          "diferenca_abs": 1.9e-05
+        }
+      },
+      "conferencia_linhas_ja_gravadas": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/ap50_chuva_controle.csv",
+        "valores_comparados": 100,
+        "maior_diferenca_abs": 4.942241260412483e-05
+      },
+      "conferencia_chuva_controle_csv": {
+        "valores": 5,
+        "maior_diferenca_abs": 3.301800243116215e-05
+      }
+    },
+    "20261028-0944-efficientdet-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:41:50",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia_ap50_tide": {
+        "chuva": {
+          "AP50_aqui": 0.200503,
+          "classes_com_objeto": 8,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.200503,
+          "AP50_tide": 0.2005,
+          "convencao_do_tide": "so_classes_com_objeto",
+          "diferenca_abs": 3e-06
+        },
+        "controle": {
+          "AP50_aqui": 0.199467,
+          "classes_com_objeto": 7,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.174533,
+          "AP50_tide": 0.1745,
+          "convencao_do_tide": "todas_as_classes_da_verdade",
+          "diferenca_abs": 3.3e-05
+        }
+      },
+      "conferencia_linhas_ja_gravadas": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/ap50_chuva_controle.csv",
+        "valores_comparados": 100,
+        "maior_diferenca_abs": 4.9941025692168406e-05
+      },
+      "conferencia_chuva_controle_csv": {
+        "valores": 5,
+        "maior_diferenca_abs": 1.3226050125575428e-05
+      }
+    },
+    "20261028-0956-fasterrcnn-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:47:36",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "conferencia_ap50_tide": {
+        "chuva": {
+          "AP50_aqui": 0.327687,
+          "classes_com_objeto": 8,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.327687,
+          "AP50_tide": 0.3277,
+          "convencao_do_tide": "so_classes_com_objeto",
+          "diferenca_abs": 1.3e-05
+        },
+        "controle": {
+          "AP50_aqui": 0.394304,
+          "classes_com_objeto": 7,
+          "classes_da_verdade": 8,
+          "AP50_aqui_dividido_como_o_tide": 0.345016,
+          "AP50_tide": 0.345,
+          "convencao_do_tide": "todas_as_classes_da_verdade",
+          "diferenca_abs": 1.6e-05
+        }
+      },
+      "conferencia_linhas_ja_gravadas": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/ap50_chuva_controle.csv",
+        "valores_comparados": 100,
+        "maior_diferenca_abs": 4.90801135595853e-05
+      },
+      "conferencia_chuva_controle_csv": {
+        "valores": 5,
+        "maior_diferenca_abs": 1.9586669870719914e-05
+      }
+    }
+  }
+}

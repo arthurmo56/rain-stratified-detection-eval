@@ -1,0 +1,57 @@
+{
+  "script": "experimentos/deteccao/precisao_cortes.py",
+  "subconjunto": "pareado_3para1_sem_descarte.csv",
+  "anotacao": "arthur.csv",
+  "reamostras": 1000,
+  "semente": 42,
+  "iou": 0.7,
+  "cortes_fixos": [
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "grade_do_corte_otimo": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "corte_otimo": "maximiza o F1 no controle inteiro, todos os tamanhos, no mesmo IoU; empate fica o menor corte",
+  "p_bootstrap": "2 x min(fracao das reamostras <= 0, fracao >= 0), da diferenca chuva menos controle",
+  "unidades": "precisao, cobertura e F1 em fracao de 0 a 1; acertos, caixas e objetos em contagem",
+  "runs": {
+    "20261119-1655-locateanything-pareado_completo_3para1-baseline": {
+      "gerado_em": "2026-11-29T10:15:42",
+      "commit_codigo": "b7b6daa867e67067e3067960ba94be8e183cac7a",
+      "codigo_com_alteracoes_nao_comitadas": true,
+      "corte_otimo": null,
+      "f1_do_controle_por_corte": {},
+      "prova_de_reproducao": {
+        "arquivo": "resultados/tabelas/pareado_3para1_sem_descarte/locateanything/precisao_cortes.csv",
+        "valores_comparados": 54,
+        "maior_diferenca_abs": 0.0,
+        "caixas_todos_os_tamanhos_maior_diferenca_abs": 11.0,
+        "acertos_chuva_grupo_corte_principal": {
+          "iou_0.5": 6002,
+          "iou_0.7": 4076
+        }
+      }
+    }
+  }
+}

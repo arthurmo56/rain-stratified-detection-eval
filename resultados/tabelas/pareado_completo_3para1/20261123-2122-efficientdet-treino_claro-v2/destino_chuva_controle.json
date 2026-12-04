@@ -1,0 +1,19 @@
+{
+  "gerado_em": "2026-11-25T16:19:46",
+  "script": "experimentos/deteccao/comparar_destino.py",
+  "commit_codigo": "63760887bab47c83f62f655362174a7f039b65a3",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "entrada": "resultados/tabelas/pareado_completo_3para1/20261123-2122-efficientdet-treino_claro-v2/erros_por_imagem.csv",
+  "entrada_gerada_em": "2026-11-25T16:19:44",
+  "entrada_commit": "63760887bab47c83f62f655362174a7f039b65a3",
+  "anotacao": "arthur.csv",
+  "runs": [
+    "20261125-1350-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "subconjunto": "pareado_completo_3para1.csv",
+  "limiar_score": 0.3,
+  "reamostras": 1000,
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "unidades": "chuva, controle e diferenca em fracao de 0 a 1 dos objetos da verdade; contagens em objetos"
+}

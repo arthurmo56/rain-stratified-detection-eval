@@ -1,0 +1,34 @@
+{
+  "gerado_em": "2026-11-23T20:30:41",
+  "script": "experimentos/analise/erros_chuva_controle.py",
+  "commit_codigo": "ff55745b2926d30d9f9cada4ebf3ff208f0fa656",
+  "codigo_com_alteracoes_nao_comitadas": true,
+  "runs": [
+    "20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "ultimas_runs_rodadas": [
+    "20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline"
+  ],
+  "conjunto": "pareado_3para1_sem_descarte.csv",
+  "semente": 42,
+  "reamostragem": "grupo: imagens com reposicao dentro de cada celula scene x timeofday, grupos independentes; estrato: o estrato reamostrado nas suas celulas e o controle sorteado com a mesma contagem por celula, valor do controle = media dos sorteios",
+  "limiar_score": 0.3,
+  "iou_positivo": 0.5,
+  "iou_fundo": 0.1,
+  "reproducao": {
+    "20261115-1824-efficientdet-finetune-pareado_completo_3para1-baseline": {
+      "Miss_total": 14804,
+      "fora_no_fundo_total": 0,
+      "contra": "erros_por_imagem.csv",
+      "todas_as_caixas_na_chuva": {
+        "Miss": 1056,
+        "Bkg": 20035,
+        "Cls": 1716,
+        "Loc": 11697,
+        "Dupe": 784
+      }
+    }
+  },
+  "normalizacao": "por imagem: num = contagem do tipo, imagens = imagens do grupo",
+  "unidades": "chuva, controle e diferenca em erros por imagem; num em contagem; imagens em imagens; diferenca = chuva menos controle; erros_dap_descritivo.csv em AP50 de 0 a 1, sem intervalo"
+}
