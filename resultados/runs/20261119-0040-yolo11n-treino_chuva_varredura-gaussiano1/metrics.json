@@ -1,0 +1,510 @@
+{
+  "run_id": "20261119-0040-yolo11n-treino_chuva_varredura-gaussiano1",
+  "avaliado_em": "2026-11-19T00:41:55",
+  "smoke_test": false,
+  "avaliacao": {
+    "script": "experimentos/deteccao/avaliar.py",
+    "commit_codigo": "350003cafd9afcd8b60b2a6c084efd0d4b31c2a0",
+    "codigo_com_alteracoes_nao_comitadas": false,
+    "verdade": "bdd100k_train_treino_chuva_varredura_coco.json",
+    "verdade_sha256": "9f5ec0ca0b89f9bf87bd95c512c7048d48a63879e71fb078b9f18650f26f6e10",
+    "mapeamento_classes": "COCO para 8 classes do BDD100K, rider como regiao ignorada de person, traffic sign fora",
+    "classes_avaliadas": [
+      "bike",
+      "bus",
+      "car",
+      "motor",
+      "person",
+      "traffic light",
+      "train",
+      "truck"
+    ],
+    "pycocotools": "2.0.11",
+    "max_det": 100
+  },
+  "descartes": {
+    "chuva": {
+      "total": 1588,
+      "por_classe_coco": {
+        "fire hydrant": {
+          "total": 229,
+          "score_ge_0.3": 9
+        },
+        "stop sign": {
+          "total": 224,
+          "score_ge_0.3": 2
+        },
+        "parking meter": {
+          "total": 175,
+          "score_ge_0.3": 1
+        },
+        "umbrella": {
+          "total": 149,
+          "score_ge_0.3": 8
+        },
+        "bench": {
+          "total": 116,
+          "score_ge_0.3": 0
+        },
+        "bird": {
+          "total": 78,
+          "score_ge_0.3": 1
+        },
+        "handbag": {
+          "total": 76,
+          "score_ge_0.3": 1
+        },
+        "potted plant": {
+          "total": 71,
+          "score_ge_0.3": 0
+        },
+        "clock": {
+          "total": 70,
+          "score_ge_0.3": 0
+        },
+        "backpack": {
+          "total": 69,
+          "score_ge_0.3": 0
+        },
+        "boat": {
+          "total": 39,
+          "score_ge_0.3": 0
+        },
+        "kite": {
+          "total": 29,
+          "score_ge_0.3": 0
+        },
+        "tv": {
+          "total": 25,
+          "score_ge_0.3": 0
+        },
+        "dog": {
+          "total": 23,
+          "score_ge_0.3": 1
+        },
+        "keyboard": {
+          "total": 19,
+          "score_ge_0.3": 0
+        },
+        "sports ball": {
+          "total": 19,
+          "score_ge_0.3": 0
+        },
+        "skateboard": {
+          "total": 19,
+          "score_ge_0.3": 0
+        },
+        "suitcase": {
+          "total": 18,
+          "score_ge_0.3": 1
+        },
+        "airplane": {
+          "total": 14,
+          "score_ge_0.3": 0
+        },
+        "chair": {
+          "total": 12,
+          "score_ge_0.3": 0
+        },
+        "cat": {
+          "total": 10,
+          "score_ge_0.3": 0
+        },
+        "orange": {
+          "total": 8,
+          "score_ge_0.3": 0
+        },
+        "sheep": {
+          "total": 8,
+          "score_ge_0.3": 0
+        },
+        "teddy bear": {
+          "total": 7,
+          "score_ge_0.3": 0
+        },
+        "dining table": {
+          "total": 6,
+          "score_ge_0.3": 0
+        },
+        "cup": {
+          "total": 6,
+          "score_ge_0.3": 0
+        },
+        "cow": {
+          "total": 6,
+          "score_ge_0.3": 0
+        },
+        "bottle": {
+          "total": 6,
+          "score_ge_0.3": 0
+        },
+        "surfboard": {
+          "total": 5,
+          "score_ge_0.3": 0
+        },
+        "cell phone": {
+          "total": 5,
+          "score_ge_0.3": 0
+        },
+        "toilet": {
+          "total": 4,
+          "score_ge_0.3": 0
+        },
+        "laptop": {
+          "total": 4,
+          "score_ge_0.3": 0
+        },
+        "bowl": {
+          "total": 4,
+          "score_ge_0.3": 0
+        },
+        "frisbee": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "bear": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "scissors": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "tennis racket": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "book": {
+          "total": 3,
+          "score_ge_0.3": 0
+        },
+        "wine glass": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "elephant": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "horse": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "skis": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "vase": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "mouse": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "cake": {
+          "total": 2,
+          "score_ge_0.3": 0
+        },
+        "remote": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "oven": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "sink": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "snowboard": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "baseball bat": {
+          "total": 1,
+          "score_ge_0.3": 0
+        },
+        "refrigerator": {
+          "total": 1,
+          "score_ge_0.3": 0
+        }
+      }
+    }
+  },
+  "recortes": {
+    "todas": {
+      "n_imagens": 500,
+      "n_verdade": 7246,
+      "n_regioes_ignoradas": 14,
+      "n_predicoes": 48228,
+      "mAP": 0.1551,
+      "mAP_50": 0.2545,
+      "mAP_75": 0.1637,
+      "AP_pequeno": 0.017,
+      "AP_medio": 0.1365,
+      "AP_grande": 0.4338,
+      "AR_1": 0.1471,
+      "AR_10": 0.262,
+      "AR_100": 0.2873,
+      "AR_pequeno": 0.0607,
+      "AR_medio": 0.3149,
+      "AR_grande": 0.6041,
+      "por_classe": {
+        "person": {
+          "n_verdade": 500,
+          "AP": 0.1467,
+          "AP_50": 0.3059,
+          "AR_100": 0.2778
+        },
+        "car": {
+          "n_verdade": 4717,
+          "AP": 0.2693,
+          "AP_50": 0.4633,
+          "AR_100": 0.3786
+        },
+        "truck": {
+          "n_verdade": 204,
+          "AP": 0.16,
+          "AP_50": 0.2156,
+          "AR_100": 0.4608
+        },
+        "bus": {
+          "n_verdade": 90,
+          "AP": 0.2952,
+          "AP_50": 0.3666,
+          "AR_100": 0.4944
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 11,
+          "AP": 0.0918,
+          "AP_50": 0.1658,
+          "AR_100": 0.1636
+        },
+        "bike": {
+          "n_verdade": 34,
+          "AP": 0.0852,
+          "AP_50": 0.17,
+          "AR_100": 0.1294
+        },
+        "traffic light": {
+          "n_verdade": 1690,
+          "AP": 0.0374,
+          "AP_50": 0.0943,
+          "AR_100": 0.1063
+        }
+      }
+    },
+    "grupo=chuva|timeofday=dawn/dusk": {
+      "n_imagens": 37,
+      "n_verdade": 500,
+      "n_regioes_ignoradas": 1,
+      "n_predicoes": 3581,
+      "mAP": 0.1938,
+      "mAP_50": 0.3047,
+      "mAP_75": 0.1814,
+      "AP_pequeno": 0.0159,
+      "AP_medio": 0.2575,
+      "AP_grande": 0.4611,
+      "AR_1": 0.1412,
+      "AR_10": 0.3163,
+      "AR_100": 0.3459,
+      "AR_pequeno": 0.0549,
+      "AR_medio": 0.4132,
+      "AR_grande": 0.6564,
+      "por_classe": {
+        "person": {
+          "n_verdade": 30,
+          "AP": 0.2433,
+          "AP_50": 0.5073,
+          "AR_100": 0.3567
+        },
+        "car": {
+          "n_verdade": 359,
+          "AP": 0.3254,
+          "AP_50": 0.5252,
+          "AR_100": 0.4345
+        },
+        "truck": {
+          "n_verdade": 11,
+          "AP": 0.2475,
+          "AP_50": 0.3017,
+          "AR_100": 0.6091
+        },
+        "bus": {
+          "n_verdade": 7,
+          "AP": 0.2891,
+          "AP_50": 0.3482,
+          "AR_100": 0.5143
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "bike": {
+          "n_verdade": 4,
+          "AP": 0.0,
+          "AP_50": 0.0,
+          "AR_100": 0.0
+        },
+        "traffic light": {
+          "n_verdade": 89,
+          "AP": 0.0572,
+          "AP_50": 0.1459,
+          "AR_100": 0.1607
+        }
+      }
+    },
+    "grupo=chuva|timeofday=daytime": {
+      "n_imagens": 241,
+      "n_verdade": 3674,
+      "n_regioes_ignoradas": 9,
+      "n_predicoes": 22794,
+      "mAP": 0.1966,
+      "mAP_50": 0.3198,
+      "mAP_75": 0.221,
+      "AP_pequeno": 0.0277,
+      "AP_medio": 0.1775,
+      "AP_grande": 0.493,
+      "AR_1": 0.1724,
+      "AR_10": 0.3137,
+      "AR_100": 0.3395,
+      "AR_pequeno": 0.0851,
+      "AR_medio": 0.3839,
+      "AR_grande": 0.6184,
+      "por_classe": {
+        "person": {
+          "n_verdade": 364,
+          "AP": 0.1558,
+          "AP_50": 0.3212,
+          "AR_100": 0.2865
+        },
+        "car": {
+          "n_verdade": 2279,
+          "AP": 0.3486,
+          "AP_50": 0.5715,
+          "AR_100": 0.446
+        },
+        "truck": {
+          "n_verdade": 156,
+          "AP": 0.1631,
+          "AP_50": 0.2253,
+          "AR_100": 0.4705
+        },
+        "bus": {
+          "n_verdade": 57,
+          "AP": 0.3567,
+          "AP_50": 0.4229,
+          "AR_100": 0.5316
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 3,
+          "AP": 0.2193,
+          "AP_50": 0.402,
+          "AR_100": 0.4
+        },
+        "bike": {
+          "n_verdade": 21,
+          "AP": 0.0804,
+          "AP_50": 0.1697,
+          "AR_100": 0.1238
+        },
+        "traffic light": {
+          "n_verdade": 794,
+          "AP": 0.0525,
+          "AP_50": 0.1262,
+          "AR_100": 0.118
+        }
+      }
+    },
+    "grupo=chuva|timeofday=night": {
+      "n_imagens": 222,
+      "n_verdade": 3072,
+      "n_regioes_ignoradas": 4,
+      "n_predicoes": 21853,
+      "mAP": 0.1155,
+      "mAP_50": 0.1984,
+      "mAP_75": 0.1132,
+      "AP_pequeno": 0.0089,
+      "AP_medio": 0.0729,
+      "AP_grande": 0.3937,
+      "AR_1": 0.1381,
+      "AR_10": 0.2165,
+      "AR_100": 0.2382,
+      "AR_pequeno": 0.0325,
+      "AR_medio": 0.2149,
+      "AR_grande": 0.5809,
+      "por_classe": {
+        "person": {
+          "n_verdade": 106,
+          "AP": 0.0908,
+          "AP_50": 0.2021,
+          "AR_100": 0.2255
+        },
+        "car": {
+          "n_verdade": 2079,
+          "AP": 0.1688,
+          "AP_50": 0.3243,
+          "AR_100": 0.2949
+        },
+        "truck": {
+          "n_verdade": 37,
+          "AP": 0.1331,
+          "AP_50": 0.1716,
+          "AR_100": 0.3757
+        },
+        "bus": {
+          "n_verdade": 26,
+          "AP": 0.1756,
+          "AP_50": 0.2561,
+          "AR_100": 0.4077
+        },
+        "train": {
+          "n_verdade": 0,
+          "AP": null,
+          "AP_50": null,
+          "AR_100": null
+        },
+        "motor": {
+          "n_verdade": 8,
+          "AP": 0.0772,
+          "AP_50": 0.1287,
+          "AR_100": 0.075
+        },
+        "bike": {
+          "n_verdade": 9,
+          "AP": 0.1431,
+          "AP_50": 0.249,
+          "AR_100": 0.2
+        },
+        "traffic light": {
+          "n_verdade": 807,
+          "AP": 0.0198,
+          "AP_50": 0.057,
+          "AR_100": 0.0887
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "20261119-1655-locateanything-pareado_completo_3para1-baseline",
+  "avaliado_em": "2026-11-20T17:16:04",
+  "smoke_test": false,
+  "avaliacao": {
+    "script": "experimentos/deteccao/converter_locateanything.py",
+    "commit_codigo": "7bfffd0fd9957d05349df23d812e97dbb9ad73ec",
+    "codigo_com_alteracoes_nao_comitadas": false,
+    "verdade": "bdd100k_val_coco.json",
+    "verdade_sha256": "442371ed5b8f47fb4c6adf0cbb4f63a01c386129aa01fbfcb83a554fbf2c93a9",
+    "mapeamento_classes": "COCO para 8 classes do BDD100K, rider como regiao ignorada de person, traffic sign fora",
+    "classes_avaliadas": [
+      "bike",
+      "bus",
+      "car",
+      "motor",
+      "person",
+      "traffic light",
+      "train",
+      "truck"
+    ]
+  },
+  "mAP": null,
+  "nota": "sem score por caixa: sem mAP. A medida e' o destino dos objetos da verdade, em resultados/tabelas/pareado_completo_3para1/locateanything/destino_chuva_controle.csv",
+  "recortes": {}
+}

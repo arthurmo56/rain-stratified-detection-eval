@@ -1,0 +1,69 @@
+{
+  "run_id": "20261119-1655-locateanything-pareado_completo_3para1-baseline",
+  "data": "2026-11-19T16:55:01-03:00",
+  "status": "concluida",
+  "smoke_test": false,
+  "detector": "locateanything",
+  "checkpoint": "nvidia/LocateAnything-3B@c32291ca5e996f5a7a485845b4f57a233936bba0",
+  "checkpoint_treino": "NVIDIA (LocateAnything-3B, como publicado, sem fine-tune)",
+  "mapeamento_classes": "texto: o prompt pede as 8 classes da avaliacao com os nomes do COCO; cada caixa recebe o id COCO da classe e o mapeamento para o BDD100K e' aplicado na avaliacao, como nos detectores",
+  "preprocessamento": "nenhum",
+  "dataset": "BDD100K",
+  "split": "val",
+  "subconjunto": "pareado_completo_3para1.csv",
+  "subconjunto_sha256": "10769e07e0daafda3ee0d9a1944b384c8b744185b3ff7044aa678783903d9c3e",
+  "n_imagens": 2920,
+  "estrato": "nenhum: a inferencia cobre o conjunto inteiro, os estratos saem na avaliacao",
+  "seed": 42,
+  "configuracao": {
+    "prompt": "Locate all the instances that matches the following description: person</c>car</c>truck</c>bus</c>train</c>motorcycle</c>bicycle</c>traffic light.",
+    "classes": [
+      "person",
+      "car",
+      "truck",
+      "bus",
+      "train",
+      "motorcycle",
+      "bicycle",
+      "traffic light"
+    ],
+    "geracao": {
+      "generation_mode": "hybrid",
+      "max_new_tokens": 8192,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "repetition_penalty": 1.1,
+      "use_cache": true
+    },
+    "dtype": "bfloat16",
+    "atencao": "sdpa",
+    "score": "nenhum: o modelo nao da' score por caixa; toda caixa entra com score 1",
+    "coordenadas": "0 a 1000 na largura e na altura da imagem, convertidas para pixels",
+    "semente": "nao usada: temperatura 0, geracao gulosa"
+  },
+  "execucao_colab": {
+    "sondagem_id": "20261119-1655-locateanything-locate_pareado_completo_3para1",
+    "script_sha256": "409aa93d86a7e00345f36f9885916cd68eb26262833842867d82d0389a17e11d",
+    "pacote_sha256": "272e3ef3af99d4c2a5cdc6175af08a7006a9f65c217ad0b4542f54cc41d80ef0",
+    "zip_sha256": "4737e38e735863e5ee000df9227f774d8ce3e52cdc1fcdc9ca28b932fab6e40b",
+    "repeticoes_conferidas": 10,
+    "memoria_gpu_pico_gb": 8.45
+  },
+  "commit_codigo": "7bfffd0fd9957d05349df23d812e97dbb9ad73ec",
+  "codigo_com_alteracoes_nao_comitadas": false,
+  "commit_vendor": {},
+  "bibliotecas": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "torchvision": "0.29.1+cu130",
+    "pillow": "11.3.0",
+    "numpy": "2.4.6",
+    "peft": "0.21.2"
+  },
+  "hardware": "NVIDIA L4 no Colab, 12 CPUs",
+  "carga_modelo_s": 49.6,
+  "duracao_s": 7600.9,
+  "n_predicoes": 43795,
+  "caixas_sem_area_descartadas": 1482
+}
