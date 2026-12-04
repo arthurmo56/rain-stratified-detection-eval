@@ -1,0 +1,28 @@
+# Ambiente do projeto, Python 3.13. Versoes exatas usadas na maquina local.
+#
+#   python -m pip install -r requirements.txt
+#
+# So para anotar (experimentos/anotacao/anotar.py) bastam as tres primeiras:
+#
+#   python -m pip install numpy==2.2.6 opencv-python==4.12.0.88 pillow==11.3.0
+#
+# No Windows, o torch do PyPI ja e' a versao para CPU.
+
+numpy==2.2.6
+opencv-python==4.12.0.88
+pillow==11.3.0
+
+# deteccao e avaliacao
+torch==2.8.0
+torchvision==0.23.0
+effdet==0.4.1
+timm==1.0.30
+ultralytics==8.4.177
+pycocotools==2.0.11
+
+# decomposicao dos erros (decompor_erros.py). O TIDE puxa as outras quatro.
+tidecv==1.0.1
+appdirs==1.4.4
+pandas==2.3.2
+matplotlib==3.10.5
+seaborn==0.13.2
